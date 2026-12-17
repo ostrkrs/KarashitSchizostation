@@ -49,7 +49,7 @@
 	install_suppressor(S)
 
 /obj/item/gun/ballistic/automatic/pistol/wt23/no_mag
-	spawnwithmagazine = FALSE
+	spawn_with_magazine = FALSE
 
 /obj/item/gun/ballistic/automatic/pistol/wt23/fire_mag
 	spawn_magazine_type = /obj/item/ammo_box/magazine/m10mm/fire
