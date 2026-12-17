@@ -31,6 +31,7 @@ export const FONTS = [
   'Verdana',
   'Arial',
   'Arial Black',
+  'Cascadia Code',
   'Comic Sans MS',
   'Impact',
   'Lucida Sans Unicode',
