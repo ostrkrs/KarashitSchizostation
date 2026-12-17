@@ -617,7 +617,7 @@
 	name = "caver eyes"
 	desc = "These eyes seem to have increased sensitivity, which helps in dark environments, yet may be more harmful if exposed to bright lights."
 	icon_state = "lizard_eyes"
-	lighting_cutoff = LIGHTING_CUTOFF_LOW
+	lighting_cutoff = LIGHTING_CUTOFF_MEDIUM
 	organ_traits = list(TRAIT_LUMINESCENT_EYES)
 	flash_damage_mod = 3
 	pupils_name = "slit pupils"
