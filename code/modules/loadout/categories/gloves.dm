@@ -13,9 +13,9 @@
 		LAZYADD(outfit.backpack_contents, outfit.gloves)
 	outfit.gloves = item_path
 
-/datum/loadout_item/gloves/white
-	name = "Gloves (White, Colourable)"
-	item_path = /obj/item/clothing/gloves/color/white
+/datum/loadout_item/gloves/grayscale
+	name = "Gloves (Colourable)"
+	item_path = /obj/item/clothing/gloves/color
 
 /datum/loadout_item/gloves/fingerless_black
 	name = "Fingerless Gloves"

@@ -38,6 +38,7 @@ SUBSYSTEM_DEF(greyscale_previews)
 		"clothing/under/dress" = /obj/item/clothing/under/dress,
 		"clothing/under/_under" = /obj/item/clothing/under,
 		"clothing/_clothing" = /obj/item/clothing,
+		"clothing/gloves" = /obj/item/clothing/gloves/color,
 		"items/encryptionkey" = /obj/item/encryptionkey,
 		"items/pda" = /obj/item/modular_computer/pda,
 		"items/_item" = /obj/item,

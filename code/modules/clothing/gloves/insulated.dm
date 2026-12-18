@@ -1,8 +1,3 @@
-/obj/item/clothing/gloves/color
-	abstract_type = /obj/item/clothing/gloves/color
-	dying_key = DYE_REGISTRY_GLOVES
-	greyscale_colors = null
-
 /obj/item/clothing/gloves/color/yellow
 	desc = "These gloves provide protection against electric shock."
 	name = "insulated gloves"
