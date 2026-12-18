@@ -42,7 +42,7 @@
 
 // RIOT SHOTGUN //
 
-/obj/item/gun/ballistic/shotgun/riot //for spawn in the armory
+/obj/item/gun/ballistic/shotgun/riot
 	name = "riot shotgun"
 	desc = "A sturdy shotgun designed for non-lethal riot control."
 	icon_state = "riotshotgun"
@@ -58,8 +58,23 @@
 		overlay_x = 20, \
 		overlay_y = 11)
 
+/obj/item/gun/ballistic/shotgun/riot/plastic
+	icon_state = "riotshotgun_plastic"
+	inhand_icon_state = "shotgun_combat"
 
-// Automatic Shotguns//
+/obj/item/gun/ballistic/shotgun/riot/plastic/brand/scarborough
+	name = "\improper SA S-12 Riot Shotgun"
+	icon_state = "riotshotgun_plastic_sa"
+	manufacturer = CORPORATION_SCARBOROUGH_ARMS
+
+/obj/item/gun/ballistic/shotgun/riot/plastic/brand/solstice_reach //for spawn in the armory
+	name = "\improper SR S-12 Riot Shotgun"
+	icon_state = "riotshotgun_plastic_sr"
+	manufacturer = CORPORATION_SOLSTICE_REACH
+	licensor = CORPORATION_SCARBOROUGH_ARMS
+	pin = /obj/item/firing_pin/implant/mindshield
+
+// AUTOMATIC SHOTGUNS //
 /obj/item/gun/ballistic/shotgun/automatic/shoot_live_shot(mob/living/user)
 	..()
 	rack()
@@ -81,20 +96,14 @@
 
 /obj/item/gun/ballistic/shotgun/automatic/combat/brand/scarborough
 	name = "\improper SA S-40a Semi-Auto Shotgun"
+	icon_state = "cshotgun_sa"
 	manufacturer = CORPORATION_SCARBOROUGH_ARMS
-
-/obj/item/gun/ballistic/shotgun/automatic/combat/brand/scarborough/update_overlays()
-	. = ..()
-	. += "[icon_state]_sa"
 
 /obj/item/gun/ballistic/shotgun/automatic/combat/brand/solstice_reach
 	name = "\improper SR S-40a Semi-Auto Shotgun"
+	icon_state = "cshotgun_sr"
 	manufacturer = CORPORATION_SOLSTICE_REACH
 	licensor = CORPORATION_SCARBOROUGH_ARMS
-
-/obj/item/gun/ballistic/shotgun/automatic/combat/brand/solstice_reach/update_overlays()
-	. = ..()
-	. += "[icon_state]_sr"
 
 /obj/item/gun/ballistic/shotgun/automatic/combat/compact
 	name = "compact combat shotgun"

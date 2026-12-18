@@ -62,7 +62,7 @@
 /obj/effect/spawner/random/armory/shotgun
 	name = "shotgun spawner"
 	icon_state = "shotgun"
-	loot = list(/obj/item/gun/ballistic/shotgun/riot)
+	loot = list(/obj/item/gun/ballistic/shotgun/riot/plastic/brand/solstice_reach)
 
 // Armor
 /obj/effect/spawner/random/armory/bulletproof_helmet

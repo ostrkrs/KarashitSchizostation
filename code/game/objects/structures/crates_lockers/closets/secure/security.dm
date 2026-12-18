@@ -251,7 +251,7 @@
 
 /obj/structure/closet/secure_closet/armory2/populate_contents_immediate()
 	for(var/i in 1 to 3)
-		new /obj/item/gun/ballistic/shotgun/riot(src)
+		new /obj/item/gun/ballistic/shotgun/riot/plastic/brand/solstice_reach(src)
 
 /obj/structure/closet/secure_closet/armory3
 	name = "energy guns locker"
