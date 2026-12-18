@@ -13,7 +13,6 @@
 	resistance_flags = NONE
 	custom_price = PAYCHECK_CREW * 10
 	custom_premium_price = PAYCHECK_COMMAND * 6
-	cut_type = /obj/item/clothing/gloves/cut
 	equip_sound = 'sound/items/equip/glove_equip.ogg'
 
 /obj/item/clothing/gloves/color/yellow/Initialize(mapload)
@@ -101,7 +100,6 @@
 	siemens_coefficient = 1 //Set to a default of 1, gets overridden in Initialize()
 	armor_type = /datum/armor/color_fyellow
 	resistance_flags = NONE
-	cut_type = /obj/item/clothing/gloves/cut
 
 /datum/armor/color_fyellow
 	bio = 25
@@ -124,21 +122,6 @@
 /obj/item/clothing/gloves/color/fyellow/old/Initialize(mapload)
 	. = ..()
 	siemens_coefficient = pick(0,0,0,0.5,0.5,0.5,0.75)
-
-/obj/item/clothing/gloves/cut
-	desc = "These gloves would protect the wearer from electric shock... if the fingers were covered."
-	name = "fingerless insulated gloves"
-	icon_state = "yellowcut"
-	inhand_icon_state = "ygloves"
-	greyscale_colors = null
-	clothing_traits = list(TRAIT_FINGERPRINT_PASSTHROUGH)
-
-/obj/item/clothing/gloves/cut/Initialize(mapload)
-	. = ..()
-	AddComponent(/datum/component/adjust_fishing_difficulty, -5)
-
-/obj/item/clothing/gloves/cut/heirloom
-	desc = "The old gloves your great grandfather stole from Engineering, many moons ago. They've seen some tough times recently."
 
 /obj/item/clothing/gloves/chief_engineer
 	desc = "These gloves provide excellent heat and electric insulation."

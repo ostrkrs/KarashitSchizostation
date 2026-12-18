@@ -18,7 +18,7 @@
 		/obj/item/holosign_creator/security = 2,
 		/obj/item/gun_maintenance_supplies = 2,
 		/obj/item/clothing/ears/earmuffs/security = 4,
-		/obj/item/clothing/gloves/color/black/security = 5,
+		/obj/item/clothing/gloves/fire_resistant/security = 5,
 	)
 	contraband = list(
 		/obj/item/clothing/glasses/sunglasses = 2,

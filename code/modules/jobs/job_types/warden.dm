@@ -53,7 +53,7 @@
 	suit = /obj/item/clothing/suit/armor/vest/warden/alt
 	belt = /obj/item/modular_computer/pda/warden
 	ears = /obj/item/radio/headset/headset_sec/alt
-	gloves = /obj/item/clothing/gloves/color/black/security
+	gloves = /obj/item/clothing/gloves/fire_resistant/security
 	head = /obj/item/clothing/head/hats/warden
 	shoes = /obj/item/clothing/shoes/jackboots/sec
 	l_pocket = /obj/item/restraints/handcuffs

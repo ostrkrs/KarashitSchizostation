@@ -50,7 +50,7 @@ GLOBAL_VAR_INIT(roaches_deployed, FALSE)
 		/obj/item/clothing/under/rank/security/officer/skirt = 3,
 		/obj/item/clothing/under/rank/security/officer/grey = 3,
 		/obj/item/clothing/under/rank/security/officer/formal = 3,
-		/obj/item/clothing/gloves/color/black/security = 3,
+		/obj/item/clothing/gloves/fire_resistant/security = 3,
 		/obj/item/clothing/suit/hooded/wintercoat/security = 3,
 		/obj/item/clothing/shoes/jackboots/sec = 3,
 		/obj/item/storage/backpack/security = 3,

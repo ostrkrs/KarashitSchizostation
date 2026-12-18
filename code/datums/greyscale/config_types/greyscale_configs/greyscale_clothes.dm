@@ -230,6 +230,15 @@
 //
 // GLOVES
 //
+/datum/greyscale_config/gloves
+	name = "Gloves"
+	icon_file = 'icons/obj/clothing/gloves.dmi'
+	json_config = 'code/datums/greyscale/json_configs/gloves.json'
+
+/datum/greyscale_config/gloves/worn
+	name = "Gloves (Worn)"
+	icon_file = 'icons/mob/clothing/hands.dmi'
+	json_config = 'code/datums/greyscale/json_configs/gloves_worn.json'
 
 /datum/greyscale_config/gloves_inhand_left
 	name = "Gloves (Held, Left)"

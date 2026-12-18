@@ -658,7 +658,7 @@
 	uniform = /obj/item/clothing/under/color/grey/ancient
 	mask = /obj/item/clothing/mask/gas
 	shoes = /obj/item/clothing/shoes/sneakers/black
-	gloves = /obj/item/clothing/gloves/cut
+	gloves = /obj/item/clothing/gloves/fingerless
 	l_pocket = /obj/item/reagent_containers/hypospray/medipen/methamphetamine
 	r_pocket = /obj/item/stock_parts/power_store/cell/high
 	belt = /obj/item/storage/belt/utility/full

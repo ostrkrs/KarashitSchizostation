@@ -278,3 +278,32 @@
 		var/body_zone = pick(BODY_ZONE_R_ARM, BODY_ZONE_L_ARM)
 		user.apply_damage(damage, BRUTE, body_zone, user.run_armor_check(body_zone, MELEE))
 		playsound(src,'sound/items/weapons/bite.ogg', damage * 2, TRUE)
+
+/obj/item/clothing/gloves/fire_resistant
+	name = "fire-resistant gloves"
+	desc = "These gloves are fire-resistant."
+	abstract_type = /obj/item/clothing/gloves/fire_resistant
+	greyscale_colors = "#2f2e31"
+	cold_protection = HANDS
+	min_cold_protection_temperature = GLOVES_MIN_TEMP_PROTECT
+	heat_protection = HANDS
+	max_heat_protection_temperature = GLOVES_MAX_TEMP_PROTECT
+	resistance_flags = NONE
+
+/obj/item/clothing/gloves/fire_resistant/fancy
+
+/obj/item/clothing/gloves/fire_resistant/security
+	name = "security gloves"
+	desc = "Convenient to quickly restrain suspects."
+	icon_state = "sec"
+	greyscale_config = null
+	greyscale_config_worn = null
+	clothing_traits = list(TRAIT_FAST_CUFFING)
+
+/obj/item/clothing/gloves/fire_resistant/iso
+	name = "bodyguard's gloves"
+	desc = "Convenient to quickly restrain assaulters."
+	icon_state = "iso"
+	greyscale_config = null
+	greyscale_config_worn = null
+	clothing_traits = list(TRAIT_FAST_CUFFING)

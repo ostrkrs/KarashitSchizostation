@@ -178,7 +178,7 @@
 
 /obj/item/storage/bag/garment/iso/PopulateContents()
 	new /obj/item/clothing/under/rank/security/iso(src)
-	new /obj/item/clothing/gloves/color/black/iso(src)
+	new /obj/item/clothing/gloves/fire_resistant/iso(src)
 	new /obj/item/clothing/head/soft/iso(src)
 	new /obj/item/clothing/head/beret/iso(src)
 	new /obj/item/clothing/glasses/hud/security/sunglasses(src)

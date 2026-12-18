@@ -58,7 +58,7 @@
 	item_path = /obj/item/toy/plush/carpplushie
 
 /datum/loadout_item/pocket_items/plushies_n_toys/lizard_greyscale
-	name = "Plush (Lizard, Colorable)"
+	name = "Plush (Lizard, Colourable)"
 	item_path = /obj/item/toy/plush/lizard_plushie/greyscale
 
 /datum/loadout_item/pocket_items/plushies_n_toys/lizard_random

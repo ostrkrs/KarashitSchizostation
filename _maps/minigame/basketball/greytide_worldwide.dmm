@@ -59,7 +59,6 @@
 /area/centcom/basketball)
 "dM" = (
 /obj/structure/rack,
-/obj/item/clothing/gloves/cut,
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/plating,
 /area/centcom/basketball)

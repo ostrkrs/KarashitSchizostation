@@ -45,7 +45,7 @@
 	suit = /obj/item/clothing/suit/armor/vest/alt/iso
 	belt = /obj/item/modular_computer/pda/iso
 	ears = /obj/item/radio/headset/headset_comsec/alt
-	gloves = /obj/item/clothing/gloves/color/black/iso
+	gloves = /obj/item/clothing/gloves/fire_resistant/iso
 	shoes = /obj/item/clothing/shoes/jackboots/iso
 
 	box = /obj/item/storage/box/survival/security
