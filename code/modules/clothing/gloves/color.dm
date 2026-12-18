@@ -1,7 +1,7 @@
 /obj/item/clothing/gloves/color
 	icon = 'icons/map_icons/clothing/gloves.dmi'
 	icon_state = "/obj/item/clothing/gloves/color"
-	post_init_icon_state = "grayscale_gloves"
+	post_init_icon_state = "greyscale_gloves"
 	worn_icon = 'icons/mob/clothing/hands.dmi'
 	greyscale_colors = "#2f2e31"
 	greyscale_config = /datum/greyscale_config/gloves
