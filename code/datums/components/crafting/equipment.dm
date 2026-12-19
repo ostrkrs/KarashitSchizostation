@@ -247,7 +247,7 @@
 /datum/crafting_recipe/gripperoffbrand
 	name = "Improvised Gripper Gloves"
 	reqs = list(
-		/obj/item/clothing/gloves/fingerless = 1,
+		/obj/item/clothing/gloves/color/fingerless = 1,
 		/obj/item/stack/sticky_tape = 1,
 	)
 	result = /obj/item/clothing/gloves/tackler/offbrand

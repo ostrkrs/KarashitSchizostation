@@ -73,7 +73,7 @@
 	neck = /obj/item/clothing/neck/large_scarf/blue
 	belt = /obj/item/storage/belt/utility/full/inducer
 	ears = /obj/item/radio/headset/headset_com
-	gloves = /obj/item/clothing/gloves/fingerless
+	gloves = /obj/item/clothing/gloves/color/fingerless
 	head = /obj/item/clothing/head/soft/black
 	shoes = /obj/item/clothing/shoes/laceup
 	r_pocket = /obj/item/assembly/flash/handheld

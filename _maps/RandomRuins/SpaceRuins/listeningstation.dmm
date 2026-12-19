@@ -643,7 +643,7 @@
 	pixel_x = 1;
 	pixel_y = -1
 	},
-/obj/item/clothing/gloves/fingerless,
+/obj/item/clothing/gloves/color/fingerless,
 /obj/item/clothing/shoes/sneakers/black{
 	pixel_x = -3;
 	pixel_y = 3

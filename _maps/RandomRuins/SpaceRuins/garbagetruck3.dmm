@@ -391,7 +391,7 @@
 	pixel_x = 7;
 	pixel_y = 2
 	},
-/obj/item/clothing/gloves/fingerless{
+/obj/item/clothing/gloves/color/fingerless{
 	pixel_x = -8;
 	pixel_y = 4
 	},

@@ -351,7 +351,7 @@
 /obj/structure/rack,
 /obj/item/clothing/suit/hooded/wintercoat/science,
 /obj/item/clothing/shoes/winterboots,
-/obj/item/clothing/gloves/fingerless,
+/obj/item/clothing/gloves/color/fingerless,
 /turf/open/floor/pod/dark,
 /area/ruin/powered/snow_biodome)
 "Ef" = (

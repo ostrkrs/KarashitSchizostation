@@ -62,7 +62,7 @@
 
 	playsound(user, 'sound/items/duct_tape/duct_tape_snap.ogg', 50, TRUE)
 	use(1)
-	if(istype(target, /obj/item/clothing/gloves/fingerless))
+	if(istype(target, /obj/item/clothing/gloves/color/fingerless))
 		var/obj/item/clothing/gloves/tackler/offbrand/O = new /obj/item/clothing/gloves/tackler/offbrand
 		to_chat(user, span_notice("You turn [target] into [O] with [src]."))
 		QDEL_NULL(target)

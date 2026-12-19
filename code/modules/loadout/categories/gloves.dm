@@ -19,7 +19,7 @@
 
 /datum/loadout_item/gloves/fingerless_black
 	name = "Fingerless Gloves"
-	item_path = /obj/item/clothing/gloves/fingerless
+	item_path = /obj/item/clothing/gloves/color/fingerless
 
 /datum/loadout_item/gloves/kim
 	name = "Aerostatic Gloves"

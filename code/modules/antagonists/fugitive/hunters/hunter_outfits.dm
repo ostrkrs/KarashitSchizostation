@@ -189,7 +189,7 @@
 	head = null
 	ears = /obj/item/radio/headset/psyker
 	uniform = /obj/item/clothing/under/pants/track
-	gloves = /obj/item/clothing/gloves/fingerless
+	gloves = /obj/item/clothing/gloves/color/fingerless
 	shoes = /obj/item/clothing/shoes/jackboots
 	suit = /obj/item/clothing/suit/armor/vest/blueshirt
 	l_pocket = /obj/item/reagent_containers/hypospray/medipen/gore
@@ -208,7 +208,7 @@
 	ears = /obj/item/radio/headset
 	uniform = /obj/item/clothing/under/pants/jeans
 	suit = /obj/item/clothing/suit/hazardvest
-	gloves = /obj/item/clothing/gloves/fingerless
+	gloves = /obj/item/clothing/gloves/color/fingerless
 	shoes = /obj/item/clothing/shoes/sandal
 	l_pocket = /obj/item/restraints/handcuffs/cable/zipties
 	r_pocket = /obj/item/restraints/handcuffs/cable/zipties

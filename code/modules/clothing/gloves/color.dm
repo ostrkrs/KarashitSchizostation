@@ -5,7 +5,7 @@
 	icon_state = "/obj/item/clothing/gloves/color"
 	post_init_icon_state = "greyscale_gloves"
 	worn_icon = 'icons/mob/clothing/hands.dmi'
-	greyscale_colors = null
+	greyscale_colors = "#2f2e31"
 	greyscale_config = /datum/greyscale_config/gloves
 	greyscale_config_worn = /datum/greyscale_config/gloves/worn
 	greyscale_config_inhand_left = /datum/greyscale_config/gloves_inhand_left
@@ -20,7 +20,6 @@
 /obj/item/clothing/gloves/color/black
 	icon_state = "/obj/item/clothing/gloves/color/black"
 	greyscale_colors = "#2f2e31"
-	cut_type = /obj/item/clothing/gloves/fingerless
 
 /obj/item/clothing/gloves/color/black/Initialize(mapload)
 	. = ..()
@@ -31,20 +30,20 @@
 		slapcraft_recipes = slapcraft_recipe_list,\
 	)
 
-/obj/item/clothing/gloves/fingerless
+/obj/item/clothing/gloves/color/fingerless
 	name = "fingerless gloves"
 	desc = "Plain black gloves without fingertips for the hard-working."
 	icon_state = "fingerless"
+	post_init_icon_state = "greyscale_fingerless"
 	greyscale_colors = "#2f2e31"
+	greyscale_config = /datum/greyscale_config/gloves/fingerless
+	greyscale_config_worn = /datum/greyscale_config/gloves/fingerless/worn
 	strip_delay = 4 SECONDS
 	equip_delay_other = 2 SECONDS
-	cold_protection = HANDS
-	min_cold_protection_temperature = GLOVES_MIN_TEMP_PROTECT
 	custom_price = PAYCHECK_CREW * 1.5
-	undyeable = TRUE
 	clothing_traits = list(TRAIT_FINGERPRINT_PASSTHROUGH)
 
-/obj/item/clothing/gloves/fingerless/Initialize(mapload)
+/obj/item/clothing/gloves/color/fingerless/Initialize(mapload)
 	. = ..()
 	var/static/list/slapcraft_recipe_list = list(/datum/crafting_recipe/gripperoffbrand)
 	AddComponent(/datum/component/adjust_fishing_difficulty, -4)

@@ -944,7 +944,7 @@
 /obj/structure/window/reinforced/spawner/directional/south,
 /obj/structure/closet/syndicate,
 /obj/item/clothing/shoes/jackboots,
-/obj/item/clothing/gloves/fingerless,
+/obj/item/clothing/gloves/color/fingerless,
 /obj/item/clothing/under/syndicate/coldres,
 /obj/item/clothing/neck/large_scarf/blue,
 /obj/item/clothing/head/beret/centcom_formal,

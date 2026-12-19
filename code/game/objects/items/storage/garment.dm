@@ -147,7 +147,7 @@
 	new /obj/item/clothing/under/rank/cargo/qm/skirt(src)
 	new /obj/item/clothing/suit/hooded/wintercoat/cargo/qm(src)
 	new /obj/item/clothing/suit/utility/fire/firefighter(src)
-	new /obj/item/clothing/gloves/fingerless(src)
+	new /obj/item/clothing/gloves/color/fingerless(src)
 	new /obj/item/clothing/suit/jacket/quartermaster(src)
 	new /obj/item/clothing/head/soft(src)
 	new /obj/item/clothing/mask/gas(src)

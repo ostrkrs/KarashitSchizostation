@@ -439,7 +439,7 @@
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/table,
 /obj/effect/spawner/surgery_tray/full,
-/obj/item/clothing/gloves/fingerless,
+/obj/item/clothing/gloves/color/fingerless,
 /turf/open/floor/iron,
 /area/shuttle/escape)
 "jL" = (

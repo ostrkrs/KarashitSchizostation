@@ -658,7 +658,7 @@
 	uniform = /obj/item/clothing/under/color/grey/ancient
 	mask = /obj/item/clothing/mask/gas
 	shoes = /obj/item/clothing/shoes/sneakers/black
-	gloves = /obj/item/clothing/gloves/fingerless
+	gloves = /obj/item/clothing/gloves/color/fingerless
 	l_pocket = /obj/item/reagent_containers/hypospray/medipen/methamphetamine
 	r_pocket = /obj/item/stock_parts/power_store/cell/high
 	belt = /obj/item/storage/belt/utility/full
@@ -770,7 +770,7 @@
 	uniform = /obj/item/clothing/under/trek/command/next
 	l_pocket = /obj/item/gun/energy/laser // they are thej best race in the end. not as impactful as you may think
 	r_pocket = /obj/item/extinguisher/mini
-	gloves = /obj/item/clothing/gloves/fingerless
+	gloves = /obj/item/clothing/gloves/color/fingerless
 	belt = /obj/item/storage/belt/utility/full/inducer
 	shoes = /obj/item/clothing/shoes/sneakers/black
 

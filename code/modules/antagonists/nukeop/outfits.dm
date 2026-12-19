@@ -99,7 +99,7 @@
 	name = "Syndicate Operative - Cybersun Reinforcement"
 	uniform = /obj/item/clothing/under/syndicate/combat
 	suit = /obj/item/clothing/suit/jacket/oversized
-	gloves = /obj/item/clothing/gloves/fingerless
+	gloves = /obj/item/clothing/gloves/color/fingerless
 	glasses = /obj/item/clothing/glasses/sunglasses
 	mask = /obj/item/cigarette/cigar
 	faction = "Cybersun Industries"

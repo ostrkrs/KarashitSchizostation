@@ -22,8 +22,6 @@
 	equip_delay_other = 4 SECONDS
 	article = "a pair of"
 
-	// Path variable. If defined, will produced the type through interaction with wirecutters.
-	var/cut_type = null
 	/// Used for handling bloody gloves leaving behind bloodstains on objects. Will be decremented whenever a bloodstain is left behind, and be incremented when the gloves become bloody.
 	var/transfer_blood = 0
 
@@ -65,27 +63,3 @@
 	if(ismob(loc))
 		var/mob/M = loc
 		M.update_worn_gloves()
-
-/obj/item/clothing/gloves/proc/can_cut_with(obj/item/tool)
-	if(!cut_type)
-		return FALSE
-	if(icon_state != initial(icon_state))
-		return FALSE // We don't want to cut dyed gloves.
-	return TRUE
-
-/obj/item/clothing/gloves/attackby(obj/item/tool, mob/user, list/modifiers, list/attack_modifiers)
-	. = ..()
-	if(.)
-		return
-	if(tool.tool_behaviour != TOOL_WIRECUTTER && !tool.get_sharpness())
-		return
-	if (!can_cut_with(tool))
-		return
-	balloon_alert(user, "cutting off fingertips...")
-
-	if(!do_after(user, 3 SECONDS, target=src, extra_checks = CALLBACK(src, PROC_REF(can_cut_with), tool)))
-		return
-	balloon_alert(user, "cut fingertips off")
-	qdel(src)
-	user.put_in_hands(new cut_type)
-	return TRUE
