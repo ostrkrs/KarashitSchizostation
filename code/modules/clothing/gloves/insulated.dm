@@ -32,60 +32,6 @@
 	slowdown = 1
 	w_class = WEIGHT_CLASS_NORMAL
 
-/obj/item/toy/sprayoncan
-	name = "spray-on insulation applicator"
-	desc = "What is the number one problem facing our station today?"
-	icon = 'icons/obj/clothing/gloves.dmi'
-	icon_state = "sprayoncan"
-
-/obj/item/toy/sprayoncan/interact_with_atom(atom/interacting_with, mob/living/user, list/modifiers)
-	if(!iscarbon(interacting_with))
-		return NONE
-	var/mob/living/carbon/C = interacting_with
-	var/mob/living/carbon/U = user
-	var/success = C.equip_to_slot_if_possible(new /obj/item/clothing/gloves/color/yellow/sprayon, ITEM_SLOT_GLOVES, qdel_on_fail = TRUE, disable_warning = TRUE)
-	if(success)
-		if(C == user)
-			C.visible_message(span_notice("[U] sprays their hands with glittery rubber!"))
-		else
-			C.visible_message(span_warning("[U] sprays glittery rubber on the hands of [C]!"))
-	else
-		C.visible_message(span_warning("The rubber fails to stick to [C]'s hands!"))
-	return ITEM_INTERACT_SUCCESS
-
-/obj/item/clothing/gloves/color/yellow/sprayon
-	desc = "How're you gonna get 'em off, nerd?"
-	name = "spray-on insulated gloves"
-	icon_state = "sprayon"
-	inhand_icon_state = null
-	item_flags = DROPDEL
-	clothing_traits = list(TRAIT_CHUNKYFINGERS)
-	armor_type = /datum/armor/none
-	resistance_flags = ACID_PROOF
-	var/charges_remaining = 10
-
-/obj/item/clothing/gloves/color/yellow/sprayon/Initialize(mapload)
-	.=..()
-	ADD_TRAIT(src, TRAIT_NODROP, INNATE_TRAIT)
-
-/obj/item/clothing/gloves/color/yellow/sprayon/equipped(mob/user, slot)
-	. = ..()
-	RegisterSignal(user, COMSIG_LIVING_SHOCK_PREVENTED, PROC_REF(use_charge))
-	RegisterSignal(src, COMSIG_COMPONENT_CLEAN_ACT, PROC_REF(use_charge))
-
-/obj/item/clothing/gloves/color/yellow/sprayon/proc/use_charge()
-	SIGNAL_HANDLER
-
-	. = NONE
-
-	charges_remaining--
-	if(charges_remaining <= 0)
-		var/turf/location = get_turf(src)
-		location.visible_message(span_warning("[src] crumble[p_s()] away into nothing.")) // just like my dreams after working with .dm
-		qdel(src)
-
-	. |= COMPONENT_CLEANED
-
 /obj/item/clothing/gloves/color/fyellow                             //Cheap Chinese Crap
 	desc = "These gloves are cheap knockoffs of the coveted ones - no way this can end badly."
 	name = "budget insulated gloves"
