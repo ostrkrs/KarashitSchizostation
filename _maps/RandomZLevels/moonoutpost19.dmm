@@ -2261,7 +2261,7 @@
 "oN" = (
 /obj/machinery/light/small/directional/south,
 /obj/structure/closet/toolcloset,
-/obj/item/clothing/gloves/color/yellow,
+/obj/item/clothing/gloves/insulated,
 /obj/effect/mapping_helpers/broken_floor,
 /obj/item/clothing/under/rank/engineering/atmospheric_technician,
 /turf/open/floor/plating,
@@ -3277,7 +3277,7 @@
 	pixel_x = -2;
 	pixel_y = -1
 	},
-/obj/item/clothing/gloves/color/yellow,
+/obj/item/clothing/gloves/insulated,
 /obj/item/multitool,
 /obj/effect/turf_decal/stripes/line{
 	dir = 9

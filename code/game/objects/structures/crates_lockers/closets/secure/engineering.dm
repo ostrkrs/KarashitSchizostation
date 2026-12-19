@@ -45,8 +45,8 @@
 /obj/structure/closet/secure_closet/engineering_electrical/populate_contents_immediate()
 	. = ..()
 
-	new /obj/item/clothing/gloves/color/yellow(src)
-	new /obj/item/clothing/gloves/color/yellow(src)
+	new /obj/item/clothing/gloves/insulated(src)
+	new /obj/item/clothing/gloves/insulated(src)
 
 /obj/structure/closet/secure_closet/engineering_welding
 	name = "welding supplies locker"

@@ -89,7 +89,7 @@
 	name = "Insulated Gloves Single-Pack"
 	desc = "The backbone of modern society. Barely ever ordered for actual engineering."
 	cost = PAYCHECK_CREW * 8
-	contains = list(/obj/item/clothing/gloves/color/yellow)
+	contains = list(/obj/item/clothing/gloves/insulated)
 
 /datum/supply_pack/goody/gorilla_single
 	name = "Gorilla Gloves Single-Pack"

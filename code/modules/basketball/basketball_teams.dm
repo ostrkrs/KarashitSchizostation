@@ -71,7 +71,7 @@
 	uniform = /obj/item/clothing/under/color/grey/ancient
 	shoes = /obj/item/clothing/shoes/sneakers/brown
 	mask = /obj/item/clothing/mask/gas/prop
-	gloves = /obj/item/clothing/gloves/color/fyellow
+	gloves = /obj/item/clothing/gloves/insulated/crap
 	belt = /obj/item/storage/belt/utility
 	// assistants should be random unknowns so no id card
 	has_card = FALSE

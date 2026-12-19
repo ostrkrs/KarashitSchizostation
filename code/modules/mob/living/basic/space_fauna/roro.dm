@@ -10,7 +10,7 @@
 	health = 50
 
 	butcher_results = list(
-		/obj/item/clothing/gloves/color/yellow = 1
+		/obj/item/clothing/gloves/insulated = 1
 	)
 
 	response_help_continuous = "pets"

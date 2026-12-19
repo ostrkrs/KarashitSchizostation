@@ -250,6 +250,16 @@
 	icon_file = 'icons/mob/inhands/clothing/gloves_righthand.dmi'
 	json_config = 'code/datums/greyscale/json_configs/gloves_inhand.json'
 
+/datum/greyscale_config/gloves/fancy
+	name = "Gloves (Fancy)"
+	icon_file = 'icons/obj/clothing/gloves.dmi'
+	json_config = 'code/datums/greyscale/json_configs/gloves_fancy.json'
+
+/datum/greyscale_config/gloves/fancy/worn
+	name = "Gloves (Fancy, Worn)"
+	icon_file = 'icons/mob/clothing/hands.dmi'
+	json_config = 'code/datums/greyscale/json_configs/gloves_fancy_worn.json'
+
 //
 // UNDER
 //

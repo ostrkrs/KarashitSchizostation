@@ -128,7 +128,7 @@
 
 	uniform = /obj/item/clothing/under/color/grey
 	back = /obj/item/storage/backpack
-	gloves = /obj/item/clothing/gloves/color/yellow
+	gloves = /obj/item/clothing/gloves/insulated
 	mask = /obj/item/clothing/mask/gas
 	belt = /obj/item/storage/belt
 	l_hand = /obj/item/melee/baton/security/cattleprod

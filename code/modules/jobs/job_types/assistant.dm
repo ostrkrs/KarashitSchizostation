@@ -26,7 +26,7 @@ Assistant
 	mail_goodies = list(
 		/obj/effect/spawner/random/food_or_drink/donkpockets = 10,
 		/obj/item/clothing/mask/gas = 10,
-		/obj/item/clothing/gloves/color/fyellow = 7,
+		/obj/item/clothing/gloves/insulated/crap = 7,
 		/obj/item/choice_beacon/music = 5,
 		/obj/item/crowbar/large = 1
 	)

@@ -3068,11 +3068,11 @@
 /area/shuttle/sbc_starfury)
 "kO" = (
 /obj/structure/table/reinforced,
-/obj/item/clothing/gloves/color/yellow{
+/obj/item/clothing/gloves/insulated{
 	pixel_x = -1;
 	pixel_y = 2
 	},
-/obj/item/clothing/gloves/color/yellow{
+/obj/item/clothing/gloves/insulated{
 	pixel_x = 1;
 	pixel_y = -1
 	},

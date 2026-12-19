@@ -140,11 +140,11 @@
 /area/template_noop)
 "E" = (
 /obj/structure/rack,
-/obj/item/clothing/gloves/color/fyellow{
+/obj/item/clothing/gloves/insulated/crap{
 	pixel_x = 4;
 	pixel_y = 2
 	},
-/obj/item/clothing/gloves/color/fyellow{
+/obj/item/clothing/gloves/insulated/crap{
 	pixel_x = -1;
 	pixel_y = -3
 	},

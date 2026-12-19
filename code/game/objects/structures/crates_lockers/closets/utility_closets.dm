@@ -117,7 +117,7 @@
 
 	// Since they're a traitor objective, they have to be generated immediately.
 	if(prob(5))
-		new /obj/item/clothing/gloves/color/yellow(src)
+		new /obj/item/clothing/gloves/insulated(src)
 
 /*
  * Radiation Closet

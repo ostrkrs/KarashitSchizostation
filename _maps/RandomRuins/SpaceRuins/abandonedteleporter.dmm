@@ -32,7 +32,7 @@
 /area/ruin/space/abandoned_tele)
 "i" = (
 /obj/structure/rack,
-/obj/item/clothing/gloves/color/yellow,
+/obj/item/clothing/gloves/insulated,
 /turf/open/floor/plating/airless,
 /area/ruin/space/abandoned_tele)
 "j" = (

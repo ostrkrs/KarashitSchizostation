@@ -471,7 +471,7 @@
 		/obj/item/restraints/handcuffs/cable/zipties,
 		/obj/item/saw,
 		/obj/item/scalpel,
-		/obj/item/clothing/gloves/color/yellow,
+		/obj/item/clothing/gloves/insulated,
 		/obj/item/melee/baton/security,
 		/obj/item/clothing/glasses/sunglasses,
 	)

@@ -4342,7 +4342,7 @@
 	network = list("uo45")
 	},
 /obj/structure/table,
-/obj/item/clothing/gloves/color/yellow,
+/obj/item/clothing/gloves/insulated,
 /obj/item/storage/toolbox/mechanical{
 	pixel_y = 5
 	},

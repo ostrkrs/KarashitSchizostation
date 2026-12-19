@@ -2424,7 +2424,7 @@
 /area/awaymission/museum)
 "ty" = (
 /obj/structure/table,
-/obj/item/clothing/gloves/color/yellow{
+/obj/item/clothing/gloves/insulated{
 	name = "fake stungloves";
 	desc = "A crude replica of stungloves. Essentially gloves wrapped with wire. Extremely unsafe.";
 	siemens_coefficient = 10
@@ -4260,7 +4260,7 @@
 /obj/structure/transport/linear/tram/slow,
 /obj/structure/thermoplastic/light,
 /obj/effect/spawner/random/structure/closet_empty/crate/with_loot,
-/obj/item/clothing/gloves/color/yellow,
+/obj/item/clothing/gloves/insulated,
 /turf/open/chasm/true/no_smooth,
 /area/awaymission/museum)
 "IC" = (

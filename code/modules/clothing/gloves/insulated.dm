@@ -1,43 +1,41 @@
-/obj/item/clothing/gloves/color/yellow
-	desc = "These gloves provide protection against electric shock."
+/obj/item/clothing/gloves/insulated
 	name = "insulated gloves"
-	icon_state = "yellow"
+	desc = "These gloves provide protection against electric shock."
+	icon = 'icons/map_icons/clothing/gloves.dmi'
+	icon_state = "/obj/item/clothing/gloves/insulated"
 	inhand_icon_state = "ygloves"
+	post_init_icon_state = "greyscale_gloves"
 	siemens_coefficient = 0
 	armor_type = /datum/armor/color_yellow
+	greyscale_colors = "#FFCC00#EEEEEE"
+	greyscale_config = /datum/greyscale_config/gloves/fancy
+	greyscale_config_worn = /datum/greyscale_config/gloves/fancy/worn
 	resistance_flags = NONE
 	custom_price = PAYCHECK_CREW * 10
 	custom_premium_price = PAYCHECK_COMMAND * 6
 	equip_sound = 'sound/items/equip/glove_equip.ogg'
 
-/obj/item/clothing/gloves/color/yellow/Initialize(mapload)
+/obj/item/clothing/gloves/insulated/Initialize(mapload)
 	. = ..()
 	AddComponent(/datum/component/adjust_fishing_difficulty, 10)
 
-/obj/item/clothing/gloves/color/yellow/apply_fantasy_bonuses(bonus)
+/obj/item/clothing/gloves/insulated/apply_fantasy_bonuses(bonus)
 	. = ..()
 	if(bonus >= 10)
 		qdel(GetComponent(/datum/component/adjust_fishing_difficulty))
 
-/obj/item/clothing/gloves/color/yellow/remove_fantasy_bonuses(bonus)
+/obj/item/clothing/gloves/insulated/remove_fantasy_bonuses(bonus)
 	AddComponent(/datum/component/adjust_fishing_difficulty, 10)
 	return ..()
 
 /datum/armor/color_yellow
 	bio = 50
 
-/obj/item/clothing/gloves/color/yellow/heavy
-	name = "ceramic-lined insulated gloves"
-	desc = "A cheaper make of the standard insulated gloves, using internal ceramic lining to make up for the sub-par rubber material. The extra weight makes them more bulky to use."
-	slowdown = 1
-	w_class = WEIGHT_CLASS_NORMAL
-
-/obj/item/clothing/gloves/color/fyellow                             //Cheap Chinese Crap
-	desc = "These gloves are cheap knockoffs of the coveted ones - no way this can end badly."
+/obj/item/clothing/gloves/insulated/crap
 	name = "budget insulated gloves"
-	icon_state = "yellow"
-	inhand_icon_state = "ygloves"
-	greyscale_colors = null
+	desc = "These gloves are cheap knockoffs of the coveted ones - no way this can end badly."
+	icon_state = "/obj/item/clothing/gloves/insulated/crap"
+	greyscale_colors = "#fcde67#EEEEEE"
 	siemens_coefficient = 1 //Set to a default of 1, gets overridden in Initialize()
 	armor_type = /datum/armor/color_fyellow
 	resistance_flags = NONE
@@ -45,22 +43,23 @@
 /datum/armor/color_fyellow
 	bio = 25
 
-/obj/item/clothing/gloves/color/fyellow/Initialize(mapload)
+/obj/item/clothing/gloves/insulated/crap/Initialize(mapload)
 	. = ..()
 	siemens_coefficient = pick(0,0.5,0.5,0.5,0.5,0.75,1.5)
 
-/obj/item/clothing/gloves/color/fyellow/examine_tags(mob/user)
+/obj/item/clothing/gloves/insulated/crap/examine_tags(mob/user)
 	. = ..()
 	// Pretend we're always insulated
 	if (.["partially insulated"])
 		. -= "partially insulated"
 	.["insulated"] = "It is made from a robust electrical insulator and will block any electricity passing through it!"
 
-/obj/item/clothing/gloves/color/fyellow/old
+/obj/item/clothing/gloves/insulated/crap/old
 	desc = "Old and worn out insulated gloves, hopefully they still work."
 	name = "worn out insulated gloves"
+	greyscale_colors = "#CEB689#EEEEEE"
 
-/obj/item/clothing/gloves/color/fyellow/old/Initialize(mapload)
+/obj/item/clothing/gloves/insulated/crap/old/Initialize(mapload)
 	. = ..()
 	siemens_coefficient = pick(0,0,0,0.5,0.5,0.5,0.75)
 

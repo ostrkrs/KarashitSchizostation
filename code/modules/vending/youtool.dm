@@ -21,14 +21,14 @@
 		/obj/item/clothing/ears/earmuffs = 1,
 	)
 	contraband = list(
-		/obj/item/clothing/gloves/color/fyellow = 2,
+		/obj/item/clothing/gloves/insulated/crap = 2,
 	)
 	premium = list(
 		/obj/item/storage/belt/utility = 2,
 		/obj/item/multitool = 2,
 		/obj/item/welder_tank/large = 3,
 		/obj/item/clothing/head/utility/welding = 2,
-		/obj/item/clothing/gloves/color/yellow = 1,
+		/obj/item/clothing/gloves/insulated = 1,
 	)
 	refill_canister = /obj/item/vending_refill/youtool
 	default_price = PAYCHECK_CREW

@@ -316,7 +316,7 @@
 	shoes = /obj/item/clothing/shoes/magboots
 	head = /obj/item/clothing/head/utility/hardhat
 	back = /obj/item/fireaxe
-	gloves = /obj/item/clothing/gloves/color/yellow
+	gloves = /obj/item/clothing/gloves/insulated
 
 /datum/outfit/deathmatch_loadout/battler/scientist
 	name = "Deathmatch: Scientist"

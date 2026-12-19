@@ -973,7 +973,7 @@
 /area/ruin/space/has_grav/hotel/dock)
 "jg" = (
 /obj/structure/cable,
-/obj/item/clothing/gloves/color/yellow,
+/obj/item/clothing/gloves/insulated,
 /obj/structure/rack,
 /turf/open/floor/plating,
 /area/ruin/space/has_grav/hotel/power)
