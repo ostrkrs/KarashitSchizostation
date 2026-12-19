@@ -314,10 +314,13 @@ GLOBAL_LIST_INIT(all_loadout_categories, init_loadout_categories())
 	// Mothblocks is hellbent on recolorable and reskinnable being only tooltips for items for visual clarity, so ask her before changing these
 	var/list/displayed_text = list()
 	if(can_be_greyscale)
-		displayed_text[FA_ICON_PALETTE] = "Recolorable"
+		displayed_text[FA_ICON_PALETTE] = "Recolourable"
 
 	if(can_be_reskinned)
 		displayed_text[FA_ICON_SWATCHBOOK] = "Reskinnable"
+
+	if(can_be_named)
+		displayed_text[FA_ICON_PEN_CLIP] = "Renamable"
 
 	return displayed_text
 
