@@ -291,6 +291,16 @@
 	resistance_flags = NONE
 
 /obj/item/clothing/gloves/fire_resistant/fancy
+	icon_state = "/obj/item/clothing/gloves/fire_resistant/fancy"
+	post_init_icon_state = "greyscale_gloves"
+	greyscale_colors = "#2f2e31#EEEEEE"
+	greyscale_config = /datum/greyscale_config/gloves/fancy
+	greyscale_config_worn = /datum/greyscale_config/gloves/fancy/worn
+
+/obj/item/clothing/gloves/fire_resistant/fancy/brown
+	name = "work gloves"
+	icon_state = "/obj/item/clothing/gloves/fire_resistant/fancy/brown"
+	greyscale_colors = "#8B633B#EEEEEE"
 
 /obj/item/clothing/gloves/fire_resistant/security
 	name = "security gloves"

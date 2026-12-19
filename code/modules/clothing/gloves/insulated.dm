@@ -57,6 +57,7 @@
 /obj/item/clothing/gloves/insulated/crap/old
 	desc = "Old and worn out insulated gloves, hopefully they still work."
 	name = "worn out insulated gloves"
+	icon_state = "/obj/item/clothing/gloves/insulated/crap/old"
 	greyscale_colors = "#CEB689#EEEEEE"
 
 /obj/item/clothing/gloves/insulated/crap/old/Initialize(mapload)

@@ -19,6 +19,7 @@
 		/obj/item/flashlight/glowstick = 6,
 		/obj/item/flashlight/cell_powered = 5,
 		/obj/item/clothing/ears/earmuffs = 1,
+		/obj/item/clothing/gloves/fire_resistant/fancy/brown = 4,
 	)
 	contraband = list(
 		/obj/item/clothing/gloves/insulated/crap = 2,
