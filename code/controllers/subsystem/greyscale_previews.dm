@@ -26,6 +26,7 @@ SUBSYSTEM_DEF(greyscale_previews)
 		"turfs" = /turf, // None of these yet but it's harmless to be prepared
 		"mobs" = /mob, // Ditto
 		"clothing/accessory" = /obj/item/clothing/accessory,
+		"clothing/gloves" = /obj/item/clothing/gloves,
 		"clothing/head/beret" = /obj/item/clothing/head/beret,
 		"clothing/head/_head" = /obj/item/clothing/head,
 		"clothing/mask" = /obj/item/clothing/mask,
@@ -38,7 +39,6 @@ SUBSYSTEM_DEF(greyscale_previews)
 		"clothing/under/dress" = /obj/item/clothing/under/dress,
 		"clothing/under/_under" = /obj/item/clothing/under,
 		"clothing/_clothing" = /obj/item/clothing,
-		"clothing/gloves" = /obj/item/clothing/gloves/color,
 		"items/encryptionkey" = /obj/item/encryptionkey,
 		"items/pda" = /obj/item/modular_computer/pda,
 		"items/_item" = /obj/item,
