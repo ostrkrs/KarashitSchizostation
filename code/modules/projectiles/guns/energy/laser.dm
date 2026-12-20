@@ -81,7 +81,7 @@
 /obj/item/gun/energy/laser/hos
 	name = "\improper X-01 MultiPhase Energy Gun"
 	desc = "This is an expensive, modern recreation of an antique laser gun. This gun has several unique firemodes, but lacks the ability to recharge over time."
-	cell_type = /obj/item/stock_parts/power_store/cell/hos_gun
+	cell_type = /obj/item/stock_parts/power_store/cell/weapon/hos_gun
 	icon_state = "hoslaser"
 	w_class = WEIGHT_CLASS_NORMAL
 	force = 10

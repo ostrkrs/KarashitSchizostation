@@ -592,15 +592,11 @@
 	if(!prohibited_cells)
 		prohibited_cells = typecacheof(list(
 			/obj/item/stock_parts/power_store/cell/device,
-			/obj/item/stock_parts/power_store/cell/device/upgraded,
-			/obj/item/stock_parts/power_store/cell/secborg,
-			/obj/item/stock_parts/power_store/cell/mini_egun,
-			/obj/item/stock_parts/power_store/cell/hos_gun,
-			/obj/item/stock_parts/power_store/cell/pulse,
 			/obj/item/stock_parts/power_store/cell/ethereal,
 			/obj/item/stock_parts/power_store/cell/crystal_cell,
 			/obj/item/stock_parts/power_store/cell/emergency_light,
 			/obj/item/stock_parts/power_store/cell/lead,
+			/obj/item/stock_parts/power_store/cell/weapon,
 		))
 
 	update_appearance()

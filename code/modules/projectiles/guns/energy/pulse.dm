@@ -10,7 +10,7 @@
 	obj_flags = CONDUCTS_ELECTRICITY
 	slot_flags = ITEM_SLOT_BACK
 	ammo_type = list(/obj/item/ammo_casing/energy/laser/pulse, /obj/item/ammo_casing/energy/electrode, /obj/item/ammo_casing/energy/laser)
-	cell_type = /obj/item/stock_parts/power_store/cell/pulse
+	cell_type = /obj/item/stock_parts/power_store/cell/weapon/pulse
 
 /obj/item/gun/energy/pulse/Initialize(mapload)
 	. = ..()
@@ -44,7 +44,7 @@
 	icon_state = "pulse_carbine"
 	worn_icon_state = "gun"
 	inhand_icon_state = null
-	cell_type = /obj/item/stock_parts/power_store/cell/pulse/carbine
+	cell_type = /obj/item/stock_parts/power_store/cell/weapon/pulse/carbine
 
 /obj/item/gun/energy/pulse/carbine/add_seclight_point()
 	AddComponent(/datum/component/seclite_attachable, \
@@ -80,7 +80,7 @@
 	icon_state = "pulse_pistol"
 	worn_icon_state = "gun"
 	inhand_icon_state = "gun"
-	cell_type = /obj/item/stock_parts/power_store/cell/pulse/pistol
+	cell_type = /obj/item/stock_parts/power_store/cell/weapon/pulse/pistol
 
 /obj/item/gun/energy/pulse/pistol/taserless
 	ammo_type = list(/obj/item/ammo_casing/energy/laser/pulse, /obj/item/ammo_casing/energy/laser)

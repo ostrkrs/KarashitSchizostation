@@ -5,7 +5,7 @@
 
 	/// What type of power cell this uses
 	var/obj/item/stock_parts/power_store/cell
-	var/cell_type = /obj/item/stock_parts/power_store/cell
+	var/cell_type = /obj/item/stock_parts/power_store/cell/weapon
 	///Can it be charged in a recharger?
 	var/can_charge = TRUE
 	///set to true so the gun is given an empty cell

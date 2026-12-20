@@ -50,48 +50,14 @@
 	empty = TRUE
 
 /obj/item/stock_parts/power_store/cell/device/upgraded
-	name = "upgraded device power cell"
-	desc = "A power cell with a slightly higher capacity than normal!"
+	name = "large device power cell"
+	desc = "A rechargeable power cell with a slightly higher capacity than normal!"
 	icon_state = "9v_cell"
 	maxcharge = STANDARD_CELL_CHARGE * 1.5
 	custom_materials = list(/datum/material/iron = SMALL_MATERIAL_AMOUNT * 5, /datum/material/glass =SMALL_MATERIAL_AMOUNT * 0.5)
 
-/obj/item/stock_parts/power_store/cell/device/upgraded/Initialize(mapload)
-	AddElement(/datum/element/update_icon_blocker)
-	return ..()
-
 /obj/item/stock_parts/power_store/cell/device/upgraded/empty
 	empty = TRUE
-
-/obj/item/stock_parts/power_store/cell/secborg
-	name = "security borg rechargeable D cell"
-	maxcharge = STANDARD_CELL_CHARGE * 0.6
-	custom_materials = list(/datum/material/glass=SMALL_MATERIAL_AMOUNT*0.4)
-
-/obj/item/stock_parts/power_store/cell/secborg/empty
-	empty = TRUE
-
-/obj/item/stock_parts/power_store/cell/mini_egun
-	name = "miniature energy gun power cell"
-	maxcharge = STANDARD_CELL_CHARGE * 0.6
-
-/obj/item/stock_parts/power_store/cell/hos_gun
-	name = "X-01 multiphase energy gun power cell"
-	maxcharge = STANDARD_CELL_CHARGE * 1.2
-
-/obj/item/stock_parts/power_store/cell/pulse //200 pulse shots
-	name = "pulse rifle power cell"
-	emp_damage_modifier = 0.5
-	maxcharge = STANDARD_CELL_CHARGE * 40
-	chargerate = STANDARD_CELL_RATE * 0.75
-
-/obj/item/stock_parts/power_store/cell/pulse/carbine //25 pulse shots
-	name = "pulse carbine power cell"
-	maxcharge = STANDARD_CELL_CHARGE * 5
-
-/obj/item/stock_parts/power_store/cell/pulse/pistol //10 pulse shots
-	name = "pulse pistol power cell"
-	maxcharge = STANDARD_CELL_CHARGE * 2
 
 /obj/item/stock_parts/power_store/cell/ninja
 	name = "black power cell"
@@ -253,3 +219,80 @@
 /obj/item/stock_parts/power_store/cell/ethereal/examine(mob/user)
 	. = ..()
 	CRASH("[src.type] got examined by [user]")
+
+/obj/item/stock_parts/power_store/cell/weapon
+	name = "weapon cell"
+	desc = "Cell designed for power consuming weapons."
+	icon_state = "weapon_cell1"
+	custom_materials = list(/datum/material/iron = SMALL_MATERIAL_AMOUNT * 2.5, /datum/material/glass =SMALL_MATERIAL_AMOUNT * 0.25)
+
+/obj/item/stock_parts/power_store/cell/weapon/Initialize(mapload)
+	AddElement(/datum/element/update_icon_blocker)
+	return ..()
+
+/obj/item/stock_parts/power_store/cell/weapon/empty
+	empty = TRUE
+
+/obj/item/stock_parts/power_store/cell/weapon/standard
+	name = "standard-capacity weapon cell"
+	desc = "Cell designed for power consuming weapons. Rated for 40 shots."
+	icon_state = "weapon_cell2"
+	maxcharge = STANDARD_CELL_CHARGE * 2
+
+/obj/item/stock_parts/power_store/cell/weapon/standard/empty
+	empty = TRUE
+
+/obj/item/stock_parts/power_store/cell/weapon/high
+	name = "high-capacity weapon cell"
+	desc = "Cell designed for power consuming weapons. Rated for 80 shots."
+	icon_state = "weapon_cell3"
+	maxcharge = STANDARD_CELL_CHARGE * 4
+
+/obj/item/stock_parts/power_store/cell/weapon/high/empty
+	empty = TRUE
+
+/obj/item/stock_parts/power_store/cell/weapon/super
+	name = "super-capacity weapon cell"
+	desc = "Cell designed for power consuming weapons. Rated for 160 shots."
+	icon_state = "weapon_cell4"
+	maxcharge = STANDARD_CELL_CHARGE * 8
+
+/obj/item/stock_parts/power_store/cell/weapon/super/empty
+	empty = TRUE
+
+/obj/item/stock_parts/power_store/cell/weapon/infinite
+	name = "infinite-capacity weapon cell"
+	icon_state = "weapon_cell_inf"
+	emp_damage_modifier = 0
+	maxcharge = INFINITY //little disappointing if you examine it and it's not huge
+	chargerate = INFINITY
+	ratingdesc = FALSE
+
+/obj/item/stock_parts/power_store/cell/weapon/infinite/use(used, force = FALSE)
+	return TRUE
+
+/obj/item/stock_parts/power_store/cell/weapon/hos_gun
+	name = "X-01 multiphase energy gun power cell"
+	maxcharge = STANDARD_CELL_CHARGE * 1.2
+
+/obj/item/stock_parts/power_store/cell/weapon/pulse //200 pulse shots
+	name = "pulse rifle power cell"
+	emp_damage_modifier = 0.5
+	maxcharge = STANDARD_CELL_CHARGE * 40
+	chargerate = STANDARD_CELL_RATE * 0.75
+
+/obj/item/stock_parts/power_store/cell/weapon/pulse/carbine //25 pulse shots
+	name = "pulse carbine power cell"
+	maxcharge = STANDARD_CELL_CHARGE * 5
+
+/obj/item/stock_parts/power_store/cell/weapon/pulse/pistol //10 pulse shots
+	name = "pulse pistol power cell"
+	maxcharge = STANDARD_CELL_CHARGE * 2
+
+/obj/item/stock_parts/power_store/cell/weapon/secborg
+	name = "security borg rechargeable D cell"
+	maxcharge = STANDARD_CELL_CHARGE * 0.6
+	custom_materials = list(/datum/material/glass=SMALL_MATERIAL_AMOUNT*0.4)
+
+/obj/item/stock_parts/power_store/cell/weapon/secborg/empty
+	empty = TRUE
