@@ -85,7 +85,7 @@
 /obj/projectile/bullet/c160smart
 	name = ".160 smart bullet"
 	icon_state = "smartgun"
-	damage = 10
+	damage = 8
 	embed_type = /datum/embedding/bullet/c160smart
 	speed = 2
 	homing_turn_speed = 5

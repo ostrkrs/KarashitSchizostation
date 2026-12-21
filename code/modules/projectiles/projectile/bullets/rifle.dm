@@ -20,7 +20,7 @@
 
 /obj/projectile/bullet/strilka310
 	name = ".310 Strilka bullet"
-	damage = 60
+	damage = 50
 	armour_penetration = 10
 	wound_bonus = -45
 	wound_falloff_tile = 0
