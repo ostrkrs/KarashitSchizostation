@@ -78,7 +78,7 @@
 	inhand_icon_state = "arg"
 	w_class = WEIGHT_CLASS_BULKY
 	accepted_magazine_type = /obj/item/ammo_box/magazine/smg46mm_wt550
-	burst_delay = 2
+	burst_delay = 1.5
 	can_suppress = FALSE
 	burst_size = 1
 	actions_types = list()
