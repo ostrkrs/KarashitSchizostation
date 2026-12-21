@@ -6,4 +6,11 @@
 
 /obj/item/ammo_casing/coilgun/Initialize(mapload)
 	. = ..()
-	AddElement(/datum/element/caseless, TRUE)
+	AddElement(/datum/element/caseless)
+
+/obj/item/ammo_casing/coilgun/flechette
+	name = "ferromagnetic flechette"
+	icon_state = "coilgun_flechettes"
+	projectile_type = /obj/projectile/bullet/coilgun_flechette
+	pellets = 5
+	variance = 13

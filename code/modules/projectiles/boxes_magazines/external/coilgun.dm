@@ -8,3 +8,8 @@
 	max_ammo = 20
 	multiple_sprites = AMMO_BOX_FULL_EMPTY
 	multiple_sprite_use_base = TRUE
+
+/obj/item/ammo_box/magazine/coilgun/flechettes
+	name = "coilgun magazine (Flechettes)"
+	desc = "A magazine holding ferromagnetic flechette cases."
+	ammo_type = /obj/item/ammo_casing/coilgun/flechette

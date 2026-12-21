@@ -237,13 +237,15 @@
 	armour_penetration = 40
 	wound_bonus = -20
 	wound_falloff_tile = -2
+	sharpness = SHARP_EDGED
 
-/datum/embedding/coilgun_dart
-	embed_chance = 60
-	fall_chance = 2
-	jostle_chance = 2
-	ignore_throwspeed_threshold = TRUE
-	pain_stam_pct = 0.4
-	pain_mult = 4
-	jostle_pain_mult = 2
-	rip_time = 1 SECONDS
+/obj/projectile/bullet/coilgun_flechette
+	name = "ferromagnetic flechette"
+	icon_state = "coilgun"
+	damage = 8
+	wound_bonus = 8
+	exposed_wound_bonus = 12
+	wound_falloff_tile = -1
+	damage_falloff_tile = -0.25
+	sharpness = SHARP_EDGED
+	weak_against_armour = TRUE
