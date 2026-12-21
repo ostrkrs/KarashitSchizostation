@@ -17,9 +17,9 @@
 /obj/item/shrapnel/bullet // bullets
 	name = "bullet"
 	icon_state = "bullet_broken"
+	drop_sound = 'sound/items/weapons/gun/general/metal_casing_drop.ogg'
 	sharpness = NONE
 	embed_type = null
-	item_flags = NONE
 
 /obj/item/shrapnel/plastic
 	name = "plastic shard"
@@ -30,9 +30,9 @@
 /obj/item/shrapnel/coilgun
 	name = "broken ferromagnetic dart"
 	icon_state = "coilgun_dart_broken"
+	drop_sound = 'sound/items/weapons/gun/general/metal_casing_drop.ogg'
 	sharpness = NONE
 	embed_type = null
-	item_flags = NONE
 
 /obj/projectile/bullet/shrapnel
 	name = "flying shrapnel shard"
