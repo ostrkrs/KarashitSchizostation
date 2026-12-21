@@ -242,7 +242,7 @@
 /obj/projectile/bullet/coilgun_flechette
 	name = "ferromagnetic flechette"
 	icon_state = "coilgun"
-	damage = 8
+	damage = 5
 	wound_bonus = 8
 	exposed_wound_bonus = 12
 	wound_falloff_tile = -1
