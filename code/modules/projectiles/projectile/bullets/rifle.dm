@@ -228,24 +228,3 @@
 	desc = "doink!"
 	damage_type = BRUTE
 	icon_state = "paperball"
-
-// Coilgun
-/obj/projectile/bullet/coilgun_dart
-	name = "ferromagnetic bolt"
-	icon_state = "coilgun"
-	damage = 20
-	armour_penetration = 40
-	wound_bonus = -20
-	wound_falloff_tile = -2
-	sharpness = SHARP_EDGED
-
-/obj/projectile/bullet/coilgun_flechette
-	name = "ferromagnetic flechette"
-	icon_state = "coilgun"
-	damage = 5
-	wound_bonus = 8
-	exposed_wound_bonus = 12
-	wound_falloff_tile = -1
-	damage_falloff_tile = -0.25
-	sharpness = SHARP_EDGED
-	weak_against_armour = TRUE

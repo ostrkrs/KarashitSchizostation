@@ -13,4 +13,4 @@
 	icon_state = "coilgun_flechettes"
 	projectile_type = /obj/projectile/bullet/coilgun_flechette
 	pellets = 5
-	variance = 13
+	variance = 12

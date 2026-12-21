@@ -16,16 +16,23 @@
 
 /obj/item/shrapnel/bullet // bullets
 	name = "bullet"
-	icon = 'icons/obj/weapons/guns/ammo.dmi'
-	icon_state = "s-casing"
+	icon_state = "bullet_broken"
+	sharpness = NONE
 	embed_type = null
+	item_flags = NONE
 
 /obj/item/shrapnel/plastic
 	name = "plastic shard"
 	custom_materials = list(/datum/material/plastic = SMALL_MATERIAL_AMOUNT * 0.5)
 	icon_state = "titaniummedium"
-	sharpness = SHARP_EDGED
 	embed_type = /datum/embedding/shrapnel
+
+/obj/item/shrapnel/coilgun
+	name = "broken ferromagnetic dart"
+	icon_state = "coilgun_dart_broken"
+	sharpness = NONE
+	embed_type = null
+	item_flags = NONE
 
 /obj/projectile/bullet/shrapnel
 	name = "flying shrapnel shard"
