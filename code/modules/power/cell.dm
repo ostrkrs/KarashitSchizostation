@@ -220,10 +220,12 @@
 	. = ..()
 	CRASH("[src.type] got examined by [user]")
 
+
 /obj/item/stock_parts/power_store/cell/weapon
-	name = "weapon cell"
+	name = "basic weapon cell"
 	desc = "Cell designed for power consuming weapons."
 	icon_state = "weapon_cell1"
+	maxcharge = STANDARD_CELL_CHARGE * 4
 	custom_materials = list(/datum/material/iron = SMALL_MATERIAL_AMOUNT * 2.5, /datum/material/glass =SMALL_MATERIAL_AMOUNT * 0.25)
 
 /obj/item/stock_parts/power_store/cell/weapon/Initialize(mapload)
@@ -235,27 +237,24 @@
 
 /obj/item/stock_parts/power_store/cell/weapon/standard
 	name = "standard-capacity weapon cell"
-	desc = "Cell designed for power consuming weapons. Rated for 40 shots."
 	icon_state = "weapon_cell2"
-	maxcharge = STANDARD_CELL_CHARGE * 2
+	maxcharge = STANDARD_CELL_CHARGE * 8
 
 /obj/item/stock_parts/power_store/cell/weapon/standard/empty
 	empty = TRUE
 
 /obj/item/stock_parts/power_store/cell/weapon/high
 	name = "high-capacity weapon cell"
-	desc = "Cell designed for power consuming weapons. Rated for 80 shots."
 	icon_state = "weapon_cell3"
-	maxcharge = STANDARD_CELL_CHARGE * 4
+	maxcharge = STANDARD_CELL_CHARGE * 16
 
 /obj/item/stock_parts/power_store/cell/weapon/high/empty
 	empty = TRUE
 
 /obj/item/stock_parts/power_store/cell/weapon/super
 	name = "super-capacity weapon cell"
-	desc = "Cell designed for power consuming weapons. Rated for 160 shots."
 	icon_state = "weapon_cell4"
-	maxcharge = STANDARD_CELL_CHARGE * 8
+	maxcharge = STANDARD_CELL_CHARGE * 32
 
 /obj/item/stock_parts/power_store/cell/weapon/super/empty
 	empty = TRUE
@@ -264,7 +263,7 @@
 	name = "infinite-capacity weapon cell"
 	icon_state = "weapon_cell_inf"
 	emp_damage_modifier = 0
-	maxcharge = INFINITY //little disappointing if you examine it and it's not huge
+	maxcharge = INFINITY
 	chargerate = INFINITY
 	ratingdesc = FALSE
 

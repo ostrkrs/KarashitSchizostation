@@ -10,7 +10,7 @@
 	var/can_charge = TRUE
 	///set to true so the gun is given an empty cell
 	var/dead_cell = FALSE
-	var/power_use_amount = LASER_SHOTS(20, STANDARD_CELL_CHARGE)
+	var/power_use_amount = LASER_SHOTS(20, STANDARD_CELL_CHARGE * 4)
 
 /obj/item/gun/ballistic/powered/Initialize(mapload)
 	. = ..()
@@ -28,7 +28,7 @@
 /obj/item/gun/ballistic/powered/attack_hand_secondary(mob/user, list/modifiers)
 	if(!cell)
 		return
-	balloon_alert(user, "removed cell")
+	balloon_alert(user, "cell removed")
 	user.put_in_hands(cell)
 	cell = NONE
 	return SECONDARY_ATTACK_CANCEL_ATTACK_CHAIN
@@ -39,7 +39,7 @@
 			to_chat(user, span_warning("\The [src] already has a cell inserted - remove it first."))
 			return TRUE
 		cell = tool
-		balloon_alert(user, "inserted cell")
+		balloon_alert(user, "cell inserted")
 		user.transferItemToLoc(tool, src)
 		playsound(src, 'sound/items/handling/component_drop.ogg', 50)
 		update_icon()

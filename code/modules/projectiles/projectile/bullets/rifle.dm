@@ -228,3 +228,22 @@
 	desc = "doink!"
 	damage_type = BRUTE
 	icon_state = "paperball"
+
+// Coilgun
+/obj/projectile/bullet/coilgun_dart
+	name = "ferromagnetic bolt"
+	icon_state = "coilgun"
+	damage = 20
+	armour_penetration = 40
+	wound_bonus = -20
+	wound_falloff_tile = -2
+
+/datum/embedding/coilgun_dart
+	embed_chance = 60
+	fall_chance = 2
+	jostle_chance = 2
+	ignore_throwspeed_threshold = TRUE
+	pain_stam_pct = 0.4
+	pain_mult = 4
+	jostle_pain_mult = 2
+	rip_time = 1 SECONDS

@@ -1,0 +1,10 @@
+/obj/item/ammo_box/magazine/coilgun
+	name = "coilgun magazine (Darts)"
+	desc = "A magazine holding ferromagnetic darts."
+	icon_state = "10mm"
+	base_icon_state = "10mm"
+	ammo_type = /obj/item/ammo_casing/coilgun
+	caliber = CALIBER_COILGUN
+	max_ammo = 20
+	multiple_sprites = AMMO_BOX_FULL_EMPTY
+	multiple_sprite_use_base = TRUE

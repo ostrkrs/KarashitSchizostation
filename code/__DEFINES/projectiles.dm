@@ -46,6 +46,8 @@
 #define CALIBER_ARROW "arrow"
 /// The caliber used by the harpoon gun.
 #define CALIBER_HARPOON "harpoon"
+/// The caliber used by coilguns.
+#define CALIBER_COILGUN "coilgun"
 /// The caliber used by the rebar crossbow.
 #define CALIBER_REBAR "sharpened rod"
 /// The caliber used by the meat hook.
