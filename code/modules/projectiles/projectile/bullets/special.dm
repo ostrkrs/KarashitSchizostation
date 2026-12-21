@@ -41,7 +41,7 @@
 	name = "ferromagnetic dart"
 	icon_state = "coilgun"
 	damage = 30
-	armour_penetration = 50
+	armour_penetration = 60
 	wound_falloff_tile = -5
 	damage_falloff_tile = -1
 	sharpness = SHARP_EDGED
@@ -52,8 +52,8 @@
 /obj/projectile/bullet/coilgun_flechette
 	name = "ferromagnetic flechette"
 	icon_state = "coilgun"
-	damage = 10
-	exposed_wound_bonus = 12
+	damage = 13
+	exposed_wound_bonus = 20
 	wound_falloff_tile = -1
 	damage_falloff_tile = -0.5
 	shrapnel_type = /obj/item/shrapnel/coilgun
@@ -66,4 +66,3 @@
 	embed_chance = 5
 	jostle_chance = 2
 	ignore_throwspeed_threshold = TRUE
-	rip_time = 1 SECONDS
