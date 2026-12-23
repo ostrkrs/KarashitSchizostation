@@ -37,7 +37,6 @@
 
 /obj/item/gun/ballistic/powered/update_overlays()
 	. = ..()
-
 	if(cell)
 		. += "[icon_state]_cell"
 		if(display_charge)
@@ -45,6 +44,9 @@
 				. += "[icon_state]_charge_0"
 			else
 				. += "[icon_state]_charge_[CEILING(cell.percent(), 25)]"
+
+	else if(!cell && display_charge)
+		. += "[icon_state]_charge_0"
 
 /obj/item/gun/ballistic/powered/attack_hand_secondary(mob/user, list/modifiers)
 	if(!cell)
