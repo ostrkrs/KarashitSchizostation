@@ -5,7 +5,7 @@
 	base_icon_state = "coilgun_mag"
 	ammo_type = /obj/item/ammo_casing/coilgun
 	caliber = CALIBER_COILGUN
-	max_ammo = 20
+	max_ammo = 10
 	multiple_sprites = AMMO_BOX_FULL_EMPTY
 	multiple_sprite_use_base = TRUE
 

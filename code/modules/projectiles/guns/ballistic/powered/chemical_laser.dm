@@ -2,7 +2,6 @@
 	name = "chemical laser gun"
 	desc = "A gun that uses chemicals to fire high-power beams of energy."
 	icon_state = "chemlaser"
-	base_icon_state = "chemlaser"
 	inhand_icon_state = "riotshotgun"
 	fire_sound = 'sound/items/weapons/laser.ogg'
 	accepted_magazine_type = /obj/item/ammo_box/magazine/chem_laser
@@ -16,10 +15,13 @@
 	spawn_with_cell = FALSE
 
 /obj/item/gun/ballistic/powered/chemical_laser/brand/irix
-	name = "IRIX Flashpoint X"
-	icon_state = "chemlaser_irix"
+	name = "Irix Flashpoint X"
 	desc = "A chemical laser gun produced by Irix corporation. Don't forget to say \"cheese\"!"
 	manufacturer = CORPORATION_IRIX
+
+/obj/item/gun/ballistic/powered/chemical_laser/brand/irix/update_overlays()
+	. = ..()
+	. += "[icon_state]_irix"
 
 /obj/item/gun/ballistic/powered/chemical_laser/brand/irix/empty
 	spawn_with_magazine = FALSE

@@ -12,7 +12,7 @@
 	/// Whether the gun will spawn with a cell inserted
 	var/spawn_with_cell = TRUE
 	var/display_charge = FALSE
-	var/power_use_amount = LASER_SHOTS(20, STANDARD_CELL_CHARGE * 4)
+	var/power_use_amount = LASER_SHOTS(10, STANDARD_CELL_CHARGE * 4)
 
 /obj/item/gun/ballistic/powered/Initialize(mapload)
 	. = ..()
@@ -38,15 +38,15 @@
 /obj/item/gun/ballistic/powered/update_overlays()
 	. = ..()
 	if(cell)
-		. += "[base_icon_state]_cell"
+		. += "[icon_state]_cell"
 		if(display_charge)
 			if(!cell.charge)
-				. += "[base_icon_state]_charge_0"
+				. += "[icon_state]_charge_0"
 			else
-				. += "[base_icon_state]_charge_[CEILING(cell.percent(), 25)]"
+				. += "[icon_state]_charge_[CEILING(cell.percent(), 25)]"
 
 	else if(!cell && display_charge)
-		. += "[base_icon_state]_charge_0"
+		. += "[icon_state]_charge_0"
 
 /obj/item/gun/ballistic/powered/attack_hand_secondary(mob/user, list/modifiers)
 	if(!cell)
