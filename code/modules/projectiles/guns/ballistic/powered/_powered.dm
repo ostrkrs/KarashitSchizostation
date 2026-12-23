@@ -4,15 +4,19 @@
 	desc = "A ballistic gun that also uses power from cells."
 	icon = 'icons/obj/weapons/guns/wide/ballistic.dmi'
 
-	/// What type of power cell this uses
+	/// Power cell our gun currently holding
 	var/obj/item/stock_parts/power_store/cell
+	/// What type of power cell this gun uses
 	var/cell_type = /obj/item/stock_parts/power_store/cell/weapon
 	/// Set to true so the gun is given an empty cell
 	var/dead_cell = FALSE
 	/// Whether the gun will spawn with a cell inserted
 	var/spawn_with_cell = TRUE
+	/// Whether the gun has an internal cell or a detatchable one
 	var/integrated_cell = FALSE
-	var/display_charge = FALSE
+	/// Whether the sprite has a visible indicator for cell charge
+	var/cell_charge_display = FALSE
+	/// The amount of energy a gun's cell needs to expend to shoot
 	var/power_use_amount = LASER_SHOTS(10, STANDARD_CELL_CHARGE * 4)
 
 /obj/item/gun/ballistic/powered/Initialize(mapload)
@@ -41,13 +45,13 @@
 	if(cell && !integrated_cell)
 		. += "[icon_state]_cell"
 
-	if(cell && display_charge)
+	if(cell && cell_charge_display)
 		if(!cell.charge)
 			. += "[icon_state]_charge_0"
 		else
 			. += "[icon_state]_charge_[CEILING(cell.percent(), 25)]"
 
-	else if(!cell && display_charge)
+	else if(!cell && cell_charge_display)
 		. += "[icon_state]_charge_0"
 
 /obj/item/gun/ballistic/powered/attack_hand_secondary(mob/user, list/modifiers)

@@ -8,7 +8,7 @@
 	w_class = WEIGHT_CLASS_BULKY
 	weapon_weight = WEAPON_HEAVY
 	empty_indicator = TRUE
-	display_charge = TRUE
+	cell_charge_display = TRUE
 
 /obj/item/gun/ballistic/powered/chemical_laser/empty
 	spawn_with_magazine = FALSE
@@ -39,7 +39,7 @@
 	cell_type = /obj/item/stock_parts/power_store/cell/weapon/high
 	w_class = WEIGHT_CLASS_NORMAL
 	weapon_weight = WEAPON_LIGHT
-	display_charge = FALSE
+	cell_charge_display = FALSE
 	integrated_cell = TRUE
 
 /obj/item/gun/ballistic/powered/chemical_laser/pistol/empty

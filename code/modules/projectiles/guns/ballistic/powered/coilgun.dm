@@ -8,7 +8,7 @@
 	w_class = WEIGHT_CLASS_BULKY
 	weapon_weight = WEAPON_HEAVY
 	empty_indicator = TRUE
-	display_charge = TRUE
+	cell_charge_display = TRUE
 	recoil = RECOIL_COILGUN
 
 /obj/item/gun/ballistic/powered/coilgun/empty
