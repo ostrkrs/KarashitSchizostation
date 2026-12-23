@@ -11,6 +11,7 @@
 	var/dead_cell = FALSE
 	/// Whether the gun will spawn with a cell inserted
 	var/spawn_with_cell = TRUE
+	var/display_charge = FALSE
 	var/power_use_amount = LASER_SHOTS(20, STANDARD_CELL_CHARGE * 4)
 
 /obj/item/gun/ballistic/powered/Initialize(mapload)
@@ -24,6 +25,24 @@
 	if(cell && resistance_flags & INDESTRUCTIBLE)
 		cell.resistance_flags |= INDESTRUCTIBLE
 	cell.resistance_flags |= BOMB_PROOF
+
+	if(display_charge)
+		var/capacity_number
+		switch(cell.percent())
+			if(90 to INFINITY)
+				capacity_number = 100
+			if(75 to 90)
+				capacity_number = 75
+			if(50 to 75)
+				capacity_number = 50
+			if(25 to 50)
+				capacity_number = 25
+			if(0 to 25 || !cell)
+				capacity_number = 0
+
+		if(capacity_number)
+			. += "[icon_state]_charge_[capacity_number]"
+
 	update_appearance()
 
 /obj/item/gun/ballistic/powered/update_overlays()

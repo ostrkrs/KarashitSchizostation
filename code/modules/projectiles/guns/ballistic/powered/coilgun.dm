@@ -7,6 +7,8 @@
 	accepted_magazine_type = /obj/item/ammo_box/magazine/coilgun
 	w_class = WEIGHT_CLASS_BULKY
 	weapon_weight = WEAPON_HEAVY
+	empty_indicator = TRUE
+	display_charge = TRUE
 
 /obj/item/gun/ballistic/powered/coilgun/empty
 	spawn_with_magazine = FALSE
