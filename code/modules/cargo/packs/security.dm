@@ -219,16 +219,24 @@
 	crate_name = "WT-550 SMGs crate"
 
 /datum/supply_pack/security/armory/laser
-	name = "Chemical Laser Guns Crate"
-	desc = "Contains three lethal, high-energy chemical laser guns, designed by Irix Optics."
+	name = "Chemical Laser Rifles Crate"
+	desc = "Contains three lethal, high-energy chemical laser rifles, designed by Irix Optics."
 	cost = CARGO_CRATE_VALUE * 4
 	contains = list(/obj/item/gun/ballistic/powered/chemical_laser/brand/irix/empty = 3)
-	crate_name = "Flashpoint-X chemical laser guns crate"
+	crate_name = "Flashpoint-X chemical laser rifles crate"
+	crate_type = /obj/structure/closet/crate/secure/photo
+
+/datum/supply_pack/security/armory/laser
+	name = "Chemical Laser Psitols Crate"
+	desc = "Contains three lethal, high-energy chemical laser pistols, designed by Irix Optics."
+	cost = CARGO_CRATE_VALUE * 4
+	contains = list(/obj/item/gun/ballistic/powered/chemical_laser/pistol/brand/irix/empty = 3)
+	crate_name = "Flashpoint-V chemical laser pistols crate"
 	crate_type = /obj/structure/closet/crate/secure/photo
 
 /datum/supply_pack/security/armory/laser_magazines
 	name = "Chemical Laser Packs Crate"
-	desc = "Contains six magasines for Flashpoint-X Chemical Laser Gun, designed by Irix Optics."
+	desc = "Contains six magasines for chemical laser weaponry, designed by Irix Optics."
 	cost = CARGO_CRATE_VALUE * 2
 	contains = list(/obj/item/ammo_box/magazine/chem_laser = 6)
 	crate_name = "chemical laser packs crate"

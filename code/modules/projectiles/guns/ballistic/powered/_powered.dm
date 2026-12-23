@@ -11,6 +11,7 @@
 	var/dead_cell = FALSE
 	/// Whether the gun will spawn with a cell inserted
 	var/spawn_with_cell = TRUE
+	var/integrated_cell = FALSE
 	var/display_charge = FALSE
 	var/power_use_amount = LASER_SHOTS(10, STANDARD_CELL_CHARGE * 4)
 
@@ -37,19 +38,20 @@
 
 /obj/item/gun/ballistic/powered/update_overlays()
 	. = ..()
-	if(cell)
+	if(cell && !integrated_cell)
 		. += "[icon_state]_cell"
-		if(display_charge)
-			if(!cell.charge)
-				. += "[icon_state]_charge_0"
-			else
-				. += "[icon_state]_charge_[CEILING(cell.percent(), 25)]"
+
+	if(cell && display_charge)
+		if(!cell.charge)
+			. += "[icon_state]_charge_0"
+		else
+			. += "[icon_state]_charge_[CEILING(cell.percent(), 25)]"
 
 	else if(!cell && display_charge)
 		. += "[icon_state]_charge_0"
 
 /obj/item/gun/ballistic/powered/attack_hand_secondary(mob/user, list/modifiers)
-	if(!cell)
+	if(!cell || integrated_cell)
 		return
 	balloon_alert(user, "cell removed")
 	user.put_in_hands(cell)
@@ -58,7 +60,7 @@
 	return SECONDARY_ATTACK_CANCEL_ATTACK_CHAIN
 
 /obj/item/gun/ballistic/powered/item_interaction(mob/living/user, obj/item/tool, list/modifiers)
-	if(istype(tool, cell_type))
+	if(istype(tool, cell_type) && !integrated_cell)
 		if(cell)
 			to_chat(user, span_warning("\The [src] already has a cell inserted - remove it first."))
 			return TRUE
