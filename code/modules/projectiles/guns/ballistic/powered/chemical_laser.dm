@@ -2,7 +2,7 @@
 	name = "chemical laser gun"
 	desc = "A gun that uses chemicals to fire high-power beams of energy."
 	icon_state = "chemlaser"
-	inhand_icon_state = "riotshotgun"
+	inhand_icon_state = "riotgun"
 	fire_sound = 'sound/items/weapons/laser.ogg'
 	accepted_magazine_type = /obj/item/ammo_box/magazine/chem_laser
 	w_class = WEIGHT_CLASS_BULKY
