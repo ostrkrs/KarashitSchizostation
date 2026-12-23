@@ -31,7 +31,7 @@
 /// The caliber used by bolt action rifles.
 #define CALIBER_STRILKA310 ".310 strilka"
 /// The caliber used by shotguns.
-#define CALIBER_SHOTGUN "12 gauge"
+#define CALIBER_12G "12 gauge"
 /// The caliber used by grenade launchers.
 #define CALIBER_40MM "40mm"
 /// The caliber used by rocket launchers.

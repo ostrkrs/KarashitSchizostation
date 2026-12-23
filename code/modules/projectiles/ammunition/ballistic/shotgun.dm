@@ -1,37 +1,37 @@
 // Shotgun
 
 /obj/item/ammo_casing/shotgun
-	name = "shotgun slug"
+	name = "12G shotgun slug"
 	desc = "A 12 gauge lead slug."
 	icon_state = "blshell"
 	worn_icon_state = "shell"
-	caliber = CALIBER_SHOTGUN
+	caliber = CALIBER_12G
 	casing_sound = 'sound/items/weapons/gun/general/plastic_casing_drop.ogg'
 	custom_materials = list(/datum/material/iron=SHEET_MATERIAL_AMOUNT*2)
 	projectile_type = /obj/projectile/bullet/shotgun_slug
 	newtonian_force = 1.25
 
 /obj/item/ammo_casing/shotgun/manstopper
-	name = "manstopper slug"
+	name = "12G manstopper slug"
 	desc = "A 12 gauge hollow lead slug."
 	icon_state = "msshell"
 	projectile_type = /obj/projectile/bullet/shotgun_manstopper
 
 /obj/item/ammo_casing/shotgun/beanbag
-	name = "beanbag slug"
+	name = "12G beanbag slug"
 	desc = "A weak beanbag slug for riot control."
 	icon_state = "bshell"
 	custom_materials = list(/datum/material/iron=SMALL_MATERIAL_AMOUNT*2.5)
 	projectile_type = /obj/projectile/bullet/shotgun_beanbag
 
 /obj/item/ammo_casing/shotgun/incendiary
-	name = "incendiary slug"
+	name = "12G incendiary slug"
 	desc = "An incendiary-coated shotgun slug."
 	icon_state = "ishell"
 	projectile_type = /obj/projectile/bullet/incendiary/shotgun
 
 /obj/item/ammo_casing/shotgun/dragonsbreath
-	name = "dragon's breath shell"
+	name = "12G dragon's breath shell"
 	desc = "A shotgun shell which fires a spread of incendiary pellets."
 	icon_state = "ishell2"
 	projectile_type = /obj/projectile/bullet/incendiary/shotgun/dragonsbreath
@@ -40,13 +40,13 @@
 	randomspread = TRUE
 
 /obj/item/ammo_casing/shotgun/meteorslug
-	name = "meteorslug shell"
+	name = "12G meteorslug shell"
 	desc = "A shotgun shell rigged with CMC technology, which launches a massive slug when fired."
 	icon_state = "mshell"
 	projectile_type = /obj/projectile/bullet/cannonball/meteorslug
 
 /obj/item/ammo_casing/shotgun/pulseslug
-	name = "pulse slug"
+	name = "12G pulse slug"
 	desc = "A delicate device which can be loaded into a shotgun. The primer acts as a button which triggers the gain medium and fires a powerful \
 	energy blast. While the heat and power drain limit it to one use, it can still allow an operator to engage targets that ballistic ammunition \
 	would have difficulty with."
@@ -60,7 +60,7 @@
 	projectile_type = /obj/projectile/bullet/shotgun_frag12
 
 /obj/item/ammo_casing/shotgun/buckshot
-	name = "buckshot shell"
+	name = "12G buckshot shell"
 	desc = "A 12 gauge buckshot shell."
 	icon_state = "gshell"
 	projectile_type = /obj/projectile/bullet/pellet/shotgun_buckshot
@@ -72,7 +72,7 @@
 	projectile_type = null
 
 /obj/item/ammo_casing/shotgun/birdshot
-	name = "birdshot shell"
+	name = "12G birdshot shell"
 	desc = "A 12 gauge birdshot shell."
 	icon_state = "bsshell"
 	projectile_type = /obj/projectile/bullet/pellet/shotgun_birdshot
@@ -80,7 +80,7 @@
 	variance = 17
 
 /obj/item/ammo_casing/shotgun/rubbershot
-	name = "rubber shot"
+	name = "12G rubber shot"
 	desc = "A shotgun casing filled with densely-packed rubber balls, used to incapacitate crowds from a distance."
 	icon_state = "rshell"
 	projectile_type = /obj/projectile/bullet/pellet/shotgun_rubbershot
@@ -99,7 +99,7 @@
 	custom_materials = list(/datum/material/iron=SHEET_MATERIAL_AMOUNT*2)
 
 /obj/item/ammo_casing/shotgun/flechette
-	name = "flechette shell"
+	name = "12G flechette shell"
 	desc = "A shotgun casing filled with small metal darts. Pokes many tiny holes into meat and kevlar alike. Useful for turning someones insides \
 		into outsides."
 	icon_state = "flechette"
@@ -110,7 +110,7 @@
 	randomspread = TRUE
 
 /obj/item/ammo_casing/shotgun/ion
-	name = "ion shell"
+	name = "12G ion shell"
 	desc = "An advanced shotgun shell which uses a subspace ansible crystal to produce an effect similar to a standard ion rifle. \
 	The unique properties of the crystal split the pulse into a spread of individually weaker bolts."
 	icon_state = "ionshell"
@@ -118,24 +118,6 @@
 	pellets = 4
 	variance = 13
 	randomspread = TRUE
-
-/obj/item/ammo_casing/shotgun/scatterlaser
-	name = "scatter laser shell"
-	desc = "An advanced shotgun shell that uses a micro laser to replicate the effects of a scatter laser weapon in a ballistic package."
-	icon_state = "lshell"
-	projectile_type = /obj/projectile/beam/scatter
-	pellets = 6
-	variance = 15
-	randomspread = TRUE
-
-/obj/item/ammo_casing/shotgun/scatterlaser/emp_act(severity)
-	. = ..()
-	if(isnull(loaded_projectile) || !prob(40/severity))
-		return
-	name = "malfunctioning laser shell"
-	desc = "An advanced shotgun shell that uses a micro laser to replicate the effects of a scatter laser weapon in a ballistic package. The capacitor powering this assembly appears to be smoking."
-	projectile_type = /obj/projectile/beam/scatter/pathetic
-	loaded_projectile = new projectile_type(src)
 
 /obj/item/ammo_casing/shotgun/techshell
 	name = "unloaded technological shell"
@@ -154,7 +136,7 @@
 	)
 
 /obj/item/ammo_casing/shotgun/dart
-	name = "shotgun dart"
+	name = "12G shotgun dart"
 	desc = "A dart for use in shotguns. Can be injected with up to 15 units of any chemical."
 	icon_state = "cshell"
 	projectile_type = /obj/projectile/bullet/dart
@@ -168,12 +150,12 @@
 	return
 
 /obj/item/ammo_casing/shotgun/dart/large
-	name = "XL shotgun dart"
+	name = "12G XL shotgun dart"
 	desc = "A dart for use in shotguns. Can be injected with up to 25 units of any chemical."
 	reagent_amount = 25
 
 /obj/item/ammo_casing/shotgun/dart/bioterror
-	name = "bioterror dart"
+	name = "12G bioterror dart"
 	desc = "An improved shotgun dart filled with deadly toxins. Can be injected with up to 30 units of any chemical."
 	reagent_amount = 30
 
@@ -186,7 +168,7 @@
 	reagents.add_reagent(/datum/reagent/toxin/sodium_thiopental, 6)
 
 /obj/item/ammo_casing/shotgun/breacher
-	name = "breaching slug"
+	name = "12G breaching slug"
 	desc = "A 12 gauge anti-material slug. Great for breaching airlocks and windows, quickly and efficiently."
 	icon_state = "breacher"
 	projectile_type = /obj/projectile/bullet/shotgun_breaching
