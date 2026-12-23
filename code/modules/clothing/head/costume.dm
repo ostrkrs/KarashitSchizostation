@@ -251,12 +251,12 @@
 	flags_inv = 0
 	armor_type = /datum/armor/none
 	var/static/list/hat_colors = list(
-		COLOR_PRIDE_RED,
-		COLOR_PRIDE_ORANGE,
-		COLOR_PRIDE_YELLOW,
-		COLOR_PRIDE_GREEN,
-		COLOR_PRIDE_BLUE,
-		COLOR_PRIDE_PURPLE,
+		COLOR_PARTY_RED,
+		COLOR_PARTY_ORANGE,
+		COLOR_PARTY_YELLOW,
+		COLOR_PARTY_GREEN,
+		COLOR_PARTY_BLUE,
+		COLOR_PARTY_PURPLE,
 	)
 
 /obj/item/clothing/head/costume/party/Initialize(mapload)

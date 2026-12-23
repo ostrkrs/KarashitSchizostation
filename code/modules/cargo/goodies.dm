@@ -55,12 +55,12 @@
 	contains = list(/obj/item/knife/combat/survival)
 
 /datum/supply_pack/goody/ballistic_single
-	name = "Combat Shotgun Single-Pack"
-	desc = "For when the enemy absolutely needs to be replaced with lead. Contains one Aussec-designed Combat Shotgun, and one Shotgun Bandolier."
+	name = "SA S-40a Semi-Auto Shotgun Single-Pack"
+	desc = "For when the enemy absolutely needs to be replaced with lead. Contains one Scarborough-designed Combat Shotgun, and one Shotgun Bandolier."
 	cost = PAYCHECK_COMMAND * 15
 	access_view = ACCESS_ARMORY
 	contains = list(
-		/obj/item/gun/ballistic/shotgun/automatic/combat,
+		/obj/item/gun/ballistic/shotgun/automatic/combat/brand/scarborough,
 		/obj/item/storage/belt/bandolier
 	)
 

@@ -1280,9 +1280,6 @@
 /obj/item/flashlight/cell_powered/empty
 	inserted_cell = NONE
 
-/obj/item/flashlight/cell_powered/upgraded_cell
-	inserted_cell = /obj/item/stock_parts/power_store/cell/device/upgraded
-
 /obj/item/flashlight/cell_powered/seclite
 	name = "seclite"
 	desc = "A robust flashlight used by security."
