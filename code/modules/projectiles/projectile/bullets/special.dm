@@ -58,7 +58,7 @@
 	damage_falloff_tile = -0.5
 	shrapnel_type = /obj/item/shrapnel/coilgun
 	embed_type = /datum/embedding/coilgun
-	embed_falloff_tile = 2
+	embed_falloff_tile = 5
 	sharpness = SHARP_EDGED
 	weak_against_armour = TRUE
 
