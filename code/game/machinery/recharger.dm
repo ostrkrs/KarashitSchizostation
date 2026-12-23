@@ -21,6 +21,7 @@
 		/obj/item/ammo_box/magazine/recharge,
 		/obj/item/modular_computer,
 		/obj/item/gun/ballistic/automatic/assault_rifle/battle_rifle,
+		/obj/item/gun/ballistic/powered,
 	))
 
 /obj/machinery/recharger/RefreshParts()

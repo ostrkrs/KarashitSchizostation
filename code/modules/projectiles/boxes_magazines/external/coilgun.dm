@@ -1,8 +1,8 @@
 /obj/item/ammo_box/magazine/coilgun
 	name = "coilgun magazine (Darts)"
 	desc = "A magazine holding ferromagnetic darts."
-	icon_state = "10mm"
-	base_icon_state = "10mm"
+	icon_state = "coilgun_mag"
+	base_icon_state = "coilgun_mag"
 	ammo_type = /obj/item/ammo_casing/coilgun
 	caliber = CALIBER_COILGUN
 	max_ammo = 20

@@ -39,6 +39,8 @@
 	name = "device power cell"
 	desc = "You can't top the phoron top." //TOTALLY TRADEMARK INFRINGEMENT
 	icon_state = "aa_cell"
+	connector_type = null
+	charge_light_type = null
 	maxcharge = STANDARD_CELL_CHARGE * 0.5
 	custom_materials = list(/datum/material/iron = SMALL_MATERIAL_AMOUNT * 2.5, /datum/material/glass =SMALL_MATERIAL_AMOUNT * 0.25)
 
@@ -49,14 +51,14 @@
 /obj/item/stock_parts/power_store/cell/device/empty
 	empty = TRUE
 
-/obj/item/stock_parts/power_store/cell/device/upgraded
+/obj/item/stock_parts/power_store/cell/device/large
 	name = "large device power cell"
 	desc = "A rechargeable power cell with a slightly higher capacity than normal!"
 	icon_state = "9v_cell"
 	maxcharge = STANDARD_CELL_CHARGE * 1.5
 	custom_materials = list(/datum/material/iron = SMALL_MATERIAL_AMOUNT * 5, /datum/material/glass =SMALL_MATERIAL_AMOUNT * 0.5)
 
-/obj/item/stock_parts/power_store/cell/device/upgraded/empty
+/obj/item/stock_parts/power_store/cell/device/large/empty
 	empty = TRUE
 
 /obj/item/stock_parts/power_store/cell/ninja
@@ -223,8 +225,9 @@
 
 /obj/item/stock_parts/power_store/cell/weapon
 	name = "basic weapon cell"
-	desc = "Cell designed for power consuming weapons."
+	desc = "A rechargeable electrochemical cell designed for power consuming weapons."
 	icon_state = "weapon_cell1"
+	charge_light_type = null
 	maxcharge = STANDARD_CELL_CHARGE * 4
 	custom_materials = list(/datum/material/iron = SMALL_MATERIAL_AMOUNT * 2.5, /datum/material/glass =SMALL_MATERIAL_AMOUNT * 0.25)
 

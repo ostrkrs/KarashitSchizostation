@@ -80,7 +80,7 @@
 	id = "upgraded_device_cell"
 	build_type = PROTOLATHE | AWAY_LATHE | AUTOLATHE |MECHFAB
 	materials = list(/datum/material/iron = SMALL_MATERIAL_AMOUNT * 5, /datum/material/glass =SMALL_MATERIAL_AMOUNT * 0.5)
-	build_path = /obj/item/stock_parts/power_store/cell/device/upgraded/empty
+	build_path = /obj/item/stock_parts/power_store/cell/device/large/empty
 	category = list(
 		RND_CATEGORY_STOCK_PARTS + RND_SUBCATEGORY_STOCK_PARTS_1
 	)

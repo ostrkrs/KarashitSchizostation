@@ -10,6 +10,7 @@
  */
 /obj/item/stock_parts/power_store
 	name = "power store abstract"
+	abstract_type = /obj/item/stock_parts/power_store
 	/// The size icon overlay prefix.
 	var/cell_size_prefix = "cell"
 	///Current charge in cell units

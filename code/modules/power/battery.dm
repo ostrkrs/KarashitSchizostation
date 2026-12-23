@@ -70,8 +70,8 @@
 	empty = TRUE
 
 /obj/item/stock_parts/power_store/battery/crap
-	name = "\improper Nanotrasen brand rechargeable AA megacell"
-	desc = "You can't top the phoron top." //TOTALLY TRADEMARK INFRINGEMENT
+	name = "basic megacell"
+	desc = "A series of rechargeable electrochemical cells wired together to hold significantly more power than a standard power cell. Well, this one isn't..."
 	maxcharge = STANDARD_BATTERY_CHARGE * 0.5
 	custom_materials = list(/datum/material/glass=SMALL_MATERIAL_AMOUNT*1)
 
