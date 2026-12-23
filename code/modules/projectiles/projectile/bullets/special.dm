@@ -40,8 +40,8 @@
 /obj/projectile/bullet/coilgun_dart
 	name = "ferromagnetic dart"
 	icon_state = "coilgun"
-	damage = 30
-	armour_penetration = 60
+	damage = 25
+	armour_penetration = 50
 	wound_falloff_tile = -5
 	damage_falloff_tile = -1
 	sharpness = SHARP_EDGED
