@@ -7,7 +7,6 @@
 
 /datum/embedding/bullet/c8mm
 	embed_chance = 15
-	fall_chance = 3
 	jostle_chance = 4
 	ignore_throwspeed_threshold = TRUE
 	pain_stam_pct = 0.4
@@ -94,7 +93,6 @@
 
 /datum/embedding/bullet/c160smart
 	embed_chance = 10
-	fall_chance = 5
 	jostle_chance = 3
 	ignore_throwspeed_threshold = TRUE
 	pain_stam_pct = 0.25

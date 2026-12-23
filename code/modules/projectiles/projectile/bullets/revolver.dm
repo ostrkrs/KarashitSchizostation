@@ -10,7 +10,6 @@
 
 /datum/embedding/bullet/c38
 	embed_chance = 25
-	fall_chance = 2
 	jostle_chance = 2
 	ignore_throwspeed_threshold = TRUE
 	pain_stam_pct = 0.4
@@ -39,7 +38,6 @@
 
 /datum/embedding/bullet/c38/hp
 	embed_chance = 75
-	fall_chance = 3
 	jostle_chance = 4
 	ignore_throwspeed_threshold = TRUE
 	pain_stam_pct = 0.4

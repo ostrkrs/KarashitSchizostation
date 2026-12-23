@@ -128,7 +128,6 @@
 
 /datum/embedding/rebar_zaukerite
 	embed_chance = 100
-	fall_chance = 0
 	jostle_chance = 5
 	ignore_throwspeed_threshold = TRUE
 	pain_stam_pct = 0.8

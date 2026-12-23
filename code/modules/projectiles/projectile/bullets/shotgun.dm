@@ -110,7 +110,6 @@
 
 /datum/embedding/bullet/flechette
 	embed_chance = 100
-	fall_chance = 0
 	jostle_chance = 50
 	ignore_throwspeed_threshold = TRUE
 	pain_mult = 1
