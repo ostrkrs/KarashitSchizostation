@@ -229,6 +229,7 @@ GLOBAL_LIST_INIT(shove_disarming_types, typecacheof(list(
 #define RECOIL_RIFLE 0.5
 #define RECOIL_SMG 0.25
 #define RECOIL_PISTOL 0.35
+#define RECOIL_COILGUN 0.15
 #define RECOIL_NONE 0
 
 //ammo box sprite defines

@@ -9,6 +9,7 @@
 	weapon_weight = WEAPON_HEAVY
 	empty_indicator = TRUE
 	display_charge = TRUE
+	recoil = RECOIL_COILGUN
 
 /obj/item/gun/ballistic/powered/coilgun/empty
 	spawn_with_magazine = FALSE
