@@ -11,5 +11,5 @@
 
 /obj/item/ammo_box/magazine/coilgun/flechettes
 	name = "coilgun magazine (Flechettes)"
-	desc = "A magazine holding ferromagnetic flechette cases."
+	desc = "A magazine holding ferromagnetic flechette casings."
 	ammo_type = /obj/item/ammo_casing/coilgun/flechette
