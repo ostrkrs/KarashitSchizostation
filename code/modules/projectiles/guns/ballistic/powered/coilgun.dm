@@ -14,3 +14,12 @@
 /obj/item/gun/ballistic/powered/coilgun/empty
 	spawn_with_magazine = FALSE
 	spawn_with_cell = FALSE
+
+/obj/item/gun/ballistic/powered/coilgun/brand/nakamura
+	name = "NE-CG-10 Coilgun"
+	desc = "A gun that uses power to spit out ferromagnetic projectiles at high velocity. Designed by Nakamura Engineering."
+	manufacturer = CORPORATION_NAKAMURA
+
+/obj/item/gun/ballistic/powered/coilgun/brand/nakamura/empty
+	spawn_with_magazine = FALSE
+	spawn_with_cell = FALSE
