@@ -266,7 +266,7 @@
 
 /obj/structure/closet/secure_closet/armory3/populate_contents_immediate()
 	for(var/i in 1 to 3)
-		new /obj/item/gun/energy/laser/brand/irix(src)
+		new /obj/item/gun/ballistic/powered/chemical_laser/brand/irix(src)
 
 /obj/structure/closet/secure_closet/armory4
 	name = "SMGs locker"

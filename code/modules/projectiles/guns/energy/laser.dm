@@ -28,12 +28,6 @@
 		overlay_x = 18, \
 		overlay_y = 12)
 
-/obj/item/gun/energy/laser/brand/irix
-	name = "Irix Flashpoint V"
-	desc = "A laser gun produced by Irix corporation. You see, \"shooting people\" is quite a broad term, so they have to satisfy the demand of entire audience somehow... Don't forget to say \"cheese\"!"
-	icon_state = "laser-irix"
-	manufacturer = CORPORATION_IRIX
-
 /obj/item/gun/energy/laser/practice
 	name = "practice laser gun"
 	desc = "A modified version of the basic laser gun, this one fires less concentrated energy bolts designed for target practice."

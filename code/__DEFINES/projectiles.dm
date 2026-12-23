@@ -38,6 +38,8 @@
 #define CALIBER_84MM "84mm"
 /// The caliber used by laser guns.
 #define CALIBER_LASER "laser"
+/// The caliber used by chemical laser guns.
+#define CALIBER_CHEMLASER "chemical laser"
 /// The caliber used by most energy guns.
 #define CALIBER_ENERGY "energy"
 /// The acliber used by foam force and donksoft toy guns.
