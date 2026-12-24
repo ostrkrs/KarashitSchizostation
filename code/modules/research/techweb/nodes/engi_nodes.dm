@@ -10,6 +10,7 @@
 		"basic_capacitor",
 		"basic_cell",
 		"device_cell",
+		"large_device_cell",
 		"basic_matter_bin",
 		"basic_micro_laser",
 		"basic_scanning",
@@ -184,7 +185,9 @@
 		"welding_goggles",
 		"tray_goggles",
 		"geigercounter",
-		"diode_disk_stamina"
+		"diode_disk_stamina",
+		"device_cell_adv",
+		"large_device_cell_adv"
 	)
 	research_costs = list(TECHWEB_POINT_TYPE_GENERIC = TECHWEB_TIER_1_POINTS)
 	announce_channels = list(RADIO_CHANNEL_ENGINEERING)

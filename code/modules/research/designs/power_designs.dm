@@ -4,9 +4,9 @@
 
 /datum/design/basic_cell
 	name = "Basic Power Cell"
-	desc = "A basic power cell that holds 10 KW of energy."
+	desc = "A basic power cell that holds 10 KJ of energy."
 	id = "basic_cell"
-	build_type = PROTOLATHE | AWAY_LATHE | AUTOLATHE |MECHFAB
+	build_type = PROTOLATHE | AWAY_LATHE | AUTOLATHE | MECHFAB
 	materials = list(/datum/material/iron=SMALL_MATERIAL_AMOUNT*3, /datum/material/glass=SMALL_MATERIAL_AMOUNT*0.25)
 	build_path = /obj/item/stock_parts/power_store/cell/empty
 	category = list(
@@ -16,7 +16,7 @@
 
 /datum/design/high_cell
 	name = "High-Capacity Power Cell"
-	desc = "A power cell that holds 100 KW of energy."
+	desc = "A power cell that holds 100 KJ of energy."
 	id = "high_cell"
 	build_type = PROTOLATHE | AWAY_LATHE | AUTOLATHE | MECHFAB
 	materials = list(/datum/material/iron=SMALL_MATERIAL_AMOUNT*7, /datum/material/glass=SMALL_MATERIAL_AMOUNT*0.5)
@@ -28,7 +28,7 @@
 
 /datum/design/super_cell
 	name = "Super-Capacity Power Cell"
-	desc = "A power cell that holds 200 KW of energy."
+	desc = "A power cell that holds 200 KJ of energy."
 	id = "super_cell"
 	build_type = PROTOLATHE | AWAY_LATHE | MECHFAB
 	materials = list(/datum/material/iron = SMALL_MATERIAL_AMOUNT * 8, /datum/material/glass = SMALL_MATERIAL_AMOUNT * 0.7)
@@ -40,7 +40,7 @@
 
 /datum/design/hyper_cell
 	name = "Hyper-Capacity Power Cell"
-	desc = "A power cell that holds 300 KW of energy."
+	desc = "A power cell that holds 300 KJ of energy."
 	id = "hyper_cell"
 	build_type = PROTOLATHE | AWAY_LATHE | MECHFAB
 	materials = list(/datum/material/iron = SMALL_MATERIAL_AMOUNT * 9, /datum/material/gold = SMALL_MATERIAL_AMOUNT * 1.5, /datum/material/silver = SMALL_MATERIAL_AMOUNT * 1.5, /datum/material/glass = SMALL_MATERIAL_AMOUNT * 0.8)
@@ -52,7 +52,7 @@
 
 /datum/design/bluespace_cell
 	name = "Bluespace Power Cell"
-	desc = "A power cell that holds 400 KW of energy."
+	desc = "A power cell that holds 400 KJ of energy."
 	id = "bluespace_cell"
 	build_type = PROTOLATHE | AWAY_LATHE | MECHFAB
 	materials = list(/datum/material/iron = SMALL_MATERIAL_AMOUNT * 10, /datum/material/gold = SMALL_MATERIAL_AMOUNT * 1.2, /datum/material/glass = SMALL_MATERIAL_AMOUNT * 1.6, /datum/material/diamond = SMALL_MATERIAL_AMOUNT * 1.6, /datum/material/titanium =SMALL_MATERIAL_AMOUNT * 3, /datum/material/bluespace =SMALL_MATERIAL_AMOUNT)
@@ -64,51 +64,49 @@
 
 /datum/design/device_cell
 	name = "Standard Device Cell"
-	desc = "A basic device power cell that holds 5 KW of energy."
+	desc = "A basic device power cell that holds 5 KJ of energy."
 	id = "device_cell"
 	build_type = PROTOLATHE | AWAY_LATHE | AUTOLATHE | MECHFAB
 	materials = list(/datum/material/iron = SMALL_MATERIAL_AMOUNT * 2.5, /datum/material/glass = SMALL_MATERIAL_AMOUNT * 0.25)
 	build_path = /obj/item/stock_parts/power_store/cell/device/medium/empty
 	category = list(
-		RND_CATEGORY_STOCK_PARTS + RND_SUBCATEGORY_STOCK_PARTS_1
+		RND_CATEGORY_INITIAL,
+		RND_CATEGORY_TOOLS + RND_SUBCATEGORY_TOOLS_MISC
 	)
-	departmental_flags = DEPARTMENT_BITFLAG_SCIENCE | DEPARTMENT_BITFLAG_ENGINEERING
 
 /datum/design/device_cell_adv
 	name = "Advanced Standard Device Cell"
-	desc = "An advanced device power cell that holds 10 KW of energy."
+	desc = "An advanced device power cell that holds 10 KJ of energy."
 	id = "device_cell_adv"
 	build_type = PROTOLATHE | AWAY_LATHE | AUTOLATHE | MECHFAB
 	materials = list(/datum/material/iron = SMALL_MATERIAL_AMOUNT * 2.5, /datum/material/glass = SMALL_MATERIAL_AMOUNT * 0.25, /datum/material/silver = SMALL_MATERIAL_AMOUNT * 0.1)
 	build_path = /obj/item/stock_parts/power_store/cell/device/medium/adv/empty
 	category = list(
-		RND_CATEGORY_STOCK_PARTS + RND_SUBCATEGORY_STOCK_PARTS_2
+		RND_CATEGORY_TOOLS + RND_SUBCATEGORY_TOOLS_MISC
 	)
-	departmental_flags = DEPARTMENT_BITFLAG_SCIENCE | DEPARTMENT_BITFLAG_ENGINEERING
 
 /datum/design/large_device_cell
 	name = "Large Device Cell"
-	desc = "A large device power cell that holds 15 KW of energy."
+	desc = "A large device power cell that holds 15 KJ of energy."
 	id = "large_device_cell"
 	build_type = PROTOLATHE | AWAY_LATHE | AUTOLATHE | MECHFAB
 	materials = list(/datum/material/iron = HALF_SHEET_MATERIAL_AMOUNT, /datum/material/glass = SMALL_MATERIAL_AMOUNT * 0.5)
 	build_path = /obj/item/stock_parts/power_store/cell/device/large/empty
 	category = list(
-		RND_CATEGORY_STOCK_PARTS + RND_SUBCATEGORY_STOCK_PARTS_1
+		RND_CATEGORY_INITIAL,
+		RND_CATEGORY_TOOLS + RND_SUBCATEGORY_TOOLS_MISC
 	)
-	departmental_flags = DEPARTMENT_BITFLAG_SCIENCE | DEPARTMENT_BITFLAG_ENGINEERING
 
 /datum/design/large_device_cell_adv
 	name = "Advanced Large Device Cell"
-	desc = "An advanced large device power cell that holds 25 KW of energy."
+	desc = "An advanced large device power cell that holds 30 KJ of energy."
 	id = "large_device_cell_adv"
 	build_type = PROTOLATHE | AWAY_LATHE | AUTOLATHE | MECHFAB
 	materials = list(/datum/material/iron = HALF_SHEET_MATERIAL_AMOUNT, /datum/material/glass = SMALL_MATERIAL_AMOUNT * 0.5, /datum/material/silver = SMALL_MATERIAL_AMOUNT * 0.25)
 	build_path = /obj/item/stock_parts/power_store/cell/device/large/adv/empty
 	category = list(
-		RND_CATEGORY_STOCK_PARTS + RND_SUBCATEGORY_STOCK_PARTS_2
+		RND_CATEGORY_TOOLS + RND_SUBCATEGORY_TOOLS_MISC,
 	)
-	departmental_flags = DEPARTMENT_BITFLAG_SCIENCE | DEPARTMENT_BITFLAG_ENGINEERING
 
 /datum/design/basic_battery
 	name = "Basic Megacell"

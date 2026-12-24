@@ -36,56 +36,6 @@
 	empty = TRUE
 
 
-/obj/item/stock_parts/power_store/cell/device
-	abstract_type = /obj/item/stock_parts/power_store/cell/device
-	name = "abstract device power cell"
-	connector_type = null
-	charge_light_type = null
-	chargerate = STANDARD_CELL_RATE * 0.8
-
-/obj/item/stock_parts/power_store/cell/device/Initialize(mapload)
-	AddElement(/datum/element/update_icon_blocker)
-	return ..()
-
-/obj/item/stock_parts/power_store/cell/device/medium
-	name = "standard device cell"
-	desc = "A rechargeable power cell designed for various handheld devices."
-	icon_state = "device_cell_med"
-	maxcharge = STANDARD_CELL_CHARGE * 0.5
-	custom_materials = list(/datum/material/iron = SMALL_MATERIAL_AMOUNT * 2.5, /datum/material/glass = SMALL_MATERIAL_AMOUNT * 0.25)
-
-/obj/item/stock_parts/power_store/cell/device/medium/empty
-	empty = TRUE
-
-/obj/item/stock_parts/power_store/cell/device/medium/adv
-	name = "advanced standard device cell"
-	icon_state = "device_cell_med_adv"
-	maxcharge = STANDARD_CELL_CHARGE
-	custom_materials = list(/datum/material/iron = SMALL_MATERIAL_AMOUNT * 2.5, /datum/material/glass = SMALL_MATERIAL_AMOUNT * 0.25, /datum/material/silver = SMALL_MATERIAL_AMOUNT * 0.1)
-
-/obj/item/stock_parts/power_store/cell/device/medium/adv/empty
-	empty = TRUE
-
-/obj/item/stock_parts/power_store/cell/device/large
-	name = "large device cell"
-	desc = "A rechargeable device power cell with a slightly higher capacity than normal!"
-	icon_state = "device_cell_large"
-	maxcharge = STANDARD_CELL_CHARGE * 1.5
-	custom_materials = list(/datum/material/iron = HALF_SHEET_MATERIAL_AMOUNT, /datum/material/glass = SMALL_MATERIAL_AMOUNT * 0.5)
-
-/obj/item/stock_parts/power_store/cell/device/large/empty
-	empty = TRUE
-
-/obj/item/stock_parts/power_store/cell/device/large/adv
-	name = "advanced large device cell"
-	icon_state = "device_cell_large_adv"
-	maxcharge = STANDARD_CELL_CHARGE * 3
-	custom_materials = list(/datum/material/iron = HALF_SHEET_MATERIAL_AMOUNT, /datum/material/glass = SMALL_MATERIAL_AMOUNT * 0.5, /datum/material/silver = SMALL_MATERIAL_AMOUNT * 0.25)
-
-/obj/item/stock_parts/power_store/cell/device/large/adv/empty
-	empty = TRUE
-
-
 /obj/item/stock_parts/power_store/cell/ninja
 	name = "black power cell"
 	icon_state = "bscell"
@@ -101,7 +51,6 @@
 	maxcharge = STANDARD_CELL_CHARGE * 10
 	custom_materials = list(/datum/material/iron=SMALL_MATERIAL_AMOUNT*7, /datum/material/glass=SMALL_MATERIAL_AMOUNT*0.5)
 	chargerate = STANDARD_CELL_RATE * 0.75
-
 
 /obj/item/stock_parts/power_store/cell/high/empty
 	empty = TRUE
@@ -252,7 +201,57 @@
 	. = ..()
 	CRASH("[src.type] got examined by [user]")
 
+///Device cells
+/obj/item/stock_parts/power_store/cell/device
+	abstract_type = /obj/item/stock_parts/power_store/cell/device
+	name = "abstract device power cell"
+	connector_type = null
+	charge_light_type = null
+	chargerate = STANDARD_CELL_RATE * 0.8
 
+/obj/item/stock_parts/power_store/cell/device/Initialize(mapload)
+	AddElement(/datum/element/update_icon_blocker)
+	return ..()
+
+/obj/item/stock_parts/power_store/cell/device/medium
+	name = "standard device cell"
+	desc = "A rechargeable power cell designed for various handheld devices."
+	icon_state = "device_cell_med"
+	maxcharge = STANDARD_CELL_CHARGE * 0.5
+	custom_materials = list(/datum/material/iron = SMALL_MATERIAL_AMOUNT * 2.5, /datum/material/glass = SMALL_MATERIAL_AMOUNT * 0.25)
+
+/obj/item/stock_parts/power_store/cell/device/medium/empty
+	empty = TRUE
+
+/obj/item/stock_parts/power_store/cell/device/medium/adv
+	name = "advanced standard device cell"
+	icon_state = "device_cell_med_adv"
+	maxcharge = STANDARD_CELL_CHARGE
+	custom_materials = list(/datum/material/iron = SMALL_MATERIAL_AMOUNT * 2.5, /datum/material/glass = SMALL_MATERIAL_AMOUNT * 0.25, /datum/material/silver = SMALL_MATERIAL_AMOUNT * 0.1)
+
+/obj/item/stock_parts/power_store/cell/device/medium/adv/empty
+	empty = TRUE
+
+/obj/item/stock_parts/power_store/cell/device/large
+	name = "large device cell"
+	desc = "A rechargeable device power cell with a slightly higher capacity than normal!"
+	icon_state = "device_cell_large"
+	maxcharge = STANDARD_CELL_CHARGE * 1.5
+	custom_materials = list(/datum/material/iron = HALF_SHEET_MATERIAL_AMOUNT, /datum/material/glass = SMALL_MATERIAL_AMOUNT * 0.5)
+
+/obj/item/stock_parts/power_store/cell/device/large/empty
+	empty = TRUE
+
+/obj/item/stock_parts/power_store/cell/device/large/adv
+	name = "advanced large device cell"
+	icon_state = "device_cell_large_adv"
+	maxcharge = STANDARD_CELL_CHARGE * 3
+	custom_materials = list(/datum/material/iron = HALF_SHEET_MATERIAL_AMOUNT, /datum/material/glass = SMALL_MATERIAL_AMOUNT * 0.5, /datum/material/silver = SMALL_MATERIAL_AMOUNT * 0.25)
+
+/obj/item/stock_parts/power_store/cell/device/large/adv/empty
+	empty = TRUE
+
+///Weapon cells
 /obj/item/stock_parts/power_store/cell/weapon
 	name = "basic weapon cell"
 	desc = "A rechargeable electrochemical cell designed for power consuming weapons."
