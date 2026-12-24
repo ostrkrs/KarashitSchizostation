@@ -208,7 +208,7 @@
 	inhand_icon_state = null
 	connector_type = null
 	charge_light_type = null
-	chargerate = STANDARD_CELL_RATE * 0.8
+	chargerate = STANDARD_CELL_RATE * 0.1
 
 /obj/item/stock_parts/power_store/cell/device/Initialize(mapload)
 	AddElement(/datum/element/update_icon_blocker)
