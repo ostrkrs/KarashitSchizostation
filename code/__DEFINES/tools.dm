@@ -43,7 +43,7 @@
 /// How many seconds between each fuel depletion tick
 #define TOOL_FUEL_BURN_INTERVAL 10
 /// How many seconds between each cell depletion tick
-#define TOOL_POWER_USE_INTERVAL 5
+#define TOOL_POWER_USE_INTERVAL 1
 
 /// Macro to turn a time of tank/cell depletion into an fuel/energy drain rate. TIME and INTERVAL are given in seconds.
 #define PROCESSING_DRAIN_RATE(TIME, INTERVAL, DRAINABLE) ((DRAINABLE) / ((TIME) / (INTERVAL)))
