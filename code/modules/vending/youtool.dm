@@ -18,6 +18,7 @@
 		/obj/item/screwdriver = 5,
 		/obj/item/flashlight/glowstick = 6,
 		/obj/item/flashlight/cell_powered = 5,
+		/obj/item/flashlight/cell_powered/upgraded = 2,
 		/obj/item/clothing/ears/earmuffs = 1,
 	)
 	contraband = list(

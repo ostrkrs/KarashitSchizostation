@@ -163,11 +163,8 @@
 	result = /obj/item/organ/eyes/robotic/flashlight
 	time = 1 SECONDS
 	reqs = list(
-		/obj/item/flashlight/cell_powered = 2,
+		/obj/item/flashlight/cell_powered/upgraded = 2,
 		/obj/item/restraints/handcuffs/cable = 1
-	)
-	blacklist = list(
-		/obj/item/flashlight/cell_powered/seclite,
 	)
 	category = CAT_EQUIPMENT
 

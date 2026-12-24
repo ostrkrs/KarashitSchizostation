@@ -3,7 +3,18 @@
 	id = "flashlight"
 	build_type = AUTOLATHE | PROTOLATHE | AWAY_LATHE
 	materials = list(/datum/material/iron = SMALL_MATERIAL_AMOUNT*0.5, /datum/material/glass = SMALL_MATERIAL_AMOUNT*0.2)
-	build_path = /obj/item/flashlight/cell_powered
+	build_path = /obj/item/flashlight/cell_powered/empty
+	category = list(
+		RND_CATEGORY_INITIAL,
+		RND_CATEGORY_TOOLS + RND_SUBCATEGORY_TOOLS_MISC,
+	)
+
+/datum/design/flashlight_upgraded
+	name = "High-Power Flashlight"
+	id = "flashlight_upgraded"
+	build_type = AUTOLATHE | PROTOLATHE | AWAY_LATHE
+	materials = list(/datum/material/iron = HALF_SHEET_MATERIAL_AMOUNT, /datum/material/glass = SMALL_MATERIAL_AMOUNT*0.2)
+	build_path = /obj/item/flashlight/cell_powered/upgraded/empty
 	category = list(
 		RND_CATEGORY_INITIAL,
 		RND_CATEGORY_TOOLS + RND_SUBCATEGORY_TOOLS_MISC,

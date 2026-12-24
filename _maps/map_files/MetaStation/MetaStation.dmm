@@ -47226,7 +47226,7 @@
 /area/station/command/heads_quarters/ce)
 "qtq" = (
 /obj/machinery/cell_charger,
-/obj/item/stock_parts/power_store/cell/device,
+/obj/item/stock_parts/power_store/cell/device/medium,
 /obj/structure/table/wood,
 /turf/open/floor/carpet,
 /area/station/command/corporate_showroom)

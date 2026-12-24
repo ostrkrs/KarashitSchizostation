@@ -35,31 +35,56 @@
 /obj/item/stock_parts/power_store/cell/empty
 	empty = TRUE
 
+
 /obj/item/stock_parts/power_store/cell/device
-	name = "device power cell"
-	desc = "You can't top the phoron top." //TOTALLY TRADEMARK INFRINGEMENT
-	icon_state = "aa_cell"
+	abstract_type = /obj/item/stock_parts/power_store/cell/device
+	name = "abstract device power cell"
 	connector_type = null
 	charge_light_type = null
-	maxcharge = STANDARD_CELL_CHARGE * 0.5
-	custom_materials = list(/datum/material/iron = SMALL_MATERIAL_AMOUNT * 2.5, /datum/material/glass =SMALL_MATERIAL_AMOUNT * 0.25)
+	chargerate = STANDARD_CELL_RATE * 0.8
 
 /obj/item/stock_parts/power_store/cell/device/Initialize(mapload)
 	AddElement(/datum/element/update_icon_blocker)
 	return ..()
 
-/obj/item/stock_parts/power_store/cell/device/empty
+/obj/item/stock_parts/power_store/cell/device/medium
+	name = "standard device cell"
+	desc = "A rechargeable power cell designed for various handheld devices."
+	icon_state = "device_cell_med"
+	maxcharge = STANDARD_CELL_CHARGE * 0.5
+	custom_materials = list(/datum/material/iron = SMALL_MATERIAL_AMOUNT * 2.5, /datum/material/glass = SMALL_MATERIAL_AMOUNT * 0.25)
+
+/obj/item/stock_parts/power_store/cell/device/medium/empty
+	empty = TRUE
+
+/obj/item/stock_parts/power_store/cell/device/medium/adv
+	name = "advanced standard device cell"
+	icon_state = "device_cell_med_adv"
+	maxcharge = STANDARD_CELL_CHARGE
+	custom_materials = list(/datum/material/iron = SMALL_MATERIAL_AMOUNT * 2.5, /datum/material/glass = SMALL_MATERIAL_AMOUNT * 0.25, /datum/material/silver = SMALL_MATERIAL_AMOUNT * 0.1)
+
+/obj/item/stock_parts/power_store/cell/device/medium/adv/empty
 	empty = TRUE
 
 /obj/item/stock_parts/power_store/cell/device/large
-	name = "large device power cell"
-	desc = "A rechargeable power cell with a slightly higher capacity than normal!"
-	icon_state = "9v_cell"
+	name = "large device cell"
+	desc = "A rechargeable device power cell with a slightly higher capacity than normal!"
+	icon_state = "device_cell_large"
 	maxcharge = STANDARD_CELL_CHARGE * 1.5
-	custom_materials = list(/datum/material/iron = SMALL_MATERIAL_AMOUNT * 5, /datum/material/glass =SMALL_MATERIAL_AMOUNT * 0.5)
+	custom_materials = list(/datum/material/iron = HALF_SHEET_MATERIAL_AMOUNT, /datum/material/glass = SMALL_MATERIAL_AMOUNT * 0.5)
 
 /obj/item/stock_parts/power_store/cell/device/large/empty
 	empty = TRUE
+
+/obj/item/stock_parts/power_store/cell/device/large/adv
+	name = "advanced large device cell"
+	icon_state = "device_cell_large_adv"
+	maxcharge = STANDARD_CELL_CHARGE * 2.5
+	custom_materials = list(/datum/material/iron = HALF_SHEET_MATERIAL_AMOUNT, /datum/material/glass = SMALL_MATERIAL_AMOUNT * 0.5, /datum/material/silver = SMALL_MATERIAL_AMOUNT * 0.25)
+
+/obj/item/stock_parts/power_store/cell/device/large/adv/empty
+	empty = TRUE
+
 
 /obj/item/stock_parts/power_store/cell/ninja
 	name = "black power cell"
@@ -67,6 +92,7 @@
 	emp_damage_modifier = 3
 	maxcharge = STANDARD_CELL_CHARGE * 10
 	chargerate = STANDARD_CELL_RATE
+
 
 /obj/item/stock_parts/power_store/cell/high
 	name = "high-capacity power cell"
@@ -138,6 +164,7 @@
 	AddElement(/datum/element/update_icon_blocker)
 	return ..()
 
+
 /obj/item/stock_parts/power_store/cell/potato
 	name = "potato battery"
 	desc = "A rechargeable starch based power cell."
@@ -154,6 +181,7 @@
 /obj/item/stock_parts/power_store/cell/potato/Initialize(mapload, override_maxcharge)
 	charge = maxcharge * 0.3
 	. = ..()
+
 
 /obj/item/stock_parts/power_store/cell/emproof
 	name = "\improper EMP-proof cell"
@@ -181,6 +209,7 @@
 	charge_light_type = null
 	connector_type = "slimecore"
 
+
 /obj/item/stock_parts/power_store/cell/emergency_light
 	name = "miniature power cell"
 	desc = "A tiny power cell with a very low power capacity. Used in light fixtures to power them in the event of an outage."
@@ -194,6 +223,7 @@
 	if(area)
 		if(!area.lightswitch || !area.light_power)
 			charge = 0 //For naturally depowered areas, we start with no power
+
 
 /obj/item/stock_parts/power_store/cell/crystal_cell
 	name = "crystal power cell"
@@ -230,6 +260,7 @@
 	charge_light_type = null
 	maxcharge = STANDARD_CELL_CHARGE * 4
 	custom_materials = list(/datum/material/iron = SMALL_MATERIAL_AMOUNT * 2.5, /datum/material/glass =SMALL_MATERIAL_AMOUNT * 0.25)
+	chargerate = STANDARD_CELL_RATE * 1.5
 
 /obj/item/stock_parts/power_store/cell/weapon/Initialize(mapload)
 	AddElement(/datum/element/update_icon_blocker)
