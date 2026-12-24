@@ -9,8 +9,6 @@
 		"basic_battery",
 		"basic_capacitor",
 		"basic_cell",
-		"device_cell",
-		"large_device_cell",
 		"basic_matter_bin",
 		"basic_micro_laser",
 		"basic_scanning",
