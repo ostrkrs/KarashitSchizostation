@@ -54,7 +54,6 @@
 /turf/template_noop,
 /area/template_noop)
 "o" = (
-/obj/structure/closet/crate/cardboard/tiziran,
 /turf/open/floor/plating/airless,
 /area/ruin/space)
 "p" = (

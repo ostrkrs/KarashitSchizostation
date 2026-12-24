@@ -172,7 +172,6 @@
 /turf/open/floor/plating,
 /area/ruin/space/has_grav/garbagetruck/toystore)
 "pN" = (
-/obj/structure/closet/crate/cardboard/mothic,
 /obj/item/clothing/head/mothcap,
 /obj/item/clothing/mask/gas/explorer,
 /obj/item/clothing/under/misc/overalls,
@@ -440,7 +439,6 @@
 	pixel_x = 5;
 	pixel_y = 7
 	},
-/obj/structure/closet/crate/cardboard/mothic,
 /obj/item/food/uncooked_rice{
 	pixel_x = 0;
 	pixel_y = -6
@@ -771,7 +769,6 @@
 /area/ruin/space/has_grav/garbagetruck/toystore)
 "Sj" = (
 /obj/item/trash/pistachios,
-/obj/structure/closet/crate/cardboard/mothic,
 /obj/item/storage/fancy/pickles_jar,
 /obj/item/food/spaghetti/raw,
 /obj/item/food/spaghetti/raw,
