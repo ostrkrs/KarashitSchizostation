@@ -1319,7 +1319,7 @@
 	w_class = WEIGHT_CLASS_NORMAL
 	cell_type = /obj/item/stock_parts/power_store/cell/device/large
 	light_power = 1.25
-	light_range = 6
+	light_range = 5.5
 	custom_materials = list(/datum/material/iron = HALF_SHEET_MATERIAL_AMOUNT, /datum/material/glass = SMALL_MATERIAL_AMOUNT*0.2)
 	power_use_amount = PROCESSING_DRAIN_RATE(15 * 60, TOOL_POWER_USE_INTERVAL, STANDARD_CELL_CHARGE)
 
