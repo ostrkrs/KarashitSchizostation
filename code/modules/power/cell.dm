@@ -79,7 +79,7 @@
 /obj/item/stock_parts/power_store/cell/device/large/adv
 	name = "advanced large device cell"
 	icon_state = "device_cell_large_adv"
-	maxcharge = STANDARD_CELL_CHARGE * 2.5
+	maxcharge = STANDARD_CELL_CHARGE * 3
 	custom_materials = list(/datum/material/iron = HALF_SHEET_MATERIAL_AMOUNT, /datum/material/glass = SMALL_MATERIAL_AMOUNT * 0.5, /datum/material/silver = SMALL_MATERIAL_AMOUNT * 0.25)
 
 /obj/item/stock_parts/power_store/cell/device/large/adv/empty

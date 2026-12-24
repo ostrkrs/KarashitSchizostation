@@ -49,8 +49,9 @@
 	var/cell_type = /obj/item/stock_parts/power_store/cell/device/medium
 	/// When charge was last removed.
 	var/used_charge_for = 0
-	/// How much energy flashlight uses per TOOL_DISCHARGE_INTERVAL
-	var/power_use_amount = 2.5 JOULES
+	/// How much energy flashlight uses
+	var/power_use_amount = PROCESSING_DRAIN_RATE(15 * 60, TOOL_POWER_USE_INTERVAL, STANDARD_CELL_CHARGE * 0.5)
+	var/power_use_interval = TOOL_POWER_USE_INTERVAL
 
 /obj/item/flashlight/Initialize(mapload)
 	. = ..()
@@ -144,7 +145,7 @@
 /obj/item/flashlight/process(seconds_per_tick)
 	if(light_on)
 		used_charge_for += seconds_per_tick
-		if(used_charge_for >= TOOL_DISCHARGE_INTERVAL)
+		if(used_charge_for >= power_use_interval)
 			inserted_cell.use(power_use_amount)
 			used_charge_for = 0
 		if(inserted_cell.charge() < power_use_amount)
@@ -1265,7 +1266,7 @@
 /obj/item/flashlight/lamp/space_bubble/preactivated
 	installed_pyro_core = TRUE
 
-
+///Flashlights that use batteries
 /obj/item/flashlight/cell_powered
 	name = "flashlight"
 	desc = "A hand-held light."
@@ -1285,10 +1286,10 @@
 	name = "emergency flashlight"
 	desc = "A low-power hand-held emergency light."
 	icon_state = "flashlight_emergency"
-	power_use_amount = 1.25 JOULES
 	light_power = 0.8
 	light_range = 3.5
 	custom_materials = list(/datum/material/iron = SMALL_MATERIAL_AMOUNT*0.25, /datum/material/glass = SMALL_MATERIAL_AMOUNT*0.2)
+	power_use_amount = PROCESSING_DRAIN_RATE(30 * 60, TOOL_POWER_USE_INTERVAL, STANDARD_CELL_CHARGE * 0.5)
 
 /obj/item/flashlight/cell_powered/emergency/empty
 	cell_type = null
@@ -1320,7 +1321,7 @@
 	light_power = 1.25
 	light_range = 6
 	custom_materials = list(/datum/material/iron = HALF_SHEET_MATERIAL_AMOUNT, /datum/material/glass = SMALL_MATERIAL_AMOUNT*0.2)
-	power_use_amount = 4 JOULES
+	power_use_amount = PROCESSING_DRAIN_RATE(15 * 60, TOOL_POWER_USE_INTERVAL, STANDARD_CELL_CHARGE)
 
 /obj/item/flashlight/cell_powered/upgraded/empty
 	cell_type = null
