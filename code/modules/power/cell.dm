@@ -205,6 +205,7 @@
 /obj/item/stock_parts/power_store/cell/device
 	abstract_type = /obj/item/stock_parts/power_store/cell/device
 	name = "abstract device power cell"
+	inhand_icon_state = null
 	connector_type = null
 	charge_light_type = null
 	chargerate = STANDARD_CELL_RATE * 0.8
