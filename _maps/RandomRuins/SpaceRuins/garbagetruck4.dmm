@@ -571,10 +571,6 @@
 /obj/item/clothing/neck/stethoscope,
 /turf/open/floor/plating,
 /area/ruin/space/has_grav/garbagetruck/toystore)
-"Gt" = (
-/obj/structure/sign/flag/mothic,
-/turf/closed/wall/reinforced,
-/area/ruin/space/has_grav/garbagetruck/toystore)
 "He" = (
 /obj/structure/spider/passage,
 /turf/open/floor/plating,
@@ -1071,7 +1067,7 @@ eL
 bU
 KR
 nM
-Gt
+Yr
 UD
 nP
 pN
