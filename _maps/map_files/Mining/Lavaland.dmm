@@ -4551,7 +4551,7 @@
 /area/mine/maintenance/public/south)
 "zd" = (
 /obj/effect/decal/cleanable/dirt,
-/obj/item/stock_parts/power_store/cell/device{
+/obj/item/stock_parts/power_store/cell/device/medium{
 	desc = "A legendary infinite-capacity power cell. This one looks like a poor quality AA battery with a coat of flaking gold paint.";
 	icon_state = "icell";
 	name = "infinite-capacity power cell"

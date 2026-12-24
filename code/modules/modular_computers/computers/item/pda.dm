@@ -29,13 +29,13 @@
 	w_class = WEIGHT_CLASS_SMALL
 	slot_flags = ITEM_SLOT_ID | ITEM_SLOT_BELT
 	has_light = TRUE //LED flashlight!
-	comp_light_luminosity = 2.3 //this is what old PDAs were set to
+	comp_light_luminosity = 1.5
 	looping_sound = FALSE
 
 	shell_capacity = SHELL_CAPACITY_SMALL
 	action_slots = ALL
 
-	internal_cell = /obj/item/stock_parts/power_store/cell/device
+	internal_cell = /obj/item/stock_parts/power_store/cell/device/medium
 
 	///The item currently inserted into the PDA, starts with a pen.
 	var/obj/item/inserted_item = /obj/item/pen

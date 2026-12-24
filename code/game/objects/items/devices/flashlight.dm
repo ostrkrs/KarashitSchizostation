@@ -45,16 +45,19 @@
 	/// Is our flashlight depends on energy from its cell?
 	var/cell_powered = FALSE
 	/// Replaceable power cell
-	var/obj/item/stock_parts/power_store/cell/inserted_cell = /obj/item/stock_parts/power_store/cell/device
+	var/obj/item/stock_parts/power_store/inserted_cell
+	var/cell_type = /obj/item/stock_parts/power_store/cell/device/medium
+	var/spawn_with_cell = TRUE
 	/// When charge was last removed.
 	var/used_charge_for = 0
-	/// How much energy flashlight uses per TOOL_DISCHARGE_INTERVAL
-	var/power_use_amount = 2.5 JOULES
+	/// How much energy flashlight uses
+	var/power_use_amount = PROCESSING_DRAIN_RATE(20 * 60, TOOL_POWER_USE_INTERVAL, STANDARD_CELL_CHARGE * 0.5)
+	var/power_use_interval = TOOL_POWER_USE_INTERVAL
 
 /obj/item/flashlight/Initialize(mapload)
 	. = ..()
-	if(ispath(inserted_cell) && cell_powered)
-		inserted_cell = new inserted_cell
+	if(cell_type && spawn_with_cell)
+		inserted_cell = new cell_type
 	if(start_on)
 		set_light_on(TRUE)
 	update_brightness()
@@ -75,7 +78,7 @@
 
 /obj/item/flashlight/add_context(atom/source, list/context, obj/item/held_item, mob/living/user)
 	if(cell_powered)
-		if(istype(held_item, /obj/item/stock_parts/power_store/cell/device) && !inserted_cell)
+		if(istype(held_item, cell_type) && !inserted_cell)
 			context[SCREENTIP_CONTEXT_LMB] = "Insert Cell"
 			return CONTEXTUAL_SCREENTIP_SET
 		if(isnull(held_item) && inserted_cell)
@@ -143,7 +146,7 @@
 /obj/item/flashlight/process(seconds_per_tick)
 	if(light_on)
 		used_charge_for += seconds_per_tick
-		if(used_charge_for >= TOOL_DISCHARGE_INTERVAL)
+		if(used_charge_for >= power_use_interval)
 			inserted_cell.use(power_use_amount)
 			used_charge_for = 0
 		if(inserted_cell.charge() < power_use_amount)
@@ -175,7 +178,7 @@
 	return FIRELOSS
 
 /obj/item/flashlight/cell_powered/attackby(obj/item/tool, mob/user, list/modifiers, list/attack_modifiers)
-	if(cell_powered && istype(tool, /obj/item/stock_parts/power_store/cell/device))
+	if(cell_powered && istype(tool, cell_type))
 		if(inserted_cell)
 			to_chat(user, span_warning("\The [src] already has a cell inserted - remove it first."))
 			return TRUE
@@ -1264,33 +1267,64 @@
 /obj/item/flashlight/lamp/space_bubble/preactivated
 	installed_pyro_core = TRUE
 
-
+///Flashlights that use batteries
 /obj/item/flashlight/cell_powered
 	name = "flashlight"
-	desc = "A hand-held emergency light."
+	desc = "A hand-held light."
 	cell_powered = TRUE
+	var/cell_type_wording = "standard"
 
 /obj/item/flashlight/cell_powered/examine()
 	. = ..()
 	if(inserted_cell)
 		. += "The charge meter reads [CEILING(inserted_cell.percent(), 0.1)]%."
 	else
-		. += span_warning("It has no power cell inserted.")
+		. += span_notice("It has an empty slot for [cell_type_wording] device cell.")
 
 /obj/item/flashlight/cell_powered/empty
-	inserted_cell = NONE
+	spawn_with_cell = FALSE
+
+/obj/item/flashlight/cell_powered/emergency
+	name = "emergency flashlight"
+	desc = "A low-power hand-held emergency light."
+	icon_state = "flashlight_emergency"
+	light_power = 0.8
+	light_range = 3.5
+	custom_materials = list(/datum/material/iron = SMALL_MATERIAL_AMOUNT*0.25, /datum/material/glass = SMALL_MATERIAL_AMOUNT*0.2)
+	power_use_amount = PROCESSING_DRAIN_RATE(30 * 60, TOOL_POWER_USE_INTERVAL, STANDARD_CELL_CHARGE * 0.5)
+
+/obj/item/flashlight/cell_powered/emergency/empty
+	spawn_with_cell = FALSE
 
 /obj/item/flashlight/cell_powered/seclite
 	name = "seclite"
 	desc = "A robust flashlight used by security."
 	dir = EAST
 	icon_state = "seclite"
-	inhand_icon_state = "seclite"
-	worn_icon_state = "seclite"
-	lefthand_file = 'icons/mob/inhands/equipment/security_lefthand.dmi'
-	righthand_file = 'icons/mob/inhands/equipment/security_righthand.dmi'
-	force = 9 // Not as good as a stun baton.
-	light_range = 5 // A little better than the standard flashlight.
+	force = 9
+	light_range = 4.5
 	light_power = 0.8
 	light_color = "#99ccff"
 	hitsound = 'sound/items/weapons/genhit1.ogg'
+	custom_materials = list(/datum/material/iron = HALF_SHEET_MATERIAL_AMOUNT*2.5, /datum/material/glass = SMALL_MATERIAL_AMOUNT*0.2)
+
+/obj/item/flashlight/cell_powered/seclite/empty
+	spawn_with_cell = FALSE
+
+/obj/item/flashlight/cell_powered/upgraded
+	name = "high-power flashlight"
+	desc = "An industrial-grade powerful hand-held light."
+	icon_state = "flashlight_upgraded"
+	inhand_icon_state = "flashlight_upgraded"
+	worn_icon_state = "flashlight_upgraded"
+	light_color = "#99ccff"
+	w_class = WEIGHT_CLASS_NORMAL
+	cell_type_wording = "large"
+	cell_type = /obj/item/stock_parts/power_store/cell/device/large
+	light_power = 1.25
+	light_range = 5.5
+	custom_materials = list(/datum/material/iron = HALF_SHEET_MATERIAL_AMOUNT, /datum/material/glass = SMALL_MATERIAL_AMOUNT*0.2)
+	power_use_amount = PROCESSING_DRAIN_RATE(20 * 60, TOOL_POWER_USE_INTERVAL, STANDARD_CELL_CHARGE)
+
+/obj/item/flashlight/cell_powered/upgraded/empty
+	spawn_with_cell = FALSE
