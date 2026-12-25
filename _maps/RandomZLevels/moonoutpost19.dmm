@@ -5552,12 +5552,6 @@
 	},
 /area/awaymission/moonoutpost19/mines)
 "KF" = (
-/obj/item/banner/command/mundane{
-	desc = "The banner of Central Command, impaled into the rock upon first landing on this moon.";
-	name = "command claim banner";
-	pixel_x = -1;
-	pixel_y = 15
-	},
 /obj/structure/stone_tile/surrounding/burnt,
 /turf/open/misc/asteroid/moon{
 	initial_gas_mix = "co2=48.7;n2=13.2;o2=32.4;TEMP=251"

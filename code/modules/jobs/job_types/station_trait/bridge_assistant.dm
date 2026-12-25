@@ -23,11 +23,10 @@
 	display_order = JOB_DISPLAY_ORDER_BRIDGE_ASSISTANT
 	departments_list = list(/datum/job_department/command)
 
-	family_heirlooms = list(/obj/item/banner/command/mundane)
+	family_heirlooms = list(/obj/item/pen/fountain)
 
 	mail_goodies = list(
 		/obj/item/storage/fancy/cigarettes = 1,
-		/obj/item/pen/fountain = 1,
 	)
 	rpg_title = "Royal Guard"
 	allow_bureaucratic_error = FALSE

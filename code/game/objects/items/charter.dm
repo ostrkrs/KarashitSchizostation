@@ -99,7 +99,7 @@
 
 
 /obj/item/station_charter/banner
-	name = "\improper Nanotrasen banner"
+	name = "\improper Solstice Reach banner"
 	icon = 'icons/obj/banner.dmi'
 	name_type = "planet"
 	icon_state = "banner"
@@ -115,7 +115,7 @@
 	minor_announce("[ureal_name] has designated the [name_type] as [html_decode(ship_name())]", "Captain's Banner") //decode ship_name to avoid minor_announce double encode
 	log_game("[ukey] has renamed the [name_type] as [ship_name()].")
 	name = "banner of [ship_name()]"
-	desc = "The banner bears the official coat of arms of Nanotrasen, signifying that [ship_name()] has been claimed by Captain [uname] in the name of the company."
+	desc = "The banner bears the official coat of arms of Solstice Reach, signifying that [ship_name()] has been claimed by Captain [uname] in the name of the company."
 	SSblackbox.record_feedback("text", "station_renames", 1, "[ship_name()]")
 	if(!unlimited_uses)
 		used = TRUE

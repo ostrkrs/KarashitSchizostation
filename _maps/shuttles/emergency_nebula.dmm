@@ -28,7 +28,6 @@
 /area/shuttle/escape)
 "bF" = (
 /obj/effect/turf_decal/trimline/dark/corner,
-/obj/item/banner/medical/mundane,
 /obj/machinery/light/directional/north,
 /turf/open/floor/iron,
 /area/shuttle/escape)
@@ -662,7 +661,6 @@
 /obj/effect/turf_decal/trimline/dark/corner{
 	dir = 8
 	},
-/obj/item/banner/security/mundane,
 /obj/machinery/light/directional/north,
 /turf/open/floor/iron{
 	dir = 8
