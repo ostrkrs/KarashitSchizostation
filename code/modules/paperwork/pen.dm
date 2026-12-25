@@ -149,17 +149,6 @@
 	balloon_alert(user, "clicked")
 	playsound(src, 'sound/machines/click.ogg', 30, TRUE, -3)
 
-/obj/item/pen/fountain
-	name = "fountain pen"
-	desc = "It's a common fountain pen, with a faux wood body. Rumored to work in zero gravity situations."
-	icon_state = "pen-fountain"
-	font = FOUNTAIN_PEN_FONT
-	requires_gravity = FALSE // fancy spess pens
-	dart_insert_casing_icon_state = "overlay_fountainpen"
-	dart_insert_projectile_icon_state = "overlay_fountainpen_proj"
-	can_click = FALSE
-	resistance_flags = FIRE_PROOF
-
 /obj/item/pen/charcoal
 	name = "charcoal stylus"
 	desc = "It's just a wooden stick with some compressed ash on the end. At least it can write."
@@ -177,6 +166,17 @@
 	reqs = list(/obj/item/stack/sheet/mineral/wood = 1, /datum/reagent/ash = 30)
 	time = 3 SECONDS
 	category = CAT_TOOLS
+
+/obj/item/pen/fountain
+	name = "fountain pen"
+	desc = "It's a common fountain pen, with a faux wood body. Rumored to work in zero gravity situations."
+	icon_state = "pen-fountain"
+	font = FOUNTAIN_PEN_FONT
+	requires_gravity = FALSE // fancy spess pens
+	dart_insert_casing_icon_state = "overlay_fountainpen"
+	dart_insert_projectile_icon_state = "overlay_fountainpen_proj"
+	can_click = FALSE
+	resistance_flags = FIRE_PROOF
 
 /obj/item/pen/fountain/captain
 	name = "captain's fountain pen"
