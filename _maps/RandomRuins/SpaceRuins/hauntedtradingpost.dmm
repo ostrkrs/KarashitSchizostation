@@ -5558,10 +5558,6 @@
 /turf/open/floor/catwalk_floor/iron_smooth,
 /area/ruin/space/has_grav/hauntedtradingpost/public/corridor)
 "Wo" = (
-/obj/structure/closet/crate/cardboard/mothic{
-	name = "cardboard box";
-	desc = "A fine example of the ubiquitous cardboard box. Handy if you want to store things. This box is labelled 'ORDER #494316' and has the seal of the nomadic moth fleet stamped on it."
-	},
 /obj/item/food/grown/herbs{
 	pixel_x = 10;
 	pixel_y = 4

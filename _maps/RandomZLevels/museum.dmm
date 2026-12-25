@@ -5088,7 +5088,6 @@
 /turf/open/chasm/true/no_smooth,
 /area/awaymission/museum)
 "Qo" = (
-/obj/structure/closet/crate/cardboard/mothic,
 /obj/item/food/pizza/mothic_white_pie,
 /obj/item/toy/plush/moth,
 /obj/effect/decal/cleanable/dirt/dust,

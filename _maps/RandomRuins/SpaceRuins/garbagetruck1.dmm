@@ -1146,7 +1146,6 @@
 /turf/template_noop,
 /area/ruin/space/has_grav/garbagetruck/foodwaste)
 "Vb" = (
-/obj/structure/closet/crate/cardboard/mothic,
 /obj/item/trash/can/food/pine_nuts,
 /obj/item/broken_bottle,
 /obj/item/broken_bottle,

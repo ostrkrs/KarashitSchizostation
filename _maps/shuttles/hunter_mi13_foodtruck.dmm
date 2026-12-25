@@ -147,7 +147,6 @@
 /turf/open/floor/mineral/plastitanium,
 /area/shuttle/hunter/mi13_foodtruck)
 "gc" = (
-/obj/structure/closet/crate/cardboard/mothic,
 /obj/item/storage/box/mothic_rations{
 	pixel_x = -6;
 	pixel_y = 7

@@ -29,7 +29,7 @@
 	w_class = WEIGHT_CLASS_SMALL
 	slot_flags = ITEM_SLOT_ID | ITEM_SLOT_BELT
 	has_light = TRUE //LED flashlight!
-	comp_light_luminosity = 1
+	comp_light_luminosity = 1.5
 	looping_sound = FALSE
 
 	shell_capacity = SHELL_CAPACITY_SMALL
