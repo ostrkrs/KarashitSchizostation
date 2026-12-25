@@ -1103,27 +1103,6 @@
 	if(!isnull(_light_color))
 		set_light_color(_light_color)
 
-/obj/item/flashlight/flashdark
-	name = "flashdark"
-	desc = "A powerful antiphoton projector, capable of projecting a bubble of darkness around the user."
-	icon_state = "flashdark"
-	inhand_icon_state = "flashdark"
-	light_system = COMPLEX_LIGHT //The overlay light component is not yet ready to produce darkness.
-	light_range = 0
-	light_color = COLOR_WHITE
-	///Variable to preserve old lighting behavior in flashlights, to handle darkness.
-	var/dark_light_range = 3.5
-	///Variable to preserve old lighting behavior in flashlights, to handle darkness.
-	var/dark_light_power = -3
-
-/obj/item/flashlight/flashdark/Initialize(mapload)
-	. = ..()
-	AddComponent(/datum/component/overlay_lighting, dark_light_range, dark_light_power, force = TRUE)
-
-/obj/item/flashlight/flashdark/update_brightness()
-	. = ..()
-	set_light(dark_light_range, dark_light_power)
-
 //type and subtypes spawned and used to give some eyes lights,
 /obj/item/flashlight/eyelight
 	name = "eyelight"

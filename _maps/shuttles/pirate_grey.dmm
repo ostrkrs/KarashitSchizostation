@@ -428,11 +428,6 @@
 /obj/machinery/light/small/directional/south,
 /turf/open/floor/plating,
 /area/shuttle/pirate)
-"qn" = (
-/obj/effect/mapping_helpers/broken_floor,
-/obj/item/flashlight/flashdark,
-/turf/open/floor/plating,
-/area/shuttle/pirate)
 "qo" = (
 /obj/machinery/power/smes/magical,
 /obj/structure/cable,
@@ -1752,7 +1747,7 @@ QO
 Ac
 Wc
 Mo
-qn
+fj
 bp
 vI
 Sh

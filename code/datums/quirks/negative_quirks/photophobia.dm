@@ -11,7 +11,6 @@
 	medical_record_text = "Patient has acute phobia of light, and insists it is physically harmful."
 	hardcore_value = 4
 	mail_goodies = list(
-		/obj/item/flashlight/flashdark,
 		/obj/item/food/grown/mushroom/glowshroom/shadowshroom,
 		/obj/item/skillchip/light_remover,
 	)

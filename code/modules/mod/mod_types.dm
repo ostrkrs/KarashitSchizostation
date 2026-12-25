@@ -526,7 +526,6 @@
 		/obj/item/mod/module/magnetic_harness,
 		/obj/item/mod/module/jetpack,
 		/obj/item/mod/module/pathfinder,
-		/obj/item/mod/module/flashlight/darkness,
 		/obj/item/mod/module/dna_lock,
 		/obj/item/mod/module/quick_cuff,
 		/obj/item/mod/module/shove_blocker,
