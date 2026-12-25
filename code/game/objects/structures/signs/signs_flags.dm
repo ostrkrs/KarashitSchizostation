@@ -16,6 +16,13 @@ MAPPING_DIRECTIONAL_HELPERS(/obj/structure/sign/flag/uca, 32)
 
 MAPPING_DIRECTIONAL_HELPERS(/obj/structure/sign/flag/eiec, 32)
 
+/obj/structure/sign/flag/eur
+	name = "flag of EUR"
+	desc = "The official government flag of European Unity Ralliance."
+	icon_state = "flag_eur"
+
+MAPPING_DIRECTIONAL_HELPERS(/obj/structure/sign/flag/eur, 32)
+
 /obj/structure/sign/flag/nanotrasen
 	name = "flag of Nanotrasen"
 	desc = "The official corporate flag of Nanotrasen."

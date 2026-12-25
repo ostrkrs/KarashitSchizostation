@@ -148,3 +148,8 @@
 	name = "EIEC desk flag"
 	desc = "The official government flag of Concordia."
 	icon_state = "deskflag_eiec"
+
+/obj/item/banner/desk/eur
+	name = "EUR desk flag"
+	desc = "The official government flag of European Unity Ralliance."
+	icon_state = "deskflag_eur"
