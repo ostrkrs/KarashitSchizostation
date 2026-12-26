@@ -23,6 +23,13 @@ MAPPING_DIRECTIONAL_HELPERS(/obj/structure/sign/flag/eiec, 32)
 
 MAPPING_DIRECTIONAL_HELPERS(/obj/structure/sign/flag/eur, 32)
 
+/obj/structure/sign/flag/apa
+	name = "flag of APA"
+	desc = "The official government flag of Asia-Pacific Alliance."
+	icon_state = "flag_apa"
+
+MAPPING_DIRECTIONAL_HELPERS(/obj/structure/sign/flag/apa, 32)
+
 /obj/structure/sign/flag/nanotrasen
 	name = "flag of Nanotrasen"
 	desc = "The official corporate flag of Nanotrasen."

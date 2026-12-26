@@ -153,3 +153,8 @@
 	name = "EUR desk flag"
 	desc = "The official government flag of European Unity Ralliance."
 	icon_state = "deskflag_eur"
+
+/obj/item/banner/desk/apa
+	name = "APA desk flag"
+	desc = "The official government flag of Asia-Pacific Alliance."
+	icon_state = "deskflag_apa"
