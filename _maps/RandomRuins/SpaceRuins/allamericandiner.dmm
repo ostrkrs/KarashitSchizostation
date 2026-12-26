@@ -387,7 +387,6 @@
 /area/ruin/space/has_grav/allamericandiner)
 "tg" = (
 /obj/machinery/photocopier/gratis,
-/obj/structure/sign/flag/ssc/directional/north,
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/carpet,
 /area/ruin/space/has_grav/allamericandiner)

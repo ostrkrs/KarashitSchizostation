@@ -142,6 +142,14 @@
 /obj/structure/broken_flooring/side,
 /turf/open/floor/plating,
 /area/ruin/space/has_grav/garbagetruck/toystore)
+"nF" = (
+/obj/item/clothing/head/mothcap,
+/obj/item/clothing/mask/gas/explorer,
+/obj/item/clothing/under/misc/overalls,
+/obj/item/clothing/shoes/magboots,
+/obj/item/clothing/glasses/meson,
+/turf/open/floor/plating,
+/area/ruin/space/has_grav/garbagetruck/toystore)
 "nM" = (
 /turf/closed/wall/mineral/titanium,
 /area/ruin/space/has_grav/garbagetruck/toystore)
@@ -169,14 +177,6 @@
 /obj/structure/spider/effigy,
 /obj/structure/spider/stickyweb,
 /obj/item/coin/silver,
-/turf/open/floor/plating,
-/area/ruin/space/has_grav/garbagetruck/toystore)
-"pN" = (
-/obj/item/clothing/head/mothcap,
-/obj/item/clothing/mask/gas/explorer,
-/obj/item/clothing/under/misc/overalls,
-/obj/item/clothing/shoes/magboots,
-/obj/item/clothing/glasses/meson,
 /turf/open/floor/plating,
 /area/ruin/space/has_grav/garbagetruck/toystore)
 "qX" = (
@@ -404,6 +404,15 @@
 /obj/effect/decal/cleanable/blood/oil/slippery,
 /turf/open/floor/plating,
 /area/ruin/space/has_grav/garbagetruck/toystore)
+"xh" = (
+/obj/item/trash/pistachios,
+/obj/item/storage/fancy/pickles_jar,
+/obj/item/food/spaghetti/raw,
+/obj/item/food/spaghetti/raw,
+/obj/item/food/sustenance_bar/wonka,
+/obj/item/food/fueljacks_lunch,
+/turf/open/floor/plating,
+/area/ruin/space/has_grav/garbagetruck/toystore)
 "xC" = (
 /obj/item/stack/sheet/plastic/five,
 /obj/item/stack/sheet/plastic/five,
@@ -428,60 +437,6 @@
 "xW" = (
 /obj/structure/broken_flooring/pile,
 /obj/effect/spawner/random/maintenance,
-/turf/open/floor/plating,
-/area/ruin/space/has_grav/garbagetruck/toystore)
-"yb" = (
-/obj/item/food/canned/tomatoes{
-	pixel_x = 3;
-	pixel_y = 6
-	},
-/obj/item/food/canned/tomatoes{
-	pixel_x = 5;
-	pixel_y = 7
-	},
-/obj/item/food/uncooked_rice{
-	pixel_x = 0;
-	pixel_y = -6
-	},
-/obj/item/food/uncooked_rice{
-	pixel_x = 2;
-	pixel_y = -6
-	},
-/obj/item/food/uncooked_rice{
-	pixel_x = 4;
-	pixel_y = -6
-	},
-/obj/item/food/uncooked_rice{
-	pixel_x = 6;
-	pixel_y = -6
-	},
-/obj/item/food/uncooked_rice{
-	pixel_x = 8;
-	pixel_y = -6
-	},
-/obj/item/food/cracker,
-/obj/item/food/cracker,
-/obj/item/food/cracker,
-/obj/item/food/cracker,
-/obj/item/food/cracker,
-/obj/item/food/cracker{
-	pixel_x = -2;
-	pixel_y = -4
-	},
-/obj/item/food/cracker{
-	pixel_x = -7;
-	pixel_y = -2
-	},
-/obj/item/food/cracker{
-	pixel_y = 1
-	},
-/obj/item/food/cracker{
-	pixel_x = 2;
-	pixel_y = 1
-	},
-/obj/item/food/cracker{
-	pixel_y = -2
-	},
 /turf/open/floor/plating,
 /area/ruin/space/has_grav/garbagetruck/toystore)
 "yP" = (
@@ -568,10 +523,6 @@
 /obj/structure/broken_flooring/singular,
 /obj/item/clothing/neck/stethoscope,
 /turf/open/floor/plating,
-/area/ruin/space/has_grav/garbagetruck/toystore)
-"Gt" = (
-/obj/structure/sign/flag/mothic,
-/turf/closed/wall/reinforced,
 /area/ruin/space/has_grav/garbagetruck/toystore)
 "He" = (
 /obj/structure/spider/passage,
@@ -767,15 +718,6 @@
 /obj/structure/spider/stickyweb,
 /turf/open/floor/plating,
 /area/ruin/space/has_grav/garbagetruck/toystore)
-"Sj" = (
-/obj/item/trash/pistachios,
-/obj/item/storage/fancy/pickles_jar,
-/obj/item/food/spaghetti/raw,
-/obj/item/food/spaghetti/raw,
-/obj/item/food/sustenance_bar/wonka,
-/obj/item/food/fueljacks_lunch,
-/turf/open/floor/plating,
-/area/ruin/space/has_grav/garbagetruck/toystore)
 "Sk" = (
 /obj/effect/spawner/random/decoration/paint,
 /turf/open/floor/plating,
@@ -870,6 +812,60 @@
 "YR" = (
 /obj/item/food/badrecipe/moldy/bacteria,
 /obj/effect/spawner/random/bureaucracy/paper,
+/turf/open/floor/plating,
+/area/ruin/space/has_grav/garbagetruck/toystore)
+"Zb" = (
+/obj/item/food/canned/tomatoes{
+	pixel_x = 3;
+	pixel_y = 6
+	},
+/obj/item/food/canned/tomatoes{
+	pixel_x = 5;
+	pixel_y = 7
+	},
+/obj/item/food/uncooked_rice{
+	pixel_x = 0;
+	pixel_y = -6
+	},
+/obj/item/food/uncooked_rice{
+	pixel_x = 2;
+	pixel_y = -6
+	},
+/obj/item/food/uncooked_rice{
+	pixel_x = 4;
+	pixel_y = -6
+	},
+/obj/item/food/uncooked_rice{
+	pixel_x = 6;
+	pixel_y = -6
+	},
+/obj/item/food/uncooked_rice{
+	pixel_x = 8;
+	pixel_y = -6
+	},
+/obj/item/food/cracker,
+/obj/item/food/cracker,
+/obj/item/food/cracker,
+/obj/item/food/cracker,
+/obj/item/food/cracker,
+/obj/item/food/cracker{
+	pixel_x = -2;
+	pixel_y = -4
+	},
+/obj/item/food/cracker{
+	pixel_x = -7;
+	pixel_y = -2
+	},
+/obj/item/food/cracker{
+	pixel_y = 1
+	},
+/obj/item/food/cracker{
+	pixel_x = 2;
+	pixel_y = 1
+	},
+/obj/item/food/cracker{
+	pixel_y = -2
+	},
 /turf/open/floor/plating,
 /area/ruin/space/has_grav/garbagetruck/toystore)
 "Zi" = (
@@ -1068,10 +1064,10 @@ eL
 bU
 KR
 nM
-Gt
+Yr
 UD
 nP
-pN
+nF
 Pn
 ld
 kj
@@ -1093,8 +1089,8 @@ nM
 Yr
 BK
 it
-Sj
-yb
+xh
+Zb
 yS
 vz
 MK

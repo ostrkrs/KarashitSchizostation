@@ -165,7 +165,6 @@
 /obj/effect/turf_decal/box,
 /obj/effect/spawner/random/exotic/antag_gear,
 /obj/machinery/light/directional/north,
-/obj/structure/sign/flag/terragov/directional/north,
 /turf/open/floor/iron/dark,
 /area/template_noop)
 "N" = (

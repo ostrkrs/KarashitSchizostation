@@ -43,7 +43,6 @@
 /obj/effect/turf_decal/stripes/red/line{
 	dir = 6
 	},
-/obj/structure/sign/flag/ssc/directional/north,
 /turf/open/indestructible/dark,
 /area/misc/testroom/gateway_room)
 "l" = (
@@ -106,7 +105,6 @@
 /obj/effect/turf_decal/stripes/red/line{
 	dir = 1
 	},
-/obj/structure/sign/flag/terragov/directional/north,
 /turf/open/indestructible/dark,
 /area/misc/testroom/gateway_room)
 "v" = (

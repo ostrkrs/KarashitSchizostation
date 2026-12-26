@@ -525,16 +525,6 @@
 /obj/structure/flora/grass/brown/style_2,
 /turf/open/misc/sandy_dirt,
 /area/ruin/space/has_grav/dangerous_research)
-"he" = (
-/obj/effect/decal/cleanable/dirt,
-/obj/structure/sign/flag/ssc/directional/west,
-/obj/effect/turf_decal/tile/purple/anticorner{
-	dir = 8
-	},
-/turf/open/floor/iron{
-	dir = 4
-	},
-/area/ruin/space/has_grav/dangerous_research/dorms)
 "hI" = (
 /obj/effect/turf_decal/stripes/corner{
 	dir = 4
@@ -2802,7 +2792,6 @@
 "KU" = (
 /obj/structure/bed,
 /obj/item/bedsheet/purple,
-/obj/structure/sign/flag/tizira/directional/north,
 /obj/effect/turf_decal/tile/purple/anticorner{
 	dir = 1
 	},
@@ -4370,7 +4359,7 @@ Tc
 rT
 Qe
 jJ
-he
+Cs
 tD
 hL
 bl
