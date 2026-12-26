@@ -137,7 +137,7 @@ DEFINE_BITFIELD(status_flags, list(
 #define PROJECTILE_ATTACK 3
 /// A thrown item is hitting us.
 #define THROWN_PROJECTILE_ATTACK 4
-/// We're being tackled or leaped at.
+/// We're being leaped at.
 #define LEAP_ATTACK 5
 /// We're being attacked with an oversized object, perhaps a road roller. Not that anyone use such a thing as a waepon. So only relevant for certain mech based attacks.
 #define OVERWHELMING_ATTACK 6

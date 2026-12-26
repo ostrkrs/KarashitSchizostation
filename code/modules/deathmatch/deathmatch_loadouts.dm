@@ -81,7 +81,7 @@
 	display_name = "Melee Operative"
 	desc = "A syndicate operative with multiple knives."
 
-	gloves = /obj/item/clothing/gloves/tackler/combat/insulated
+	gloves = /obj/item/clothing/gloves/combat
 	suit = /obj/item/clothing/suit/armor/vest
 	head = /obj/item/clothing/head/helmet
 	backpack_contents = list(/obj/item/knife/combat = 6)
@@ -124,7 +124,7 @@
 	)
 	glasses = /obj/item/clothing/glasses/thermal
 	uniform = /obj/item/clothing/under/syndicate/sniper
-	gloves = /obj/item/clothing/gloves/tackler/combat/insulated
+	gloves = /obj/item/clothing/gloves/combat
 	l_pocket = /obj/item/knife/combat
 	l_hand = /obj/item/gun/ballistic/rifle/sniper_rifle
 
@@ -172,7 +172,7 @@
 	uniform = /obj/item/clothing/under/syndicate/rus_army
 	suit = /obj/item/clothing/suit/armor/vest
 	head = /obj/item/clothing/head/helmet/rus_helmet
-	gloves = /obj/item/clothing/gloves/tackler/combat/insulated
+	gloves = /obj/item/clothing/gloves/combat
 
 	backpack_contents = list(
 		/obj/item/grenade/smokebomb = 2,
@@ -283,7 +283,7 @@
 	implants = list(/obj/item/implant/sad_trombone)
 	l_pocket = /obj/item/melee/energy/sword/bananium
 	r_pocket = /obj/item/shield/energy/bananium
-	gloves = /obj/item/clothing/gloves/tackler/rocket
+	gloves = /obj/item/clothing/gloves/combat
 	backpack_contents = list(
 		/obj/item/reagent_containers/spray/waterflower = 1,
 		/obj/item/instrument/bikehorn = 1,
@@ -564,7 +564,7 @@
 	glasses = /datum/outfit/job/hos::glasses
 	suit = /obj/item/clothing/suit/armor/hos/hos_formal
 	suit_store = /obj/item/gun/ballistic/shotgun/automatic/combat/compact
-	gloves = /obj/item/clothing/gloves/tackler/combat
+	gloves = /obj/item/clothing/gloves/combat
 	belt = /obj/item/gun/energy/laser/hos
 	r_hand = /obj/item/melee/baton/security/loaded
 	l_hand = /obj/item/shield/riot/tele

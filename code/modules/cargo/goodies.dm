@@ -91,12 +91,6 @@
 	cost = PAYCHECK_CREW * 8
 	contains = list(/obj/item/clothing/gloves/insulated)
 
-/datum/supply_pack/goody/gorilla_single
-	name = "Gorilla Gloves Single-Pack"
-	desc = "A spare pair of gorilla gloves. Better for tackles than grippers from the security vendor."
-	cost = PAYCHECK_COMMAND * 6
-	contains = list(/obj/item/clothing/gloves/tackler/combat)
-
 /datum/supply_pack/goody/firstaidbruises_single
 	name = "Bruise Treatment Kit Single-Pack"
 	desc = "A single brute medkit, perfect for recovering from being crushed in an airlock. Did you know people get crushed in airlocks all the time? Interesting..."

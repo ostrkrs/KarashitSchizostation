@@ -886,30 +886,6 @@
 	)
 	departmental_flags = DEPARTMENT_BITFLAG_SERVICE
 
-// Tackle Gloves
-
-/datum/design/tackle_dolphin
-	name = "Dolphin Gloves"
-	id = "tackle_dolphin"
-	build_type = PROTOLATHE | AWAY_LATHE
-	materials = list(/datum/material/plastic = HALF_SHEET_MATERIAL_AMOUNT*2.5)
-	build_path = /obj/item/clothing/gloves/tackler/dolphin
-	category = list(
-		RND_CATEGORY_EQUIPMENT + RND_SUBCATEGORY_EQUIPMENT_SECURITY
-	)
-	departmental_flags = DEPARTMENT_BITFLAG_SECURITY
-
-/datum/design/tackle_rocket
-	name = "Rocket Gloves"
-	id = "tackle_rocket"
-	build_type = PROTOLATHE | AWAY_LATHE
-	materials = list(/datum/material/phoron =HALF_SHEET_MATERIAL_AMOUNT, /datum/material/plastic =SHEET_MATERIAL_AMOUNT)
-	build_path = /obj/item/clothing/gloves/tackler/rocket
-	category = list(
-		RND_CATEGORY_EQUIPMENT + RND_SUBCATEGORY_EQUIPMENT_SECURITY
-	)
-	departmental_flags = DEPARTMENT_BITFLAG_SECURITY
-
 // Restaurant Equipment
 
 /datum/design/holosign/restaurant

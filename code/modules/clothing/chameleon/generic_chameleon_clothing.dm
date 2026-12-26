@@ -106,8 +106,8 @@ do { \
 	acid = 50
 
 /obj/item/clothing/gloves/chameleon
-	desc = "These gloves provide protection against electric shock."
 	name = "insulated gloves"
+	desc = "These gloves provide protection against electric shock."
 	icon_state = "yellow"
 	inhand_icon_state = "ygloves"
 	greyscale_colors = null

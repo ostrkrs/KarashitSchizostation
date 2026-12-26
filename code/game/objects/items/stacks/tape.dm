@@ -62,12 +62,6 @@
 
 	playsound(user, 'sound/items/duct_tape/duct_tape_snap.ogg', 50, TRUE)
 	use(1)
-	if(istype(target, /obj/item/clothing/gloves/color/fingerless))
-		var/obj/item/clothing/gloves/tackler/offbrand/O = new /obj/item/clothing/gloves/tackler/offbrand
-		to_chat(user, span_notice("You turn [target] into [O] with [src]."))
-		QDEL_NULL(target)
-		user.put_in_hands(O)
-		return ITEM_INTERACT_SUCCESS
 
 	if(target.get_embed()?.type == conferred_embed)
 		to_chat(user, span_warning("[target] is already coated in [src]!"))

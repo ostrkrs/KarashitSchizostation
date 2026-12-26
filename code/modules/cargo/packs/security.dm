@@ -321,13 +321,12 @@
 /datum/supply_pack/security/armory/swat
 	name = "SWAT Crate"
 	desc = "Contains two fullbody sets of tough, fireproof suits. \
-		Each set contains a suit, helmet, mask, combat belt, and gorilla gloves."
+		Each set contains a suit, helmet, mask, combat belt."
 	cost = CARGO_CRATE_VALUE * 7
 	contains = list(/obj/item/clothing/head/helmet/swat/nanotrasen = 2,
 					/obj/item/clothing/suit/armor/swat = 2,
 					/obj/item/clothing/mask/gas/sechailer/swat = 2,
 					/obj/item/storage/belt/military/assault = 2,
-					/obj/item/clothing/gloves/tackler/combat = 2,
 				)
 	crate_name = "swat crate"
 
