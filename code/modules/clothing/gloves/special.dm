@@ -281,7 +281,7 @@
 
 /obj/item/clothing/gloves/fire_resistant
 	name = "fire-resistant gloves"
-	desc = "These gloves are fire-resistant."
+	desc = "Great for gripping on hot surfaces."
 	abstract_type = /obj/item/clothing/gloves/fire_resistant
 	greyscale_colors = "#2f2e31"
 	cold_protection = HANDS
