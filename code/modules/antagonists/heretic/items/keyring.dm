@@ -145,7 +145,6 @@
 	registered_name = card.registered_name
 	icon_state = card.icon_state
 	inhand_icon_state = card.inhand_icon_state
-	assigned_icon_state = card.assigned_icon_state
 	name = card.name //not update_label because of the captains spare moment
 	update_icon()
 

@@ -10,6 +10,8 @@
 	var/department_state = "department"
 	/// Subdepartment color for this trim. Displayed as a bar under the trim_state and department_color.
 	var/subdepartment_color = COLOR_ASSISTANT_OLIVE
+	/// Subdepartment icon state.
+	var/subdepartment_state = "subdepartment"
 	/// Job/assignment associated with this trim. Can be transferred to ID cards holding this trim.
 	var/assignment
 	/// The name of the job for interns. If unset it will default to "[assignment] (Intern)".

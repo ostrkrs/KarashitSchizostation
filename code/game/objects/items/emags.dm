@@ -91,11 +91,6 @@
 	color = rgb(40, 130, 255)
 	prox_check = FALSE
 
-/obj/item/card/emag/halloween
-	name = "hack-o'-lantern"
-	desc = "It's a pumpkin with a cryptographic sequencer sticking out."
-	icon_state = "hack_o_lantern"
-
 /obj/item/card/emagfake
 	name = /obj/item/card/emag::name
 	desc = /obj/item/card/emag::desc + " Closer inspection shows that this card is a poorly made replica, with a \"Donk Co.\" logo stamped on the back."
@@ -221,34 +216,3 @@
 			return TRUE
 	to_chat(user, span_warning("[src] is unable to interface with this. It only seems to fit into airlock electronics."))
 	return FALSE
-
-/*
- * Battlecruiser Access
- */
-/obj/item/card/emag/battlecruiser
-	name = "battlecruiser coordinates upload card"
-	desc = "An ominous card that contains the location of the station, and when applied to a communications console, \
-	the ability to long-distance contact the Syndicate fleet."
-	icon_state = "battlecruisercaller"
-	worn_icon_state = "emag"
-	///whether we have called the battlecruiser
-	var/used = FALSE
-	/// The battlecruiser team that the battlecruiser will get added to
-	var/datum/team/battlecruiser/team
-
-/obj/item/card/emag/battlecruiser/proc/use_charge(mob/user)
-	used = TRUE
-	to_chat(user, span_boldwarning("You use [src], and it interfaces with the communication console. No going back..."))
-
-/obj/item/card/emag/battlecruiser/examine(mob/user)
-	. = ..()
-	. += span_notice("It can only be used on the communications console.")
-
-/obj/item/card/emag/battlecruiser/can_emag(atom/target, mob/user)
-	if(used)
-		to_chat(user, span_warning("[src] is used up."))
-		return FALSE
-	if(!istype(target, /obj/machinery/computer/communications))
-		to_chat(user, span_warning("[src] is unable to interface with this. It only seems to interface with the communication console."))
-		return FALSE
-	return TRUE

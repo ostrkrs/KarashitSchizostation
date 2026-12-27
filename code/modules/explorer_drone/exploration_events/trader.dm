@@ -101,26 +101,3 @@
 	required_path = list(/obj/item/clothing/suit/armor,/obj/item/clothing/shoes/jackboots)
 	traded_path = /obj/item/gun/energy/laser/retro/old
 	amount = 3
-
-/datum/exploration_event/simple/trader/flame_card
-	name = "id card artisan"
-	deep_scan_description = "You spy an advertisment for an ID card customisation workshop."
-	required_site_traits = list(EXPLORATION_SITE_HABITABLE,EXPLORATION_SITE_CIVILIZED)
-	band_values = list(EXOSCANNER_BAND_TECH=1)
-	required_path = list(/obj/item/card/id) //If you trade a better card for worse that's on you
-	traded_path = null
-	requires_translator = FALSE
-	amount = 1
-	var/static/list/possible_card_states = list("card_flames","card_carp","card_rainbow")
-
-/datum/exploration_event/simple/trader/flame_card/get_discovery_message(obj/item/exodrone/drone)
-	return "Encountered [name] willing to customise any ID card you bring them."
-
-/datum/exploration_event/simple/trader/flame_card/get_description(obj/item/exodrone/drone)
-	return "You encounter a local craftsman willing to customise an ID card for you, free of charge."
-
-/datum/exploration_event/simple/trader/flame_card/trade(obj/item/exodrone/drone)
-	var/obj/item/card/id/card = locate(required_path) in drone.contents
-	card.icon_state = pick(possible_card_states)
-	card.update_icon() //Refresh cached helper image
-	drone.drone_log("Let artisan work on [card.name].")

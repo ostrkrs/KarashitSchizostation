@@ -427,7 +427,7 @@
 	assignment = JOB_CLOWN
 	trim_state = "trim_clown"
 	department_color = COLOR_MAGENTA
-	subdepartment_color = COLOR_MAGENTA
+	subdepartment_color = null
 	sechud_icon_state = SECHUD_CLOWN
 	minimal_access = list(
 		ACCESS_SERVICE,

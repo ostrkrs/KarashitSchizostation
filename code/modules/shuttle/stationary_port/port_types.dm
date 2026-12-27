@@ -19,7 +19,7 @@
 	if (HAS_TRAIT(SSstation, STATION_TRAIT_BIGGER_PODS))
 		roundstart_template = /datum/map_template/shuttle/escape_pod/luxury
 
-// should fit the syndicate infiltrator, and smaller ships like the battlecruiser corvettes and fighters
+// should fit the syndicate infiltrator, and smaller ships
 /obj/docking_port/stationary/syndicate
 	name = "near the station"
 	dheight = 1

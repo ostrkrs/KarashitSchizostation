@@ -66,20 +66,6 @@
 	trim_state = "trim_captain"
 	access = list(ACCESS_SYNDICATE, ACCESS_SYNDICATE_LEADER, ACCESS_ROBOTICS)
 
-/// Trim for Syndicate mobs, outfits and corpses.
-/datum/id_trim/battlecruiser
-	assignment = "Syndicate Battlecruiser Crew"
-	trim_state = "trim_syndicate"
-	access = list(ACCESS_SYNDICATE)
-	threat_modifier = 10
-
-/// Trim for Syndicate mobs, outfits and corpses.
-/datum/id_trim/battlecruiser/captain
-	assignment = "Syndicate Battlecruiser Captain"
-	access = list(ACCESS_SYNDICATE, ACCESS_SYNDICATE_LEADER)
-	big_pointer = TRUE
-	pointer_color = COLOR_SYNDIE_RED
-
 /// Trim for Chameleon ID cards. Many outfits, nuke ops and some corpses hold Chameleon ID cards.
 /datum/id_trim/chameleon
 	assignment = "Unknown"

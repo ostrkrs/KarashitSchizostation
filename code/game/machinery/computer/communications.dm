@@ -16,9 +16,6 @@
 	circuit = /obj/item/circuitboard/computer/communications
 	light_color = LIGHT_COLOR_BLUE
 
-	/// If the battlecruiser has been called
-	var/static/battlecruiser_called = FALSE
-
 	/// Cooldown for important actions, such as messaging CentCom or other sectors
 	COOLDOWN_DECLARE(static/important_action_cooldown)
 	COOLDOWN_DECLARE(static/emergency_access_cooldown)
@@ -78,13 +75,6 @@
 /obj/machinery/computer/communications/syndicate/authenticated_as_silicon_or_captain(mob/user)
 	return FALSE
 
-/obj/machinery/computer/communications/syndicate/get_communication_players()
-	var/list/targets = list()
-	for(var/mob/target in GLOB.player_list)
-		if(target.stat == DEAD || target.z == z || target.mind?.has_antag_datum(/datum/antagonist/battlecruiser))
-			targets += target
-	return targets
-
 /obj/machinery/computer/communications/Initialize(mapload)
 	. = ..()
 	// All maps should have at least 1 comms console
@@ -117,22 +107,6 @@
 		return ..()
 
 /obj/machinery/computer/communications/emag_act(mob/user, obj/item/card/emag/emag_card)
-	if(istype(emag_card, /obj/item/card/emag/battlecruiser))
-		var/obj/item/card/emag/battlecruiser/caller_card = emag_card
-		if (user)
-			if(!IS_TRAITOR(user))
-				to_chat(user, span_danger("You get the feeling this is a bad idea."))
-				return FALSE
-		if(battlecruiser_called)
-			if (user)
-				to_chat(user, span_danger("The card reports a long-range message already sent to the Syndicate fleet...?"))
-			return FALSE
-		battlecruiser_called = TRUE
-		caller_card.use_charge(user)
-		addtimer(CALLBACK(GLOBAL_PROC, GLOBAL_PROC_REF(summon_battlecruiser), caller_card.team), rand(20 SECONDS, 1 MINUTES))
-		playsound(src, 'sound/machines/terminal/terminal_alert.ogg', 50, FALSE)
-		return TRUE
-
 	if(obj_flags & EMAGGED)
 		return FALSE
 	obj_flags |= EMAGGED

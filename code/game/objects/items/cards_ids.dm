@@ -872,9 +872,6 @@
 	flags_1 = UNPAINTABLE_1
 	trim_changeable = TRUE
 
-	/// An overlay icon state for when the card is assigned to a name. Usually manifests itself as a little scribble to the right of the job icon.
-	var/assigned_icon_state = "assigned"
-
 	/// If this is set, will manually override the icon file for the trim. Intended for admins to VV edit and chameleon ID cards.
 	var/trim_icon_override
 	/// If this is set, will manually override the icon state for the trim. Intended for admins to VV edit and chameleon ID cards.
@@ -885,6 +882,8 @@
 	var/department_state_override
 	/// If this is set, will manually override the subdepartment color for this trim. Intended for admins to VV edit and chameleon ID cards.
 	var/subdepartment_color_override
+	/// If this is set, will manually override the subdepartment icon state for the trim. Intended for admins to VV edit and chameleon ID cards.
+	var/subdepartment_state_override
 	/// If this is set, will manually override the trim's assignmment as it appears in the crew monitor and elsewhere. Intended for admins to VV edit and chameleon ID cards.
 	var/trim_assignment_override
 	/// If this is set, will manually override the trim shown for SecHUDs. Intended for admins to VV edit and chameleon ID cards.
@@ -995,16 +994,14 @@
 /obj/item/card/id/advanced/update_overlays()
 	. = ..()
 
-	if(registered_name && registered_name != "Captain")
-		. += mutable_appearance(icon, assigned_icon_state)
-
 	var/trim_icon_file = trim_icon_override ? trim_icon_override : trim?.trim_icon
 	var/trim_icon_state = trim_state_override ? trim_state_override : trim?.trim_state
 	var/trim_department_color = department_color_override ? department_color_override : trim?.department_color
 	var/trim_department_state = department_state_override ? department_state_override : trim?.department_state
 	var/trim_subdepartment_color = subdepartment_color_override ? subdepartment_color_override : trim?.subdepartment_color
+	var/trim_subdepartment_state = subdepartment_state_override ? subdepartment_state_override : trim?.subdepartment_state
 
-	if(!trim_icon_file || !trim_icon_state || !trim_department_color || !trim_subdepartment_color || !trim_department_state)
+	if(!trim_icon_file || !trim_icon_state || !trim_department_color || !trim_department_state || !trim_subdepartment_color)
 		return
 
 	/// We handle department and subdepartment overlays first, so the job icon is always on top.
@@ -1012,7 +1009,7 @@
 	department_overlay.color = trim_department_color
 	. += department_overlay
 
-	var/mutable_appearance/subdepartment_overlay = mutable_appearance(trim_icon_file, "subdepartment")
+	var/mutable_appearance/subdepartment_overlay = mutable_appearance(trim_icon_file, trim_subdepartment_state)
 	subdepartment_overlay.color = trim_subdepartment_color
 	. += subdepartment_overlay
 
@@ -1033,25 +1030,33 @@
 /obj/item/card/id/advanced/get_trim_sechud_icon_state()
 	return sechud_icon_state_override || ..()
 
+/obj/item/card/id/advanced/no_logo
+	icon_state = "card_grey_nologo"
+	subdepartment_state_override = null
+
 /obj/item/card/id/advanced/rainbow
 	name = "rainbow identification card"
 	desc = "A rainbow card, promoting fun in a 'business proper' sense!"
 	icon_state = "card_rainbow"
+	subdepartment_state_override = null
 
 /obj/item/card/id/advanced/silver
 	name = "silver identification card"
 	desc = "A silver card which shows honour and dedication."
 	icon_state = "card_silver"
 	inhand_icon_state = "silver_id"
-	assigned_icon_state = "assigned_silver"
 	wildcard_slots = WILDCARD_LIMIT_SILVER
+
+/obj/item/card/id/advanced/silver/no_logo
+	icon_state = "card_silver_nologo"
+	subdepartment_state_override = null
 
 /obj/item/card/id/advanced/robotic
 	name = "magnetic identification card"
 	desc = "An integrated card which shows the work poured into opening doors."
 	icon_state = "card_carp" //im not a spriter
 	inhand_icon_state = "silver_id"
-	assigned_icon_state = "assigned_silver"
+	subdepartment_state_override = null
 	wildcard_slots = WILDCARD_LIMIT_GREY
 
 /datum/id_trim/maint_reaper
@@ -1069,24 +1074,30 @@
 	desc = "A platinum card which shows the highest level of dedication."
 	icon_state = "card_platinum"
 	inhand_icon_state = "platinum_id"
-	assigned_icon_state = "assigned_silver"
 	wildcard_slots = WILDCARD_LIMIT_PLATINUM
 
 /obj/item/card/id/advanced/platinum/Initialize(mapload)
 	. = ..()
 	ADD_TRAIT(src, TRAIT_TASTEFULLY_THICK_ID_CARD, INNATE_TRAIT)
 
+/obj/item/card/id/advanced/platinum/no_logo
+	icon_state = "card_platinum_nologo"
+	subdepartment_state_override = null
+
 /obj/item/card/id/advanced/gold
 	name = "gold identification card"
 	desc = "A golden card which shows power and might."
 	icon_state = "card_gold"
 	inhand_icon_state = "gold_id"
-	assigned_icon_state = "assigned_silver"
 	wildcard_slots = WILDCARD_LIMIT_GOLD
 
 /obj/item/card/id/advanced/gold/Initialize(mapload)
 	. = ..()
 	ADD_TRAIT(src, TRAIT_TASTEFULLY_THICK_ID_CARD, INNATE_TRAIT)
+
+/obj/item/card/id/advanced/gold/no_logo
+	icon_state = "card_gold_nologo"
+	subdepartment_state_override = null
 
 /obj/item/card/id/advanced/gold/captains_spare
 	name = "captain's spare ID"
@@ -1105,7 +1116,6 @@
 	name = "\improper CentCom ID"
 	desc = "An ID straight from Central Command."
 	icon_state = "card_centcom"
-	assigned_icon_state = "assigned_centcom"
 	registered_name = JOB_CENTCOM
 	trim = /datum/id_trim/centcom
 	wildcard_slots = WILDCARD_LIMIT_CENTCOM
@@ -1156,8 +1166,11 @@
 	name = "black identification card"
 	desc = "This card is telling you one thing and one thing alone. The person holding this card is an utter badass."
 	icon_state = "card_black"
-	assigned_icon_state = "assigned_syndicate"
 	wildcard_slots = WILDCARD_LIMIT_GOLD
+
+/obj/item/card/id/advanced/black/no_logo
+	icon_state = "card_black_nologo"
+	subdepartment_state_override = null
 
 /obj/item/card/id/advanced/black/deathsquad
 	name = "\improper Death Squad ID"
@@ -1203,7 +1216,6 @@
 	name = "\improper Debug ID"
 	desc = "A debug ID card. Has ALL the all access and a boatload of money, you really shouldn't have this."
 	icon_state = "card_centcom"
-	assigned_icon_state = "assigned_centcom"
 	trim = /datum/id_trim/admin
 	wildcard_slots = WILDCARD_LIMIT_ADMIN
 
@@ -1236,6 +1248,7 @@
 	icon_state = "card_prisoner"
 	inhand_icon_state = "orange-id"
 	registered_name = "Scum"
+	subdepartment_state_override = null
 	trim = /datum/id_trim/job/prisoner
 
 	wildcard_slots = WILDCARD_LIMIT_PRISONER
@@ -1365,7 +1378,6 @@
 	registered_name = "Highlander"
 	desc = "There can be only one!"
 	icon_state = "card_black"
-	assigned_icon_state = "assigned_syndicate"
 	trim = /datum/id_trim/highlander
 	wildcard_slots = WILDCARD_LIMIT_ADMIN
 
@@ -1728,7 +1740,6 @@
 
 /obj/item/card/id/advanced/chameleon/black
 	icon_state = "card_black"
-	assigned_icon_state = "assigned_syndicate"
 
 /// Upgraded variant of agent id, can hold unlimited amount of accesses.
 /obj/item/card/id/advanced/chameleon/elite
@@ -1738,7 +1749,6 @@
 
 /obj/item/card/id/advanced/chameleon/elite/black
 	icon_state = "card_black"
-	assigned_icon_state = "assigned_syndicate"
 
 /obj/item/card/id/advanced/engioutpost
 	registered_name = "George 'Plastic' Miller"

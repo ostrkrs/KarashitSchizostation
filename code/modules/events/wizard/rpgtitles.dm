@@ -102,9 +102,6 @@ GLOBAL_DATUM(rpgtitle_controller, /datum/rpgtitle_controller)
 	card.desc = "A written license from the adventuring guild. You're good to go!"
 	card.icon_state = "card_rpg"
 	card.assignment = job.rpg_title
-	if(istype(card, /obj/item/card/id/advanced))
-		var/obj/item/card/id/advanced/advanced_card = card
-		advanced_card.assigned_icon_state = "rpg_assigned"
 	card.update_label()
 	card.update_icon()
 
