@@ -33,7 +33,7 @@
 /obj/item/clothing/gloves/color/fingerless
 	name = "fingerless gloves"
 	desc = "Plain black gloves without fingertips for the hard-working."
-	icon_state = "fingerless"
+	icon_state = "/obj/item/clothing/gloves/color/fingerless"
 	post_init_icon_state = "greyscale_fingerless"
 	greyscale_colors = "#2f2e31"
 	greyscale_config = /datum/greyscale_config/gloves/fingerless

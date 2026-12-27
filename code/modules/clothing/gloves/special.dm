@@ -291,6 +291,7 @@
 	resistance_flags = NONE
 
 /obj/item/clothing/gloves/fire_resistant/fancy
+	icon = 'icons/map_icons/clothing/gloves.dmi'
 	icon_state = "/obj/item/clothing/gloves/fire_resistant/fancy"
 	post_init_icon_state = "greyscale_gloves"
 	greyscale_colors = "#2f2e31#EEEEEE"
