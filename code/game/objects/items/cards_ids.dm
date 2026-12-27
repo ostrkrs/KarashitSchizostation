@@ -1054,7 +1054,7 @@
 /obj/item/card/id/advanced/robotic
 	name = "magnetic identification card"
 	desc = "An integrated card which shows the work poured into opening doors."
-	icon_state = "card_carp" //im not a spriter
+	icon_state = "card_carp"
 	inhand_icon_state = "silver_id"
 	subdepartment_state_override = null
 	wildcard_slots = WILDCARD_LIMIT_GREY
