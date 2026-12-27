@@ -68,7 +68,6 @@
 	name = "CTF Assaulter (Solo)"
 	suit = /obj/item/clothing/suit/armor/vest/ctf/light
 	l_hand = /obj/item/gun/ballistic/shotgun/ctf
-	gloves = /obj/item/clothing/gloves/tackler/rocket
 	l_pocket = /obj/item/ammo_box/magazine/recharge/ctf/shotgun
 	r_pocket = /obj/item/ammo_box/magazine/recharge/ctf/shotgun
 	belt = null

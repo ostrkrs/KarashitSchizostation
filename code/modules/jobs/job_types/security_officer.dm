@@ -50,7 +50,7 @@
 	suit = /obj/item/clothing/suit/armor/vest/alt/sec
 	belt = /obj/item/modular_computer/pda/security
 	ears = /obj/item/radio/headset/headset_sec/alt
-	gloves = /obj/item/clothing/gloves/color/black/security
+	gloves = /obj/item/clothing/gloves/fire_resistant/security
 	head = /obj/item/clothing/head/soft/sec
 	shoes = /obj/item/clothing/shoes/jackboots/sec
 	l_pocket = /obj/item/restraints/handcuffs

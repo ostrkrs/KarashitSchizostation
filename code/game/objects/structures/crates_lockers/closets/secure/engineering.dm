@@ -37,16 +37,16 @@
 	..()
 	var/static/items_inside = list(
 		/obj/item/inducer = 2,
-		/obj/item/storage/toolbox/electrical = 3,
-		/obj/item/electronics/apc = 3,
-		/obj/item/multitool = 3)
+		/obj/item/storage/toolbox/electrical = 2,
+		/obj/item/electronics/apc = 2,
+		/obj/item/multitool = 2)
 	generate_items_inside(items_inside,src)
 
 /obj/structure/closet/secure_closet/engineering_electrical/populate_contents_immediate()
 	. = ..()
 
-	new /obj/item/clothing/gloves/color/yellow(src)
-	new /obj/item/clothing/gloves/color/yellow(src)
+	new /obj/item/clothing/gloves/insulated(src)
+	new /obj/item/clothing/gloves/insulated(src)
 
 /obj/structure/closet/secure_closet/engineering_welding
 	name = "welding supplies locker"
@@ -56,12 +56,14 @@
 
 /obj/structure/closet/secure_closet/engineering_welding/PopulateContents()
 	..()
-	for(var/i in 1 to 3)
+	for(var/i in 1 to 2)
 		new /obj/item/clothing/head/utility/welding(src)
-	for(var/i in 1 to 3)
+	for(var/i in 1 to 2)
 		new /obj/item/weldingtool/fueled(src)
-	for(var/i in 1 to 3)
+	for(var/i in 1 to 2)
 		new /obj/item/weldingtool/electric/high_cell(src)
+	for(var/i in 1 to 2)
+		new /obj/item/clothing/gloves/fire_resistant/fancy/brown(src)
 
 /obj/structure/closet/secure_closet/engineering_personal
 	name = "engineer's locker"

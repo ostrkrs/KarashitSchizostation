@@ -606,15 +606,15 @@ GLOBAL_DATUM_INIT(steal_item_handler, /datum/objective_item_handler, new())
 // They're basically items of utility or emotional value that may be found on many players or lying around the station.
 /datum/objective_item/steal/traitor/insuls
 	name = "some insulated gloves"
-	targetitem = /obj/item/clothing/gloves/color/yellow
+	targetitem = /obj/item/clothing/gloves/insulated
 	excludefromjob = list(JOB_CARGO_TECHNICIAN, JOB_QUARTERMASTER, JOB_ATMOSPHERIC_TECHNICIAN, JOB_DECK_ENGINEER, JOB_CHIEF_ENGINEER)
 	item_owner = list(JOB_DECK_ENGINEER, JOB_CHIEF_ENGINEER)
 	exists_on_map = TRUE
 	difficulty = 1
 	steal_hint = "A basic pair of insulated gloves, usually worn by Assistants, Engineers, or Cargo Technicians."
 
-/obj/item/clothing/gloves/color/yellow/add_stealing_item_objective()
-	return add_item_to_steal(src, /obj/item/clothing/gloves/color/yellow)
+/obj/item/clothing/gloves/insulated/add_stealing_item_objective()
+	return add_item_to_steal(src, /obj/item/clothing/gloves/insulated)
 
 /datum/objective_item/steal/traitor/moth_plush
 	name = "a cute moth plush toy"

@@ -185,11 +185,38 @@
 /obj/structure/fans/tiny,
 /turf/open/floor/plating,
 /area/ruin/space/has_grav/garbagetruck/squat)
-"kb" = (
+"kk" = (
+/obj/item/rollingpaper,
+/obj/item/book/random{
+	pixel_x = 7;
+	pixel_y = 2
+	},
+/obj/item/clothing/gloves/color/fingerless{
+	pixel_x = -8;
+	pixel_y = 4
+	},
+/obj/structure/table,
 /obj/effect/decal/cleanable/fuel_pool,
-/obj/item/stock_parts/power_store/cell/device/medium/empty,
-/obj/effect/decal/cleanable/plastic,
-/obj/effect/spawner/random/maintenance/two,
+/turf/open/floor/plating/dumpsterair,
+/area/ruin/space/has_grav/garbagetruck/squat)
+"kn" = (
+/obj/item/stock_parts/power_store/cell/device/medium/empty{
+	pixel_x = -4;
+	pixel_y = 10
+	},
+/obj/item/cigarette/space_cigarette{
+	pixel_x = -5;
+	pixel_y = 7
+	},
+/obj/effect/decal/cleanable/fuel_pool,
+/obj/item/crowbar/hammer{
+	desc = "A large claw hammer. It's been heavily used, as evidenced by the dents and scratches covering its head.";
+	name = "claw hammer"
+	},
+/obj/item/storage/fancy/cigarettes/cigpack_cannabis{
+	pixel_x = 6;
+	pixel_y = -2
+	},
 /turf/open/floor/plating/dumpsterair,
 /area/ruin/space/has_grav/garbagetruck/squat)
 "kR" = (
@@ -245,6 +272,13 @@
 /area/ruin/space/has_grav/garbagetruck/squat)
 "lY" = (
 /obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/plating/dumpsterair,
+/area/ruin/space/has_grav/garbagetruck/squat)
+"mp" = (
+/obj/effect/decal/cleanable/fuel_pool,
+/obj/item/stock_parts/power_store/cell/device/medium/empty,
+/obj/effect/decal/cleanable/plastic,
+/obj/effect/spawner/random/maintenance/two,
 /turf/open/floor/plating/dumpsterair,
 /area/ruin/space/has_grav/garbagetruck/squat)
 "mV" = (
@@ -382,20 +416,6 @@
 /area/ruin/space/has_grav/garbagetruck/squat)
 "tL" = (
 /obj/structure/reagent_dispensers/fueltank,
-/obj/effect/decal/cleanable/fuel_pool,
-/turf/open/floor/plating/dumpsterair,
-/area/ruin/space/has_grav/garbagetruck/squat)
-"ui" = (
-/obj/item/rollingpaper,
-/obj/item/book/random{
-	pixel_x = 7;
-	pixel_y = 2
-	},
-/obj/item/clothing/gloves/fingerless{
-	pixel_x = -8;
-	pixel_y = 4
-	},
-/obj/structure/table,
 /obj/effect/decal/cleanable/fuel_pool,
 /turf/open/floor/plating/dumpsterair,
 /area/ruin/space/has_grav/garbagetruck/squat)
@@ -753,26 +773,6 @@
 /obj/item/crowbar/large,
 /turf/template_noop,
 /area/ruin/space/has_grav/garbagetruck/squat)
-"MQ" = (
-/obj/item/stock_parts/power_store/cell/device/medium/empty{
-	pixel_x = -4;
-	pixel_y = 10
-	},
-/obj/item/cigarette/space_cigarette{
-	pixel_x = -5;
-	pixel_y = 7
-	},
-/obj/effect/decal/cleanable/fuel_pool,
-/obj/item/crowbar/hammer{
-	desc = "A large claw hammer. It's been heavily used, as evidenced by the dents and scratches covering its head.";
-	name = "claw hammer"
-	},
-/obj/item/storage/fancy/cigarettes/cigpack_cannabis{
-	pixel_x = 6;
-	pixel_y = -2
-	},
-/turf/open/floor/plating/dumpsterair,
-/area/ruin/space/has_grav/garbagetruck/squat)
 "Nd" = (
 /obj/item/binoculars,
 /obj/item/tank/jetpack/improvised,
@@ -1014,7 +1014,7 @@ za
 aG
 zo
 HD
-MQ
+kn
 qF
 Cm
 mV
@@ -1059,7 +1059,7 @@ Hk
 vq
 zY
 Hn
-kb
+mp
 le
 mV
 "}
@@ -1115,7 +1115,7 @@ dF
 yo
 HZ
 mV
-ui
+kk
 xg
 RP
 Jx

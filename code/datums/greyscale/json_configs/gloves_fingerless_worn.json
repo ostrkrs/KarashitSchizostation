@@ -1,0 +1,10 @@
+{
+	"greyscale_fingerless": [
+		{
+			"type": "icon_state",
+			"icon_state": "gloves_fancy_base",
+			"blend_mode": "overlay",
+			"color_ids": [1]
+		}
+	]
+}

@@ -81,7 +81,7 @@
 /datum/action/item_action/chameleon/change/gloves
 	chameleon_type = /obj/item/clothing/gloves
 	chameleon_name = "Gloves"
-	active_type = /obj/item/clothing/gloves/color/yellow
+	active_type = /obj/item/clothing/gloves/insulated
 
 /datum/action/item_action/chameleon/change/gloves/initialize_blacklist()
 	. = ..()

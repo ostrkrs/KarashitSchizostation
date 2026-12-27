@@ -1306,7 +1306,7 @@
 /area/ruin/space/has_grav/powered/biooutpost)
 "za" = (
 /obj/structure/table,
-/obj/item/clothing/gloves/color/yellow,
+/obj/item/clothing/gloves/insulated,
 /obj/structure/sign/poster/contraband/missing_gloves/directional/west,
 /turf/open/indestructible,
 /area/ruin/space/has_grav/powered/biooutpost)

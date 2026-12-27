@@ -160,7 +160,7 @@
 		/obj/item/clothing/suit/hooded/wintercoat/cargo = 1,
 		/obj/item/clothing/under/rank/cargo/tech = 3,
 		/obj/item/clothing/shoes/sneakers/black = 3,
-		/obj/item/clothing/gloves/fingerless = 3,
+		/obj/item/clothing/gloves/color/fingerless = 3,
 		/obj/item/clothing/head/soft = 3,
 		/obj/item/radio/headset/headset_cargo = 1)
 	generate_items_inside(items_inside,src)
@@ -235,7 +235,7 @@
 		/obj/item/clothing/under/rank/rnd/roboticist = 2,
 		/obj/item/clothing/suit/toggle/labcoat = 2,
 		/obj/item/clothing/shoes/sneakers/black = 2,
-		/obj/item/clothing/gloves/fingerless = 2,
+		/obj/item/clothing/gloves/color/fingerless = 2,
 		/obj/item/clothing/head/soft/black = 2)
 	generate_items_inside(items_inside,src)
 	if(prob(40))

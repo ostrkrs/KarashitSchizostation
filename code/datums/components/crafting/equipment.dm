@@ -241,15 +241,6 @@
 	category = CAT_EQUIPMENT
 	tool_behaviors = list(TOOL_WRENCH, TOOL_WELDER, TOOL_WIRECUTTER)
 
-/datum/crafting_recipe/gripperoffbrand
-	name = "Improvised Gripper Gloves"
-	reqs = list(
-		/obj/item/clothing/gloves/fingerless = 1,
-		/obj/item/stack/sticky_tape = 1,
-	)
-	result = /obj/item/clothing/gloves/tackler/offbrand
-	category = CAT_EQUIPMENT
-
 /**
  * Recipe used for upgrading fake N-spect scanners to bananium HONK-spect scanners
  */

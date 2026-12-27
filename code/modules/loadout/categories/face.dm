@@ -25,7 +25,7 @@
 	item_path = /obj/item/clothing/mask/bandana
 
 /datum/loadout_item/face/striped_bandana
-	name = "Bandana (Striped, Colorable)"
+	name = "Bandana (Striped, Colourable)"
 	item_path = /obj/item/clothing/mask/bandana/striped
 
 /datum/loadout_item/face/fakemoustache

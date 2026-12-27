@@ -742,7 +742,7 @@
 /turf/open/indestructible,
 /area/deathmatch)
 "HL" = (
-/obj/item/clothing/gloves/color/yellow{
+/obj/item/clothing/gloves/insulated{
 	desc = "This is it. The only reason of your existence. Grab it, put them on and enjoy your newfound godhood!"
 	},
 /obj/structure/rack,

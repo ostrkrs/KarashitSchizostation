@@ -310,6 +310,14 @@
 /obj/effect/turf_decal/tile/purple,
 /turf/open/floor/iron/white,
 /area/awaymission/moonoutpost19/research)
+"ci" = (
+/obj/machinery/light/small/directional/south,
+/obj/structure/closet/toolcloset,
+/obj/item/clothing/gloves/insulated,
+/obj/effect/mapping_helpers/broken_floor,
+/obj/item/clothing/under/rank/engineering/atmospheric_technician,
+/turf/open/floor/plating,
+/area/awaymission/moonoutpost19/research)
 "cn" = (
 /obj/structure/railing{
 	dir = 5
@@ -734,6 +742,12 @@
 	},
 /turf/open/floor/iron/white,
 /area/awaymission/moonoutpost19/research)
+"fg" = (
+/obj/structure/stone_tile/surrounding/burnt,
+/turf/open/misc/asteroid/moon{
+	initial_gas_mix = "co2=48.7;n2=13.2;o2=32.4;TEMP=251"
+	},
+/area/awaymission/moonoutpost19/main)
 "fi" = (
 /obj/effect/decal/cleanable/crayon{
 	icon_state = "line"
@@ -985,6 +999,20 @@
 	temperature = 251
 	},
 /area/awaymission/moonoutpost19/arrivals)
+"gH" = (
+/obj/structure/table,
+/obj/item/storage/toolbox/mechanical{
+	pixel_x = -2;
+	pixel_y = -1
+	},
+/obj/item/clothing/gloves/insulated,
+/obj/item/multitool,
+/obj/effect/turf_decal/stripes/line{
+	dir = 9
+	},
+/obj/structure/cable,
+/turf/open/floor/plating,
+/area/awaymission/moonoutpost19/syndicate)
 "gI" = (
 /obj/structure/table,
 /obj/item/surgical_drapes,
@@ -2258,14 +2286,6 @@
 /obj/item/stack/ore/iron,
 /turf/open/misc/asteroid/moon/dug,
 /area/awaymission/moonoutpost19/mines)
-"oN" = (
-/obj/machinery/light/small/directional/south,
-/obj/structure/closet/toolcloset,
-/obj/item/clothing/gloves/color/yellow,
-/obj/effect/mapping_helpers/broken_floor,
-/obj/item/clothing/under/rank/engineering/atmospheric_technician,
-/turf/open/floor/plating,
-/area/awaymission/moonoutpost19/research)
 "oV" = (
 /obj/machinery/firealarm/directional/east,
 /obj/effect/decal/cleanable/dirt,
@@ -3271,20 +3291,6 @@
 /obj/effect/turf_decal/siding/white,
 /turf/open/floor/iron,
 /area/awaymission/moonoutpost19/arrivals)
-"uR" = (
-/obj/structure/table,
-/obj/item/storage/toolbox/mechanical{
-	pixel_x = -2;
-	pixel_y = -1
-	},
-/obj/item/clothing/gloves/color/yellow,
-/obj/item/multitool,
-/obj/effect/turf_decal/stripes/line{
-	dir = 9
-	},
-/obj/structure/cable,
-/turf/open/floor/plating,
-/area/awaymission/moonoutpost19/syndicate)
 "uS" = (
 /obj/structure/flora/rock/style_random{
 	pixel_y = -2
@@ -3492,13 +3498,6 @@
 	initial_gas_mix = "co2=48.7;n2=13.2;o2=32.4;TEMP=251"
 	},
 /area/awaymission/moonoutpost19/mines)
-"wc" = (
-/obj/structure/table,
-/obj/item/stock_parts/power_store/cell/device/medium/empty{
-	pixel_x = -4
-	},
-/turf/open/floor/pod/dark,
-/area/awaymission/moonoutpost19/tent)
 "wh" = (
 /obj/structure/alien/weeds/node,
 /obj/structure/alien/resin/wall,
@@ -4682,6 +4681,13 @@
 /obj/structure/cable,
 /turf/open/floor/plating,
 /area/awaymission/moonoutpost19/syndicate)
+"Ez" = (
+/obj/structure/table,
+/obj/item/stock_parts/power_store/cell/device/medium/empty{
+	pixel_x = -4
+	},
+/turf/open/floor/pod/dark,
+/area/awaymission/moonoutpost19/tent)
 "EB" = (
 /obj/structure/chair/stool/directional/south,
 /obj/effect/mapping_helpers/burnt_floor,
@@ -5425,6 +5431,11 @@
 /obj/structure/cable,
 /turf/open/floor/iron/dark,
 /area/awaymission/moonoutpost19/syndicate)
+"JA" = (
+/obj/structure/table,
+/obj/machinery/cell_charger,
+/turf/open/floor/pod/dark,
+/area/awaymission/moonoutpost19/tent)
 "JD" = (
 /obj/structure/chair/stool/directional/south,
 /turf/open/floor/iron,
@@ -5551,12 +5562,6 @@
 	initial_gas_mix = "co2=48.7;n2=13.2;o2=32.4;TEMP=251"
 	},
 /area/awaymission/moonoutpost19/mines)
-"KF" = (
-/obj/structure/stone_tile/surrounding/burnt,
-/turf/open/misc/asteroid/moon{
-	initial_gas_mix = "co2=48.7;n2=13.2;o2=32.4;TEMP=251"
-	},
-/area/awaymission/moonoutpost19/main)
 "KL" = (
 /obj/structure/table,
 /obj/item/clothing/gloves/latex,
@@ -7179,11 +7184,6 @@
 	initial_gas_mix = "co2=48.7;n2=13.2;o2=32.4;TEMP=251"
 	},
 /area/awaymission/moonoutpost19/mines)
-"VY" = (
-/obj/structure/table,
-/obj/machinery/cell_charger,
-/turf/open/floor/pod/dark,
-/area/awaymission/moonoutpost19/tent)
 "Wg" = (
 /obj/structure/flora/rock/style_random{
 	pixel_y = -2
@@ -33382,7 +33382,7 @@ Uh
 Nj
 Iu
 Iu
-oN
+ci
 eI
 op
 ea
@@ -37450,7 +37450,7 @@ xm
 Ff
 My
 IP
-wc
+Ez
 ZY
 CP
 qY
@@ -37707,7 +37707,7 @@ xm
 Bz
 My
 IP
-VY
+JA
 Uw
 Qx
 vj
@@ -38699,7 +38699,7 @@ My
 My
 My
 My
-KF
+fg
 My
 My
 My
@@ -42779,7 +42779,7 @@ ac
 ac
 ac
 aU
-uR
+gH
 JZ
 Ew
 ZT

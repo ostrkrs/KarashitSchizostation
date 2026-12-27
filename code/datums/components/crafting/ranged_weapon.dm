@@ -242,7 +242,7 @@
 		/obj/item/clothing/head/costume/crown = 1, // Any ol' crown will do
 	)
 	tool_behaviors = list(TOOL_SCREWDRIVER)
-	tool_paths = list(/obj/item/clothing/gloves/color/yellow, /obj/item/clothing/mask/gas, /obj/item/melee/baton/security/cattleprod)
+	tool_paths = list(/obj/item/clothing/gloves/insulated, /obj/item/clothing/mask/gas, /obj/item/melee/baton/security/cattleprod)
 	time = 15 SECONDS //contemplate for a bit
 	category = CAT_WEAPON_RANGED
 	crafting_flags = CRAFT_CHECK_DENSITY | CRAFT_MUST_BE_LEARNED

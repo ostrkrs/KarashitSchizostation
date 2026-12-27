@@ -61,7 +61,7 @@
 		)
 	belt = /obj/item/modular_computer/pda/heads/hos
 	ears = /obj/item/radio/headset/heads/hos/alt
-	gloves = /obj/item/clothing/gloves/color/black/security
+	gloves = /obj/item/clothing/gloves/fire_resistant/security
 	head = /obj/item/clothing/head/beret/sec/hos
 	shoes = /obj/item/clothing/shoes/jackboots/sec
 	l_pocket = /obj/item/restraints/handcuffs

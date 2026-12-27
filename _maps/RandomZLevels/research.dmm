@@ -234,7 +234,7 @@
 "bi" = (
 /obj/structure/table,
 /obj/item/storage/toolbox/electrical,
-/obj/item/clothing/gloves/color/yellow,
+/obj/item/clothing/gloves/insulated,
 /obj/effect/turf_decal/tile/yellow/half{
 	dir = 8
 	},

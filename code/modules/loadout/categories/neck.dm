@@ -16,11 +16,11 @@
 	item_path = /obj/item/clothing/neck/scarf
 
 /datum/loadout_item/neck/greyscale_large
-	name = "Scarf (Large, Colorable)"
+	name = "Scarf (Large, Colourable)"
 	item_path = /obj/item/clothing/neck/large_scarf
 
 /datum/loadout_item/neck/greyscale_larger
-	name = "Scarf (Larger, Colorable)"
+	name = "Scarf (Larger, Colourable)"
 	item_path = /obj/item/clothing/neck/infinity_scarf
 
 /datum/loadout_item/neck/necktie

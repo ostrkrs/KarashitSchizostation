@@ -325,7 +325,7 @@
 /obj/item/clothing/gloves/the_sleeping_carp
 	name = "carp gloves"
 	desc = "These gloves are capable of making people use The Sleeping Carp."
-	icon_state = "black"
+	icon_state = "combat"
 	greyscale_colors = COLOR_BLACK
 	cold_protection = HANDS
 	min_cold_protection_temperature = GLOVES_MIN_TEMP_PROTECT

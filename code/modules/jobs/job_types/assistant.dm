@@ -21,14 +21,13 @@ Assistant
 
 	department_for_prefs = /datum/job_department/assistant
 
-	family_heirlooms = list(/obj/item/storage/toolbox/mechanical/old/heirloom, /obj/item/clothing/gloves/cut/heirloom)
+	family_heirlooms = list(/obj/item/storage/toolbox/mechanical/old/heirloom)
 
 	mail_goodies = list(
 		/obj/effect/spawner/random/food_or_drink/donkpockets = 10,
 		/obj/item/clothing/mask/gas = 10,
-		/obj/item/clothing/gloves/color/fyellow = 7,
+		/obj/item/clothing/gloves/insulated/crap = 7,
 		/obj/item/choice_beacon/music = 5,
-		/obj/item/toy/sprayoncan = 3,
 		/obj/item/crowbar/large = 1
 	)
 

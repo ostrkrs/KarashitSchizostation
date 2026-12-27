@@ -33,11 +33,6 @@
 	},
 /turf/open/indestructible/stone,
 /area/deathmatch)
-"cP" = (
-/obj/effect/spawner/random/trash/hobo_squat,
-/obj/item/clothing/gloves/tackler/offbrand,
-/turf/open/indestructible/rockyground,
-/area/deathmatch)
 "df" = (
 /obj/structure/mystery_box/tdome{
 	pixel_y = 0
@@ -849,7 +844,7 @@ FF
 NZ
 Oz
 xi
-cP
+kc
 Oz
 Oz
 Oz

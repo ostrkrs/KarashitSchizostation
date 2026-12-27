@@ -81,7 +81,7 @@
 	display_name = "Melee Operative"
 	desc = "A syndicate operative with multiple knives."
 
-	gloves = /obj/item/clothing/gloves/tackler/combat/insulated
+	gloves = /obj/item/clothing/gloves/combat
 	suit = /obj/item/clothing/suit/armor/vest
 	head = /obj/item/clothing/head/helmet
 	backpack_contents = list(/obj/item/knife/combat = 6)
@@ -124,7 +124,7 @@
 	)
 	glasses = /obj/item/clothing/glasses/thermal
 	uniform = /obj/item/clothing/under/syndicate/sniper
-	gloves = /obj/item/clothing/gloves/tackler/combat/insulated
+	gloves = /obj/item/clothing/gloves/combat
 	l_pocket = /obj/item/knife/combat
 	l_hand = /obj/item/gun/ballistic/rifle/sniper_rifle
 
@@ -172,7 +172,7 @@
 	uniform = /obj/item/clothing/under/syndicate/rus_army
 	suit = /obj/item/clothing/suit/armor/vest
 	head = /obj/item/clothing/head/helmet/rus_helmet
-	gloves = /obj/item/clothing/gloves/tackler/combat/insulated
+	gloves = /obj/item/clothing/gloves/combat
 
 	backpack_contents = list(
 		/obj/item/grenade/smokebomb = 2,
@@ -283,7 +283,7 @@
 	implants = list(/obj/item/implant/sad_trombone)
 	l_pocket = /obj/item/melee/energy/sword/bananium
 	r_pocket = /obj/item/shield/energy/bananium
-	gloves = /obj/item/clothing/gloves/tackler/rocket
+	gloves = /obj/item/clothing/gloves/combat
 	backpack_contents = list(
 		/obj/item/reagent_containers/spray/waterflower = 1,
 		/obj/item/instrument/bikehorn = 1,
@@ -316,7 +316,7 @@
 	shoes = /obj/item/clothing/shoes/magboots
 	head = /obj/item/clothing/head/utility/hardhat
 	back = /obj/item/fireaxe
-	gloves = /obj/item/clothing/gloves/color/yellow
+	gloves = /obj/item/clothing/gloves/insulated
 
 /datum/outfit/deathmatch_loadout/battler/scientist
 	name = "Deathmatch: Scientist"
@@ -564,7 +564,7 @@
 	glasses = /datum/outfit/job/hos::glasses
 	suit = /obj/item/clothing/suit/armor/hos/hos_formal
 	suit_store = /obj/item/gun/ballistic/shotgun/automatic/combat/compact
-	gloves = /obj/item/clothing/gloves/tackler/combat
+	gloves = /obj/item/clothing/gloves/combat
 	belt = /obj/item/gun/energy/laser/hos
 	r_hand = /obj/item/melee/baton/security/loaded
 	l_hand = /obj/item/shield/riot/tele
@@ -658,7 +658,7 @@
 	uniform = /obj/item/clothing/under/color/grey/ancient
 	mask = /obj/item/clothing/mask/gas
 	shoes = /obj/item/clothing/shoes/sneakers/black
-	gloves = /obj/item/clothing/gloves/cut
+	gloves = /obj/item/clothing/gloves/color/fingerless
 	l_pocket = /obj/item/reagent_containers/hypospray/medipen/methamphetamine
 	r_pocket = /obj/item/stock_parts/power_store/cell/high
 	belt = /obj/item/storage/belt/utility/full
@@ -770,7 +770,7 @@
 	uniform = /obj/item/clothing/under/trek/command/next
 	l_pocket = /obj/item/gun/energy/laser // they are thej best race in the end. not as impactful as you may think
 	r_pocket = /obj/item/extinguisher/mini
-	gloves = /obj/item/clothing/gloves/fingerless
+	gloves = /obj/item/clothing/gloves/color/fingerless
 	belt = /obj/item/storage/belt/utility/full/inducer
 	shoes = /obj/item/clothing/shoes/sneakers/black
 

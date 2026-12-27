@@ -4342,7 +4342,7 @@
 	network = list("uo45")
 	},
 /obj/structure/table,
-/obj/item/clothing/gloves/color/yellow,
+/obj/item/clothing/gloves/insulated,
 /obj/item/storage/toolbox/mechanical{
 	pixel_y = 5
 	},
@@ -4876,7 +4876,7 @@
 	req_access = list("away_maintenance")
 	},
 /obj/item/storage/backpack/satchel/eng,
-/obj/item/clothing/gloves/fingerless,
+/obj/item/clothing/gloves/color/fingerless,
 /obj/structure/cable,
 /obj/effect/turf_decal/tile/brown,
 /turf/open/floor/iron,

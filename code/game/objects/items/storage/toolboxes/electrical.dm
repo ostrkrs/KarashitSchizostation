@@ -15,7 +15,7 @@
 	var/obj/item/stack/cable_coil/new_cable_two = new(src, MAXCOIL)
 	new_cable_two.set_cable_color(pickedcolor)
 	if(prob(5))
-		new /obj/item/clothing/gloves/color/yellow(src)
+		new /obj/item/clothing/gloves/insulated(src)
 	else
 		var/obj/item/stack/cable_coil/new_cable_three = new(src, MAXCOIL)
 		new_cable_three.set_cable_color(pickedcolor)

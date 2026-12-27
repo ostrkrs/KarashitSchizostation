@@ -752,6 +752,12 @@
 /obj/machinery/light/warm/directional/north,
 /turf/open/floor/wood/tile,
 /area/awaymission/museum)
+"gb" = (
+/obj/item/food/pizza/mothic_white_pie,
+/obj/item/toy/plush/moth,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/indestructible/plating,
+/area/awaymission/museum)
 "gf" = (
 /obj/structure/railing{
 	dir = 4
@@ -2421,16 +2427,6 @@
 	spawn_random_offset = 2
 	},
 /turf/open/floor/wood/tile,
-/area/awaymission/museum)
-"ty" = (
-/obj/structure/table,
-/obj/item/clothing/gloves/color/yellow{
-	name = "fake stungloves";
-	desc = "A crude replica of stungloves. Essentially gloves wrapped with wire. Extremely unsafe.";
-	siemens_coefficient = 10
-	},
-/obj/machinery/light/floor,
-/turf/open/floor/iron,
 /area/awaymission/museum)
 "tB" = (
 /obj/effect/turf_decal/siding,
@@ -4256,13 +4252,6 @@
 /obj/structure/disposalpipe/broken,
 /turf/open/indestructible/plating,
 /area/awaymission/museum)
-"IB" = (
-/obj/structure/transport/linear/tram/slow,
-/obj/structure/thermoplastic/light,
-/obj/effect/spawner/random/structure/closet_empty/crate/with_loot,
-/obj/item/clothing/gloves/color/yellow,
-/turf/open/chasm/true/no_smooth,
-/area/awaymission/museum)
 "IC" = (
 /obj/structure/hedge,
 /obj/effect/turf_decal/siding/wood{
@@ -4974,6 +4963,13 @@
 	},
 /turf/open/indestructible/plating,
 /area/awaymission/museum)
+"PH" = (
+/obj/structure/transport/linear/tram/slow,
+/obj/structure/thermoplastic/light,
+/obj/effect/spawner/random/structure/closet_empty/crate/with_loot,
+/obj/item/clothing/gloves/insulated,
+/turf/open/chasm/true/no_smooth,
+/area/awaymission/museum)
 "PI" = (
 /obj/effect/turf_decal/tile/neutral/opposingcorners,
 /obj/effect/turf_decal/siding/dark_blue,
@@ -5086,12 +5082,6 @@
 	dir = 4
 	},
 /turf/open/chasm/true/no_smooth,
-/area/awaymission/museum)
-"Qo" = (
-/obj/item/food/pizza/mothic_white_pie,
-/obj/item/toy/plush/moth,
-/obj/effect/decal/cleanable/dirt/dust,
-/turf/open/indestructible/plating,
 /area/awaymission/museum)
 "Qs" = (
 /obj/effect/mapping_helpers/burnt_floor,
@@ -6121,6 +6111,16 @@
 "Zg" = (
 /obj/machinery/light/warm/directional/west,
 /turf/open/floor/holofloor/beach/water,
+/area/awaymission/museum)
+"Zh" = (
+/obj/structure/table,
+/obj/item/clothing/gloves/insulated{
+	name = "fake stungloves";
+	desc = "A crude replica of stungloves. Essentially gloves wrapped with wire. Extremely unsafe.";
+	siemens_coefficient = 10
+	},
+/obj/machinery/light/floor,
+/turf/open/floor/iron,
 /area/awaymission/museum)
 "Zk" = (
 /obj/effect/decal/cleanable/fuel_pool/hivis,
@@ -32636,7 +32636,7 @@ Ma
 Ma
 bk
 bW
-IB
+PH
 Ah
 tU
 FK
@@ -35938,7 +35938,7 @@ FK
 YD
 Vz
 PP
-Qo
+gb
 FK
 iI
 WX
@@ -37237,7 +37237,7 @@ TM
 tD
 ud
 wA
-ty
+Zh
 sG
 FK
 lg

@@ -1044,7 +1044,7 @@
 	dir = 4
 	},
 /obj/effect/gibspawner,
-/obj/item/clothing/gloves/color/yellow,
+/obj/item/clothing/gloves/insulated,
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4,
 /obj/machinery/light/small/directional/north,
 /obj/effect/turf_decal/tile/dark_blue/half{

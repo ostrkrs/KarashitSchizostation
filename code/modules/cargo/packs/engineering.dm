@@ -65,7 +65,7 @@
 		Contains three insulated gloves."
 	cost = CARGO_CRATE_VALUE * 8 //Made of pure-grade bullshittinium
 	access_view = ACCESS_ENGINE_EQUIP
-	contains = list(/obj/item/clothing/gloves/color/yellow = 3)
+	contains = list(/obj/item/clothing/gloves/insulated = 3)
 	crate_name = "insulated gloves crate"
 	crate_type = /obj/structure/closet/crate/engineering/electrical
 

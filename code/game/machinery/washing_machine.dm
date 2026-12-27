@@ -51,7 +51,7 @@ GLOBAL_LIST_INIT(dye_registry, list(
 	DYE_REGISTRY_GLOVES = list(
 		DYE_RED = /obj/item/clothing/gloves/color/red,
 		DYE_ORANGE = /obj/item/clothing/gloves/color/orange,
-		DYE_YELLOW = /obj/item/clothing/gloves/color/yellow,
+		DYE_YELLOW = /obj/item/clothing/gloves/insulated,
 		DYE_GREEN = /obj/item/clothing/gloves/color/green,
 		DYE_BLUE = /obj/item/clothing/gloves/color/blue,
 		DYE_PURPLE = /obj/item/clothing/gloves/color/purple,
@@ -63,7 +63,7 @@ GLOBAL_LIST_INIT(dye_registry, list(
 		DYE_QM = /obj/item/clothing/gloves/color/brown,
 		DYE_CAPTAIN = /obj/item/clothing/gloves/captain,
 		DYE_HOP = /obj/item/clothing/gloves/color/grey,
-		DYE_HOS = /obj/item/clothing/gloves/color/black/security,
+		DYE_HOS = /obj/item/clothing/gloves/fire_resistant/security,
 		DYE_CE = /obj/item/clothing/gloves/chief_engineer,
 		DYE_RD = /obj/item/clothing/gloves/color/grey,
 		DYE_CMO = /obj/item/clothing/gloves/latex/nitrile,

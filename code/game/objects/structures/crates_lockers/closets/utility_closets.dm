@@ -60,12 +60,13 @@
 
 /obj/structure/closet/firecloset/PopulateContents()
 	..()
+	new /obj/item/clothing/head/utility/hardhat/red(src)
 	new /obj/item/clothing/suit/utility/fire/firefighter(src)
 	new /obj/item/clothing/mask/gas(src)
+	new /obj/item/clothing/gloves/fire_resistant/fancy(src)
 	new /obj/item/tank/internals/oxygen/red(src)
 	new /obj/item/extinguisher(src)
 	new /obj/item/flashlight/cell_powered(src)
-	new /obj/item/clothing/head/utility/hardhat/red(src)
 	new /obj/item/crowbar/large/red(src)
 
 /*
@@ -117,7 +118,7 @@
 
 	// Since they're a traitor objective, they have to be generated immediately.
 	if(prob(5))
-		new /obj/item/clothing/gloves/color/yellow(src)
+		new /obj/item/clothing/gloves/insulated(src)
 
 /*
  * Radiation Closet

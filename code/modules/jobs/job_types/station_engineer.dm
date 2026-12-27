@@ -51,6 +51,7 @@
 	head = /obj/item/clothing/head/utility/hardhat/welding/up
 	shoes = /obj/item/clothing/shoes/workboots
 	l_pocket = /obj/item/modular_computer/pda/engineering
+	gloves = /obj/item/clothing/gloves/fire_resistant/fancy/brown
 	r_pocket = /obj/item/t_scanner
 
 	backpack = /obj/item/storage/backpack/industrial
@@ -68,7 +69,7 @@
 /datum/outfit/job/engineer/gloved
 	name = "Deck Engineer (Gloves)"
 
-	gloves = /obj/item/clothing/gloves/color/yellow
+	gloves = /obj/item/clothing/gloves/insulated
 
 /datum/outfit/job/engineer/mod
 	name = "Deck Engineer (MODsuit)"
