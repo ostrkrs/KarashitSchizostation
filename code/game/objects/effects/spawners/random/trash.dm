@@ -283,7 +283,6 @@
 		/obj/item/bikehorn/rubberducky = 20,
 		/obj/item/soap/homemade = 20,
 		/obj/item/soap/deluxe = 15,
-		/obj/item/soap/nanotrasen = 10,
 		/obj/item/food/urinalcake = 5,
 		/obj/item/bikehorn/rubberducky/plasticducky = 5,
 	)
