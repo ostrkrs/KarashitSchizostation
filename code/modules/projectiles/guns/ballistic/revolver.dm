@@ -14,6 +14,8 @@
 	tac_reloads = FALSE
 	recoil = RECOIL_RIFLE
 	fire_delay = 4
+	has_safety = FALSE
+	safety = FALSE
 	var/spin_delay = 10
 	var/recent_spin = 0
 	var/last_fire = 0

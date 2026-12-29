@@ -94,6 +94,11 @@
 	/// Often utilized as a "purely visual" form of recoil (as it can be disabled)
 	var/min_recoil = 0
 
+	///Does this gun have a saftey and thus can toggle it?
+	var/has_safety = FALSE
+	///If the saftey on? If so, we can't fire the weapon
+	var/safety = FALSE
+
 	/// Cooldown for the visible message sent from gun flipping.
 	COOLDOWN_DECLARE(flip_cooldown)
 
@@ -105,6 +110,12 @@
 
 	add_seclight_point()
 	add_bayonet_point()
+	register_context()
+
+/obj/item/weldingtool/electric/add_context(atom/source, list/context, obj/item/held_item, mob/living/user)
+	if(has_safety)
+		context[SCREENTIP_CONTEXT_CTRL_LMB] = "Toggle safety"
+	return CONTEXTUAL_SCREENTIP_SET
 
 /obj/item/gun/Destroy()
 	if(isobj(pin)) //Can still be the initial path, then we skip
@@ -186,6 +197,9 @@
 		else
 			. += "It doesn't have a <b>firing pin</b> installed, and won't fire."
 
+	if(has_safety)
+		. += "The safety is [safety ? "<span class='green'>ON</span>" : "<span class='red'>OFF</span>"]. Ctrl-Click to toggle the safety."
+
 	var/healthpercent = (atom_integrity/max_integrity) * 100
 	switch(healthpercent)
 		if(60 to 95)
@@ -194,6 +208,17 @@
 			. += span_warning("It appears heavily damaged.")
 		if(0 to 25)
 			. += span_boldwarning("It's falling apart!")
+
+/obj/item/gun/update_overlays()
+	. = ..()
+	if(ismob(loc) && has_safety)
+		var/mutable_appearance/safety_overlay
+		safety_overlay = mutable_appearance('icons/obj/weapons/guns/safety.dmi')
+		if(safety)
+			safety_overlay.icon_state = "safety-on"
+		else
+			safety_overlay.icon_state = "safety-off"
+		. += safety_overlay
 
 //called after the gun has successfully fired its chambered ammo.
 /obj/item/gun/proc/process_chamber(empty_chamber = TRUE, from_firing = TRUE, chamber_next_round = TRUE)
@@ -206,14 +231,19 @@
 //check if there's enough ammo/energy/whatever to shoot one time
 //i.e if clicking would make it shoot
 /obj/item/gun/proc/can_shoot()
+	if(safety)
+		return FALSE
 	return TRUE
 
 /obj/item/gun/proc/tk_firing(mob/living/user)
 	return !user.contains(src)
 
 /obj/item/gun/proc/shoot_with_empty_chamber(mob/living/user as mob|obj)
-	balloon_alert_to_viewers("*click*")
-	playsound(src, dry_fire_sound, dry_fire_sound_volume, TRUE)
+	if(!safety)
+		balloon_alert_to_viewers("*click*")
+		playsound(src, dry_fire_sound, dry_fire_sound_volume, TRUE)
+		return
+	balloon_alert(user, "safeties are active!")
 
 /obj/item/gun/proc/fire_sounds()
 	if(suppressed)
@@ -574,6 +604,35 @@
 
 /obj/item/gun/proc/reset_fire_cd()
 	fire_cd = FALSE
+
+/obj/item/gun/attack_hand(mob/user)
+	. = ..()
+	update_appearance()
+
+/obj/item/gun/pickup(mob/user)
+	. = ..()
+	update_appearance()
+
+/obj/item/gun/dropped(mob/user)
+	. = ..()
+	update_appearance()
+
+/obj/item/gun/click_ctrl(mob/user)
+	if(!has_safety)
+		return
+
+	if(src == !user.get_active_held_item())
+		return
+
+	playsound(user, 'sound/items/weapons/empty.ogg', 100, TRUE)
+	safety = !safety
+
+	user.visible_message(
+		span_notice("[user] turns the safety on [src] [safety ? "<span class='green'>ON</span>" : "<span class='red'>OFF</span>"]."),
+		span_notice("You turn the safety on [src] [safety ? "<span class='green'>ON</span>" : "<span class='red'>OFF</span>"]."),
+		vision_distance = COMBAT_MESSAGE_RANGE
+	)
+	update_appearance()
 
 /obj/item/gun/screwdriver_act(mob/living/user, obj/item/I)
 	. = ..()

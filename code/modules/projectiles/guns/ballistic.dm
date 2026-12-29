@@ -11,6 +11,8 @@
 	sound_vary = TRUE
 	unique_reskin_changes_base_icon_state = TRUE
 	min_recoil = 0.1
+	has_safety = TRUE
+	safety = TRUE
 
 	///sound when inserting magazine
 	var/load_sound = 'sound/items/weapons/gun/general/magazine_insert_full.ogg'
@@ -419,18 +421,22 @@
 
 ///updates a bunch of racking related stuff and also handles the sound effects and the like
 /obj/item/gun/ballistic/proc/rack(mob/user = null)
-	if (bolt_type == BOLT_TYPE_NO_BOLT) //If there's no bolt, nothing to rack
+	if(bolt_type == BOLT_TYPE_NO_BOLT) //If there's no bolt, nothing to rack
 		return
-	if (bolt_type == BOLT_TYPE_OPEN)
+	if(bolt_type == BOLT_TYPE_OPEN)
 		if(!bolt_locked) //If it's an open bolt, racking again would do nothing
 			if (user)
 				balloon_alert(user, "[bolt_wording] already cocked!")
 			return
 		bolt_locked = FALSE
-	if (user)
+	if(safety)
+		if(user)
+			balloon_alert(user, "safeties are active!")
+		return
+	if(user)
 		balloon_alert(user, "[bolt_wording] racked")
 	process_chamber(!chambered, FALSE)
-	if (bolt_type == BOLT_TYPE_LOCKING && !chambered)
+	if(bolt_type == BOLT_TYPE_LOCKING && !chambered)
 		bolt_locked = TRUE
 		playsound(src, lock_back_sound, lock_back_sound_volume, lock_back_sound_vary)
 	else
@@ -492,6 +498,8 @@
 	update_appearance()
 
 /obj/item/gun/ballistic/can_shoot()
+	if(safety)
+		return FALSE
 	return chambered?.loaded_projectile
 
 /obj/item/gun/ballistic/item_interaction(mob/living/user, obj/item/tool, list/modifiers)
