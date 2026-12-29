@@ -239,7 +239,7 @@
 	limp_slowdown = 3
 	limp_chance = 50
 	series_threshold_penalty = 15
-	treatable_tools = list(TOOL_BONESET)
+	treatable_tools = list(TOOL_BONESET, TOOL_WRENCH)
 	status_effect_type = /datum/status_effect/wound/blunt/bone/moderate
 	scar_keyword = "dislocate"
 
