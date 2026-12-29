@@ -40,7 +40,6 @@
 		"adv_scanning",
 		"super_battery",
 		"super_cell",
-		"upgraded_device_cell",
 	)
 	research_costs = list(TECHWEB_POINT_TYPE_GENERIC = TECHWEB_TIER_2_POINTS)
 	announce_channels = list(RADIO_CHANNEL_ENGINEERING)
