@@ -112,7 +112,7 @@
 	add_bayonet_point()
 	register_context()
 
-/obj/item/weldingtool/electric/add_context(atom/source, list/context, obj/item/held_item, mob/living/user)
+/obj/item/gun/add_context(atom/source, list/context, obj/item/held_item, mob/living/user)
 	if(has_safety)
 		context[SCREENTIP_CONTEXT_CTRL_LMB] = "Toggle safety"
 	return CONTEXTUAL_SCREENTIP_SET
