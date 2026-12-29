@@ -166,8 +166,7 @@
 	for(var/obj/item/item in source.contents)
 		within_source += item
 		if(item.atom_storage)
-			for(var/obj/item/item_stored_within in item.contents)
-				within_source += item_stored_within
+			within_source += item.contents
 
 	for(var/obj/item/item as anything in within_source)
 		if(!item.tool_behaviour)
@@ -260,14 +259,13 @@
 			for(var/obj/item/thing in result)
 				qdel(thing)
 	result.setDir(crafter.dir)
-
-	if(recipe.crafting_flags & CRAFT_CLEARS_REAGENTS)
-		result.reagents?.clear_reagents()
-
 	var/datum/reagents/holder = locate() in stuff_to_use
 	if(holder) //transfer reagents from ingredients to result
-		if(result.reagents && (recipe.crafting_flags & CRAFT_TRANSFERS_REAGENT_COMPONENTS))
-			holder.trans_to(result.reagents, holder.total_volume, no_react = TRUE)
+		if(!ispath(recipe.result, /obj/item/reagent_containers) && result.reagents)
+			if(recipe.crafting_flags & CRAFT_CLEARS_REAGENTS)
+				result.reagents.clear_reagents()
+			if(recipe.crafting_flags & CRAFT_TRANSFERS_REAGENTS)
+				holder.trans_to(result.reagents, holder.total_volume, no_react = TRUE)
 		stuff_to_use -= holder //This is the only non-movable in our list, we need to remove it.
 		qdel(holder)
 	result.on_craft_completion(stuff_to_use, recipe, crafter)
@@ -374,17 +372,19 @@
 	if(recipe.structures)
 		requirements += recipe.structures
 
-	var/list/surroundings = get_environment(atom, recipe.blacklist)
 	for(var/path_key in requirements)
+		var/list/surroundings
 		var/amount = recipe.reqs?[path_key] || recipe.machinery?[path_key] || recipe.structures?[path_key]
 		if(!amount)//since machinery & structures can have 0 aka CRAFTING_MACHINERY_USE - i.e. use it, don't consume it!
 			continue
+		surroundings = get_environment(atom, recipe.blacklist)
+		surroundings -= return_list
 		if(ispath(path_key, /datum/reagent))
 			if(!holder)
 				holder = new(INFINITY, NO_REACT) //an infinite volume holder than can store reagents without reacting
 				return_list += holder
 			while(amount > 0)
-				var/obj/item/reagent_containers/container = (locate() in surroundings) || (locate() in return_list)
+				var/obj/item/reagent_containers/container = locate() in surroundings
 				if(isnull(container)) //This would only happen if the previous checks for contents and tools were flawed.
 					stack_trace("couldn't fulfill the required amount for [path_key]. Dangit")
 				if(QDELING(container)) //it's deleting...
@@ -394,6 +394,7 @@
 				if(reagent_volume)
 					container.reagents.trans_to(holder, min(amount, reagent_volume), target_id = path_key, no_react = TRUE)
 					amount -= reagent_volume
+				surroundings -= container
 				container.update_appearance(UPDATE_ICON)
 		else if(ispath(path_key, /obj/item/stack))
 			var/obj/item/stack/tally_stack
@@ -564,7 +565,7 @@
 					crafted_items++
 				if(crafted_items)
 					to_chat(user, span_notice("You made [crafted_items] item\s."))
-			else if(action == "make")
+			else
 				make_action(crafting_recipe, user)
 			busy = FALSE
 		if("toggle_recipes")

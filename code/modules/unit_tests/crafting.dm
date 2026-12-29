@@ -134,10 +134,6 @@
 
 	spawned_components += result
 
-	if(!(recipe.crafting_flags & CRAFT_ENFORCE_MATERIALS_PARITY))
-		delete_components(spawned_components)
-		return
-
 	var/atom/copycat = new result.type(turf)
 	spawned_components += copycat
 
@@ -152,8 +148,7 @@
 		if(result.custom_materials)
 			what_it_should_be += " (you can round values a bit)"
 		TEST_FAIL("[warning]. custom_materials should be [what_it_should_be]. \
-			Otherwise set the requirements_mats_blacklist variable for [recipe] \
-			or remove the CRAFT_ENFORCE_MATERIALS_PARITY crafting flag from it")
+			Otherwise set the requirements_mats_blacklist variable for [recipe]")
 
 
 	delete_components(spawned_components)
